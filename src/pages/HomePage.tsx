@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 import { Header } from '../components/layout/Header';
 import { Footer } from '../components/layout/Footer';
 import { ScrollProgress } from '../components/home/ScrollProgress';
-import { ScrollZoomReveal } from '../components/home/ScrollZoomReveal';
 import { HomePartnersMarquee } from '../components/home/HomePartnersMarquee';
 import { HeroSlider } from '../components/sections/HeroSlider';
 import { About } from '../components/sections/About';
@@ -28,7 +27,6 @@ export function HomePage() {
       <main>
         <HeroSlider />
         <About />
-        <ScrollZoomReveal />
         <FlagshipSpotlight />
         <HomePartnersMarquee />
         <AcademyPreview />

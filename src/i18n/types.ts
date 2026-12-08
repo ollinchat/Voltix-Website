@@ -67,9 +67,6 @@ export interface Translation {
     lifecycleTab: string;
     domainsTab: string;
     featuredMetric: string;
-    scrollZoom: {
-      headline: string;
-    };
   };
   synergy: {
     label: string;
