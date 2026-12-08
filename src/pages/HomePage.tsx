@@ -6,7 +6,6 @@ import { ScrollZoomReveal } from '../components/home/ScrollZoomReveal';
 import { HomePartnersMarquee } from '../components/home/HomePartnersMarquee';
 import { HeroSlider } from '../components/sections/HeroSlider';
 import { About } from '../components/sections/About';
-import { LifecycleDomains } from '../components/sections/LifecycleDomains';
 import { FlagshipSpotlight } from '../components/sections/FlagshipSpotlight';
 import { AcademyPreview } from '../components/sections/AcademyPreview';
 import { Team } from '../components/sections/Team';
@@ -30,7 +29,6 @@ export function HomePage() {
         <HeroSlider />
         <About />
         <ScrollZoomReveal />
-        <LifecycleDomains />
         <FlagshipSpotlight />
         <HomePartnersMarquee />
         <AcademyPreview />

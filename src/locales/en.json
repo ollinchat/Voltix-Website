@@ -165,7 +165,7 @@
     ]
   },
   "flagship": {
-    "label": "03 — Flagship Execution",
+    "label": "02 — Flagship Execution",
     "eyebrow": "Utility-Scale Power Plant Construction",
     "title": "Kesem 800 MW Combined-Cycle Power Plant",
     "subtitle": "VOLTIX builds and erects utility-scale power generation assets — gas & steam turbines, HRSG, air-cooled condensers, BOP, and high-pressure piping — with single-point EPC accountability from civil works through commissioning.",
@@ -191,7 +191,7 @@
     "cta": "Explore Full Project Record"
   },
   "homeKinetic": {
-    "partnersLabel": "04 — Trusted Partners",
+    "partnersLabel": "03 — Trusted Partners",
     "partnersTitle": "Industrial Delivery Network",
     "lifecycleTab": "Lifecycle Phases",
     "domainsTab": "Core Domains",
@@ -211,7 +211,7 @@
   },
   "academy": {
     "preview": {
-      "label": "05 — Academy",
+      "label": "04 — VOLTIX Academy",
       "title": "VOLTIX ACADEMY",
       "subtitle": "We recruit capabilities across all technical fields, molding new recruits into elite infrastructure professionals operating at international industrial standards.",
       "metricLabel": "Core Metric",
@@ -382,7 +382,7 @@
     }
   },
   "team": {
-    "label": "06 — Leadership",
+    "label": "05 — Executive Command",
     "title": "Executive Command",
     "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
     "members": [
@@ -510,7 +510,7 @@
     }
   },
   "cta": {
-    "label": "07 — Contact",
+    "label": "06 — Contact",
     "title": "Commission\nIndustrial Execution",
     "subtitle": "Steel structures, pipeline networks, or full EPC mandates — transmit your project brief and our command team will respond within one business day.",
     "primary": "Transmit Project Brief",

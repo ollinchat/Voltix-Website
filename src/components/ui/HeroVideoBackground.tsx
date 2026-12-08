@@ -1,10 +1,4 @@
-import {
-  useEffect,
-  useRef,
-  useState,
-  type ReactNode,
-  type VideoHTMLAttributes,
-} from 'react';
+import { useEffect, useRef, type ReactNode, type VideoHTMLAttributes } from 'react';
 
 interface HeroVideoBackgroundProps {
   src: string;
@@ -16,6 +10,7 @@ interface HeroVideoBackgroundProps {
   onMediaFallback?: () => void;
 }
 
+/** Always renders a real <video> (never swaps to <img>) for reliable mobile autoplay. */
 export function HeroVideoBackground({
   src,
   poster,
@@ -26,7 +21,6 @@ export function HeroVideoBackground({
   onMediaFallback,
 }: HeroVideoBackgroundProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [usePoster, setUsePoster] = useState(false);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -43,55 +37,57 @@ export function HeroVideoBackground({
     const video = videoRef.current;
     if (!video) return;
 
-    if (active) {
-      setUsePoster(false);
+    if (!active) {
+      video.pause();
+      return;
+    }
+
+    video.muted = true;
+    const tryPlay = () => {
       video.muted = true;
-      video.currentTime = 0;
       const playPromise = video.play();
       if (playPromise) {
         playPromise.catch(() => {
-          setUsePoster(true);
-          onMediaFallback?.();
+          // Keep the <video> mounted; retry once after a tick for iOS quirks.
+          window.setTimeout(() => {
+            video.muted = true;
+            video.play().catch(() => onMediaFallback?.());
+          }, 120);
         });
       }
-    } else {
-      video.pause();
+    };
+
+    try {
+      if (video.readyState >= 2) {
+        video.currentTime = 0;
+        tryPlay();
+      } else {
+        const onReady = () => {
+          video.currentTime = 0;
+          tryPlay();
+        };
+        video.addEventListener('loadeddata', onReady, { once: true });
+        video.load();
+        return () => video.removeEventListener('loadeddata', onReady);
+      }
+    } catch {
+      tryPlay();
     }
   }, [active, src, onMediaFallback]);
-
-  useEffect(() => {
-    if (usePoster && active) {
-      onMediaFallback?.();
-    }
-  }, [usePoster, active, onMediaFallback]);
-
-  if (usePoster) {
-    return (
-      <img
-        src={poster}
-        alt=""
-        className="absolute inset-0 h-full w-full object-cover"
-        aria-hidden
-      />
-    );
-  }
 
   return (
     <video
       ref={videoRef}
       key={src}
+      src={src}
+      poster={poster}
       autoPlay
       loop={loop}
       muted
       playsInline
-      // Legacy iOS Safari autoplay attribute
+      preload="auto"
       {...({ 'webkit-playsinline': 'true' } as VideoHTMLAttributes<HTMLVideoElement>)}
-      poster={poster}
-      preload="metadata"
-      onError={() => {
-        setUsePoster(true);
-        onMediaFallback?.();
-      }}
+      onError={() => onMediaFallback?.()}
       onEnded={() => {
         if (active) onEnded?.();
       }}
@@ -102,9 +98,7 @@ export function HeroVideoBackground({
       }}
       className="absolute inset-0 h-full w-full object-cover"
       aria-hidden
-    >
-      <source src={src} type="video/mp4" />
-    </video>
+    />
   );
 }
 
@@ -130,9 +124,10 @@ export function HeroVideoSlide({
 }) {
   return (
     <div
-      className={`absolute inset-0 transition-opacity duration-1000 ease-out ${
-        visible ? 'opacity-100' : 'opacity-0'
+      className={`absolute inset-0 transition-opacity duration-700 ease-out ${
+        visible ? 'opacity-100' : 'pointer-events-none opacity-0'
       }`}
+      aria-hidden={!visible}
     >
       {children}
     </div>

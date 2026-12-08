@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { heroPosters, heroVideos } from '../../data/videos';
 import { useI18n } from '../../i18n';
 import { MagneticButton } from '../home/MagneticButton';
@@ -9,7 +9,6 @@ import {
 } from '../ui/HeroVideoBackground';
 
 const SLIDE_DURATION = 8000;
-const FIRST_SLIDE_INDEX = 0;
 
 const slideVariants = {
   enter: (direction: number) => ({
@@ -48,9 +47,18 @@ export function HeroSlider() {
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState(1);
   const [videoProgress, setVideoProgress] = useState(0);
-  const [slide0UseTimer, setSlide0UseTimer] = useState(true);
-  const slides = t.hero.slides;
   const sectionRef = useRef<HTMLElement | null>(null);
+
+  const slides = useMemo(
+    () =>
+      t.hero.slides.map((copy, index) => ({
+        ...copy,
+        video: heroVideos[index] ?? heroVideos[0],
+        poster: heroPosters[index] ?? heroPosters[0],
+      })),
+    [t.hero.slides],
+  );
+
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: ['start start', 'end start'],
@@ -63,7 +71,6 @@ export function HeroSlider() {
       setDirection(index > current ? 1 : -1);
       setCurrent(index);
       setVideoProgress(0);
-      setSlide0UseTimer(true);
     },
     [current],
   );
@@ -72,14 +79,7 @@ export function HeroSlider() {
     setDirection(1);
     setCurrent((prev) => (prev + 1) % slides.length);
     setVideoProgress(0);
-    setSlide0UseTimer(true);
   }, [slides.length]);
-
-  const handleVideoEnded = useCallback(() => {
-    if (current === FIRST_SLIDE_INDEX && !slide0UseTimer) {
-      next();
-    }
-  }, [current, next, slide0UseTimer]);
 
   const handleVideoTimeUpdate = useCallback((currentTime: number, duration: number) => {
     if (duration > 0) {
@@ -87,18 +87,15 @@ export function HeroSlider() {
     }
   }, []);
 
-  const handleVideoFallback = useCallback(() => {
-    setSlide0UseTimer(true);
-  }, []);
+  const handleVideoEnded = useCallback(() => {
+    next();
+  }, [next]);
 
   useEffect(() => {
-    if (current === FIRST_SLIDE_INDEX && !slide0UseTimer) {
-      return;
-    }
-
+    // Advance on a timer as a reliable fallback; video `ended` also advances when loop is off.
     const timer = setInterval(next, SLIDE_DURATION);
     return () => clearInterval(timer);
-  }, [current, next, slide0UseTimer]);
+  }, [current, next]);
 
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
@@ -111,16 +108,15 @@ export function HeroSlider() {
       className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-[#050D1A]"
     >
       <motion.div className="absolute inset-0" style={{ scale: videoScale, y: videoY }}>
-        {heroVideos.map((src, i) => (
-          <HeroVideoSlide key={src} visible={i === current}>
+        {slides.map((slide, i) => (
+          <HeroVideoSlide key={slide.video} visible={i === current}>
             <HeroVideoBackground
-              src={src}
-              poster={heroPosters[i]}
+              src={slide.video}
+              poster={slide.poster}
               active={i === current}
               loop
-              onEnded={i === FIRST_SLIDE_INDEX ? handleVideoEnded : undefined}
-              onTimeUpdate={i === FIRST_SLIDE_INDEX ? handleVideoTimeUpdate : undefined}
-              onMediaFallback={i === FIRST_SLIDE_INDEX ? handleVideoFallback : undefined}
+              onEnded={i === current ? handleVideoEnded : undefined}
+              onTimeUpdate={i === current ? handleVideoTimeUpdate : undefined}
             />
           </HeroVideoSlide>
         ))}
@@ -160,9 +156,10 @@ export function HeroSlider() {
             </AnimatePresence>
 
             <div className="mt-14 flex gap-3">
-              {slides.map((_, i) => (
+              {slides.map((slide, i) => (
                 <button
-                  key={i}
+                  key={slide.video}
+                  type="button"
                   onClick={() => goTo(i)}
                   className="focus-ring group flex-1"
                   aria-label={`Slide ${i + 1}`}
@@ -174,20 +171,10 @@ export function HeroSlider() {
                   </div>
                   <div className="relative h-0.5 overflow-hidden bg-white/20">
                     {i === current ? (
-                      i === FIRST_SLIDE_INDEX && !slide0UseTimer ? (
-                        <div
-                          className="absolute inset-y-0 start-0 bg-white transition-[width] duration-150 ease-linear"
-                          style={{ width: `${videoProgress * 100}%` }}
-                        />
-                      ) : (
-                        <motion.div
-                          key={`progress-${current}-${slide0UseTimer}`}
-                          className="absolute inset-y-0 start-0 bg-white"
-                          initial={{ width: '0%' }}
-                          animate={{ width: '100%' }}
-                          transition={{ duration: SLIDE_DURATION / 1000, ease: 'linear' }}
-                        />
-                      )
+                      <div
+                        className="absolute inset-y-0 start-0 bg-white transition-[width] duration-150 ease-linear"
+                        style={{ width: `${Math.max(videoProgress * 100, 2)}%` }}
+                      />
                     ) : (
                       <div
                         className={`absolute inset-y-0 start-0 ${i < current ? 'w-full bg-white/40' : 'w-0'}`}
@@ -202,6 +189,7 @@ export function HeroSlider() {
       </div>
 
       <motion.button
+        type="button"
         onClick={() => scrollTo('about')}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

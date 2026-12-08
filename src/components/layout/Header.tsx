@@ -7,7 +7,7 @@ import { LanguageToggle } from '../ui/LanguageToggle';
 import { isHomePath, navigate, navigateHome, normalizePath } from '../../lib/navigation';
 import { Logo } from '../ui/Logo';
 
-const HOME_SECTION_IDS = ['about', 'lifecycle', 'flagship', 'academy', 'team', 'contact'];
+const HOME_SECTION_IDS = ['about', 'flagship', 'academy', 'team', 'contact'];
 
 type NavItem =
   | { key: string; label: string; kind: 'home' }

@@ -165,7 +165,7 @@
     ]
   },
   "flagship": {
-    "label": "03 — تنفيذ رائد",
+    "label": "02 — تنفيذ رائد",
     "eyebrow": "إنشاء محطات طاقة على نطاق المرافق",
     "title": "محطة كسيم 800 ميغاواط بدورة مركبة",
     "subtitle": "تبني VOLTIX وترفع أصول توليد الطاقة على نطاق المرافق — توربينات غاز وبخار وHRSG ومكثفات مبرّدة بالهواء وBOP وأنابيب ضغط عالٍ — بمسؤولية EPC واحدة من المدني إلى التشغيل.",
@@ -191,7 +191,7 @@
     "cta": "استعرض سجل المشاريع الكامل"
   },
   "homeKinetic": {
-    "partnersLabel": "04 — شركاء موثوقون",
+    "partnersLabel": "03 — شركاء موثوقون",
     "partnersTitle": "شبكة التسليم الصناعي",
     "lifecycleTab": "مراحل دورة الحياة",
     "domainsTab": "المجالات الأساسية",
@@ -211,7 +211,7 @@
   },
   "academy": {
     "preview": {
-      "label": "05 — الأكاديمية",
+      "label": "04 — VOLTIX Academy",
       "title": "VOLTIX ACADEMY",
       "subtitle": "We recruit capabilities across all technical fields, molding new recruits into elite infrastructure professionals operating at international industrial standards.",
       "metricLabel": "Core Metric",
@@ -382,7 +382,7 @@
     }
   },
   "team": {
-    "label": "06 — القيادة",
+    "label": "05 — القيادة التنفيذية",
     "title": "Executive Command",
     "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
     "members": [
@@ -510,7 +510,7 @@
     }
   },
   "cta": {
-    "label": "07 — اتصل",
+    "label": "06 — اتصل",
     "title": "اطلب تنفيذاً\nصناعياً",
     "subtitle": "Steel structures, process piping networks, or full EPC mandates — transmit your project brief and our command team will respond within one business day.",
     "primary": "إرسال ملخص المشروع",

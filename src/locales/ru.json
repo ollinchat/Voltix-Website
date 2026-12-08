@@ -165,7 +165,7 @@
     ]
   },
   "flagship": {
-    "label": "03 — Флагманское исполнение",
+    "label": "02 — Флагманское исполнение",
     "eyebrow": "Строительство электростанций национального масштаба",
     "title": "Kesem 800 МВт — ПГУ",
     "subtitle": "VOLTIX строит и монтирует объекты генерации — газовые и паровые турбины, HRSG, воздухоохлаждаемые конденсаторы, BOP и трубопроводы высокого давления — с единой EPC-ответственностью от гражданских работ до пуска.",
@@ -191,7 +191,7 @@
     "cta": "Полный портфель проектов"
   },
   "homeKinetic": {
-    "partnersLabel": "04 — Надежные партнеры",
+    "partnersLabel": "03 — Надежные партнеры",
     "partnersTitle": "Промышленная сеть поставок",
     "lifecycleTab": "Фазы жизненного цикла",
     "domainsTab": "Ключевые домены",
@@ -211,7 +211,7 @@
   },
   "academy": {
     "preview": {
-      "label": "05 — Академия",
+      "label": "04 — VOLTIX Academy",
       "title": "VOLTIX ACADEMY",
       "subtitle": "We recruit capabilities across all technical fields, molding new recruits into elite infrastructure professionals operating at international industrial standards.",
       "metricLabel": "Core Metric",
@@ -382,7 +382,7 @@
     }
   },
   "team": {
-    "label": "06 — Руководство",
+    "label": "05 — Executive Command",
     "title": "Executive Command",
     "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
     "members": [
@@ -510,7 +510,7 @@
     }
   },
   "cta": {
-    "label": "07 — Контакт",
+    "label": "06 — Контакт",
     "title": "Zakazat\npromyshlennoe ispolnenie",
     "subtitle": "Stalnye konstruktsii, truboprovodnye seti ili polnye mandaty EPC — otpravte brif, i nasha komanda otvetit v techenie odnogo rabochego dnya.",
     "primary": "Otpravit brif proekta",
