@@ -1,62 +1,113 @@
+import { motion } from 'framer-motion';
 import { useI18n } from '../../i18n';
-import { AnimateOnScroll } from '../ui/AnimateOnScroll';
-import { GlassPanel } from '../ui/GlassPanel';
+import { navigate } from '../../lib/navigation';
+import { HomeReveal } from '../home/HomeReveal';
+import { MagneticButton } from '../home/MagneticButton';
+import { CountUp } from '../ui/CountUp';
 
 export function About() {
   const { t } = useI18n();
+  const specializationTickerItems = [...t.about.specializations, ...t.about.specializations];
+  const stats = t.about.stats;
 
   return (
-    <section id="about" className="section-alt relative py-12 md:py-16">
-      <div className="absolute inset-0 blueprint-grid opacity-50" />
+    <section id="about" className="relative overflow-hidden bg-[#F4F7FB] py-20 md:py-28">
+      <div className="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-[#00A8E8]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -right-16 bottom-10 h-80 w-80 rounded-full bg-[#002147]/10 blur-3xl" />
+      <div className="absolute inset-0 blueprint-grid opacity-25" />
 
-      <div className="relative mx-auto max-w-5xl px-6 md:px-12">
-        <AnimateOnScroll>
-          <div className="mb-10">
-            <span className="industrial-label mb-4 block">{t.about.label}</span>
-            <h2 className="whitespace-pre-line text-3xl font-black uppercase leading-tight tracking-wide text-voltix-900 md:text-4xl">
+      <div className="relative mx-auto max-w-7xl px-6 md:px-12">
+        <HomeReveal>
+          <div className="mb-14 max-w-3xl">
+            <span className="industrial-label mb-4 block text-[#002147]">{t.about.label}</span>
+            <h2 className="whitespace-pre-line text-3xl font-extrabold tracking-tight text-[#002147] md:text-5xl">
               {t.about.title}
             </h2>
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-600">
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg">
               {t.about.description}
             </p>
+            <MagneticButton
+              onClick={() => navigate('/about')}
+              className="group relative mt-8 overflow-hidden rounded-xl bg-[#002147] px-7 py-3.5 text-sm font-semibold tracking-tight text-white"
+            >
+              <span className="absolute inset-0 origin-left scale-x-0 bg-[#00A8E8] transition-transform duration-500 group-hover:scale-x-100" />
+              <span className="relative z-10">{t.about.fullStoryCta}</span>
+            </MagneticButton>
           </div>
-        </AnimateOnScroll>
+        </HomeReveal>
 
-        <div className="mb-10 grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {t.about.stats.map((stat, i) => (
-            <AnimateOnScroll key={stat.label} delay={i * 0.05}>
-              <GlassPanel className="h-full p-5 md:p-6">
-                <div className="font-mono text-2xl font-bold text-voltix-600 md:text-3xl">
-                  {stat.value}
-                </div>
-                <div className="mt-1.5 font-mono text-[10px] uppercase tracking-widest text-voltix-500">
-                  {stat.label}
-                </div>
-              </GlassPanel>
-            </AnimateOnScroll>
-          ))}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 md:gap-5">
+          {stats.map((stat, i) => {
+            const featured = i === 0;
+            return (
+              <HomeReveal key={stat.label} delay={i * 0.05}>
+                <motion.article
+                  whileHover={{ y: -6 }}
+                  transition={{ type: 'spring', stiffness: 340, damping: 24 }}
+                  className={`home-arch-card flex h-full min-h-[180px] flex-col justify-between p-6 md:p-7 ${
+                    featured
+                      ? 'home-arch-card--featured text-white'
+                      : 'bg-white/90 text-[#002147]'
+                  }`}
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <span
+                      className={`h-1 w-9 rounded-full ${featured ? 'bg-[#00A8E8]' : 'bg-[#00A8E8]'}`}
+                      aria-hidden
+                    />
+                    <span
+                      className={`text-[11px] font-medium ${featured ? 'text-white/45' : 'text-slate-400'}`}
+                    >
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                  </div>
+                  <div>
+                    <div
+                      className={`text-3xl font-extrabold tracking-tight md:text-[2.15rem] ${
+                        featured ? 'text-white' : 'text-[#002147]'
+                      }`}
+                    >
+                      {typeof stat.target === 'number' ? (
+                        <CountUp target={stat.target} prefix={stat.prefix} suffix={stat.suffix} />
+                      ) : (
+                        stat.value
+                      )}
+                    </div>
+                    <p
+                      className={`mt-2 text-xs font-medium uppercase leading-snug tracking-[0.08em] ${
+                        featured ? 'text-white/60' : 'text-slate-500'
+                      }`}
+                    >
+                      {stat.label}
+                    </p>
+                    {featured && (
+                      <p className="mt-4 border-t border-white/15 pt-3 text-sm font-semibold tracking-tight text-[#7DD3FC]">
+                        {t.homeKinetic.featuredMetric}
+                      </p>
+                    )}
+                  </div>
+                </motion.article>
+              </HomeReveal>
+            );
+          })}
         </div>
 
-        <div className="grid gap-3 md:grid-cols-3">
-          {t.about.pillars.map((pillar, i) => (
-            <AnimateOnScroll key={pillar.title} delay={i * 0.06}>
-              <GlassPanel strong className="group h-full p-6 md:p-7">
-                <div className="mb-4 flex items-center gap-3">
-                  <span className="font-mono text-xs text-voltix-600">
-                    {String(i + 1).padStart(2, '0')}
+        <HomeReveal delay={0.12}>
+          <div className="relative mt-12 w-full overflow-hidden py-3">
+            <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-[#F4F7FB] to-transparent md:w-20" />
+            <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[#F4F7FB] to-transparent md:w-20" />
+            <div className="w-max animate-marquee gap-12 whitespace-nowrap">
+              {specializationTickerItems.map((item, index) => (
+                <span key={`${item}-${index}`} className="inline-flex shrink-0 items-center">
+                  <span className="text-xs font-semibold uppercase tracking-[0.1em] text-slate-600 md:text-sm">
+                    {item}
                   </span>
-                  <div className="h-px flex-1 bg-voltix-200 transition-colors group-hover:bg-voltix-600" />
-                </div>
-                <h3 className="mb-2 text-base font-black uppercase tracking-wide text-voltix-900 md:text-lg">
-                  {pillar.title}
-                </h3>
-                <p className="text-sm leading-relaxed text-voltix-500">
-                  {pillar.description}
-                </p>
-              </GlassPanel>
-            </AnimateOnScroll>
-          ))}
-        </div>
+                  <span className="mx-2 font-black text-[#00A8E8]">//</span>
+                </span>
+              ))}
+            </div>
+          </div>
+        </HomeReveal>
       </div>
     </section>
   );

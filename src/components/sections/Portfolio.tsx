@@ -8,8 +8,7 @@ import { IndustrialImage } from '../ui/IndustrialImage';
 const SECTOR_TABS: PortfolioCategory[] = ['energy', 'steel', 'water'];
 
 const SECTOR_IMAGES: Record<PortfolioCategory, string> = {
-  energy:
-    'https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1600&q=85',
+  energy: '/images/bazan-haifa-refinery.jpg',
   steel:
     'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=85',
   water:

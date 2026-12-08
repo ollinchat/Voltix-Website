@@ -1,0 +1,565 @@
+{
+  "brand": {
+    "name": "VOLTIX",
+    "tagline": "VOLTIX — Massive Structural Steel Fabrication • High-Pressure Process Piping • Power Plant EPC Construction • Heavy Industrial Factory Infrastructure"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "about": "عن الشركة والمشاريع",
+    "academy": "الأكاديمية",
+    "team": "القيادة",
+    "contact": "اتصل",
+    "careers": "الوظائف",
+    "suppliers": "الموردون"
+  },
+  "hero": {
+    "slides": [
+      {
+        "tag": "EPC لمحطات الطاقة على نطاق المرافق",
+        "title": "نبني\nمحطات طاقة\nالغد",
+        "subtitle": "تنفّذ VOLTIX محطات دورة مركبة وبنية تحتية للطاقة الثقيلة — توربينات وHRSG وBOP وأنظمة ضغط عالٍ تحت قيادة EPC واحدة.",
+        "cta": "استكشف قدرات الطاقة"
+      },
+      {
+        "tag": "إتقان الدورة المركبة",
+        "title": "غاز. بخار.\nتشغيل\nبكامل الطاقة.",
+        "subtitle": "من تركيب توربينات Siemens H-Class إلى المكثفات المبرّدة بالهواء والأنابيب عالية الضغط — تنفّذ VOLTIX العمود الفقري الميكانيكي لتوليد الطاقة الحديث.",
+        "cta": "عرض مجالات الطاقة"
+      },
+      {
+        "tag": "كسيم 800 ميغاواط",
+        "title": "800 ميغاواط\nدورة مركبة\nبتنفيذ كامل",
+        "subtitle": "سبع عشرة حزمة EPC متكاملة من الأعمال المدنية إلى التشغيل — توليد وطني بهندسة وتنفيذ VOLTIX.",
+        "cta": "المحطة الرائدة"
+      }
+    ],
+    "scroll": "تابع"
+  },
+  "about": {
+    "label": "01 — عن الشركة والحجم",
+    "title": "مبني من الصلب.\nمدفوع بالدقة.",
+    "description": "VOLTIX مقاول هندسي موحّد واسع النطاق للمشاريع التي تتطلب يقينًا هيكليًا على مستوى صناعي. نقدّم تصنيع الهياكل الفولاذية، وأنابيب العمليات عالية الضغط، وإنشاء محطات الطاقة بنموذج EPC، والبنى التحتية الصناعية المعقدة تحت قيادة واحدة مسؤولة بالكامل.",
+    "stats": [
+      {
+        "value": "₪600M",
+        "target": 600,
+        "prefix": "₪",
+        "suffix": "M",
+        "label": "قدرة الإيرادات السنوية"
+      },
+      {
+        "value": "630+",
+        "target": 630,
+        "suffix": "+",
+        "label": "مهندسون وطواقم ميدانية داخلية"
+      },
+      {
+        "value": "94,000",
+        "target": 94000,
+        "suffix": " م²",
+        "label": "مساحة صناعية وتصنيعية على مستوى الدولة"
+      },
+      {
+        "value": "40,000",
+        "target": 40000,
+        "suffix": " طن/سنة",
+        "label": "قدرة تركيب الصلب الإنشائي (18,000 طن/سنة تصنيع داخلي)"
+      },
+      {
+        "value": "Tier 5",
+        "target": 5,
+        "prefix": "Tier ",
+        "label": "تصنيف مقاول بلا حدود (100-5)"
+      },
+      {
+        "value": "LOD 400",
+        "target": 400,
+        "prefix": "LOD ",
+        "label": "أكثر من 20 محطة BIM وثقافة سلامة Zero Harm"
+      }
+    ],
+    "specializations": [
+      "هياكل فولاذية",
+      "أنابيب ضغط عالٍ",
+      "EPC لمحطات الطاقة",
+      "BIM LOD 400",
+      "OSM و PPMOF",
+      "رفع ثقيل"
+    ],
+    "pillars": [
+      {
+        "title": "Massive Structural Steel Fabrication",
+        "description": "In-house rolling, cutting, welding, and coating under ISO 3834 and EN 1090 frameworks — eliminating dependency risk on critical structural paths."
+      },
+      {
+        "title": "Industrial High-Pressure Process Piping",
+        "description": "High-pressure process piping and pipeline networks from 4\" to 56\" diameter — HDD, welded tie-ins, hydrostatic testing, and ASME B31 compliance."
+      },
+      {
+        "title": "Power Plant EPC Construction",
+        "description": "Single-contract accountability from FEED through commissioning. Engineering, procurement, and construction unified under one project directorate."
+      }
+    ],
+    "fullStoryCta": "اقرأ قصتنا الكاملة"
+  },
+  "lifecycle": {
+    "label": "02 — دورة الحياة والمجالات",
+    "title": "مساءلة صناعية من طرف إلى طرف",
+    "subtitle": "سلسلة قيادة واحدة من VOLTIX من التصميم الرقمي إلى الأصول المشغّلة — بلا فجوات بين التصنيع والرفع والتشغيل.",
+    "steps": [
+      {
+        "id": "design",
+        "title": "التصميم (LOD 400)",
+        "detail": "يقينين قائم على النموذج قبل قطع الصلب."
+      },
+      {
+        "id": "engineering",
+        "title": "الهندسة",
+        "detail": "حزم تخصصات متكاملة تحت ملكية واحدة."
+      },
+      {
+        "id": "osm",
+        "title": "تصنيع خارج الموقع (OSM)",
+        "detail": "إنتاج ورشي مضبوط على نطاق صناعي."
+      },
+      {
+        "id": "lift",
+        "title": "الرفع والإنشاء",
+        "detail": "أسطول مملوك وتركيب دقيق في منشآت حية."
+      },
+      {
+        "id": "commissioning",
+        "title": "التشغيل",
+        "detail": "تسليم جاهز للطاقة مع تتبّع كامل."
+      }
+    ],
+    "domainsLabel": "مجالات التشغيل الأساسية",
+    "domains": [
+      {
+        "title": "طاقة بقدرة غيغاواط",
+        "summary": "تنفيذ دورة مركبة على نطاق المرافق: توربينات واسترداد حرارة وتبريد وحزم BOP.",
+        "highlights": [
+          "توربينات دورة مركبة وHRSG",
+          "أنظمة ACC وBOP",
+          "أنابيب عمليات عالية الضغط"
+        ]
+      },
+      {
+        "title": "مصانع أشباه الموصلات والغرف النظيفة",
+        "summary": "تكامل sub-fab وأنظمة نقاء فائق لبيئات التصنيع المتقدم.",
+        "highlights": [
+          "تكامل ميكانيكي لـ sub-fab",
+          "أنابيب مدارية فائقة النقاء",
+          "38,806 طن دعامات عملاقة · صفر NCR حرج"
+        ]
+      },
+      {
+        "title": "عمليات ثقيلة وتكرير",
+        "summary": "تنفيذ محطات النفط والغاز والتحلية وإيقافات السبائك المعقدة ببروتوكولات منشأة حية.",
+        "highlights": [
+          "محطات نفط وغاز",
+          "تحلية ورفع خزانات",
+          "إيقافات سبائك معقدة"
+        ]
+      }
+    ]
+  },
+  "flagship": {
+    "label": "03 — تنفيذ رائد",
+    "eyebrow": "إنشاء محطات طاقة على نطاق المرافق",
+    "title": "محطة كسيم 800 ميغاواط بدورة مركبة",
+    "subtitle": "تبني VOLTIX وترفع أصول توليد الطاقة على نطاق المرافق — توربينات غاز وبخار وHRSG ومكثفات مبرّدة بالهواء وBOP وأنابيب ضغط عالٍ — بمسؤولية EPC واحدة من المدني إلى التشغيل.",
+    "packages": "تنفيذ دورة مركبة وطني · من العمود الميكانيكي إلى التشغيل",
+    "specs": [
+      {
+        "label": "قدرة المحطة",
+        "value": "800 ميغاواط دورة مركبة"
+      },
+      {
+        "label": "فئة التوربين",
+        "value": "Siemens H-Class"
+      },
+      {
+        "label": "نطاق EPC",
+        "value": "17 حزمة متكاملة"
+      },
+      {
+        "label": "الأسطول الثقيل",
+        "value": "رافعات RT 100t / 90t"
+      }
+    ],
+    "cta": "استعرض سجل المشاريع الكامل"
+  },
+  "homeKinetic": {
+    "partnersLabel": "04 — شركاء موثوقون",
+    "partnersTitle": "شبكة التسليم الصناعي",
+    "lifecycleTab": "مراحل دورة الحياة",
+    "domainsTab": "المجالات الأساسية",
+    "featuredMetric": "EPC محطة طاقة 800 ميغاواط",
+    "scrollZoom": {
+      "headline": "نُشغِّل الأمم\nعلى نطاق الغيغاواط"
+    }
+  },
+  "synergy": {
+    "label": "02 — توازن JV",
+    "title": "قوة EPC لا مثيل لها",
+    "subtitle": "Sami Najami and C. Zatout — two industrial principals whose combined assets create an EPC platform without parallel in the region.",
+    "alliance": {
+      "heading": "A Unified Industrial Front",
+      "body": "The strategic alliance between Sami Najami and C. Zatout merges world-class fabrication capabilities with massive EPC infrastructure delivery. By combining two industrial powerhouses into one command structure, we eliminate interface gaps and provide a single point of responsibility for the region's most complex energy and water projects."
+    }
+  },
+  "academy": {
+    "preview": {
+      "label": "05 — الأكاديمية",
+      "title": "VOLTIX ACADEMY",
+      "subtitle": "We recruit capabilities across all technical fields, molding new recruits into elite infrastructure professionals operating at international industrial standards.",
+      "metricLabel": "Core Metric",
+      "metricValue": "Certified Professionals",
+      "timelineLabel": "Operational Timeline",
+      "milestones": [
+        "Welcome and ethics alignment",
+        "Safety video simulation track",
+        "Certification and compliance labs",
+        "Mentorship and validation cycle"
+      ],
+      "cta": "Explore Academy Infrastructure →",
+      "facilityAlt": "Voltix Academy training facility"
+    },
+    "page": {
+      "documentTitle": "VOLTIX Academy — Industrial Training Infrastructure",
+      "cleanupTitle": "VOLTIX — Heavy Industrial Engineering",
+      "backToHome": "Back to Home",
+      "label": "05 — الأكاديمية",
+      "title": "Voltix Academy",
+      "subtitle": "We recruit capabilities across all technical fields, molding new recruits into elite infrastructure professionals operating at international industrial standards.",
+      "moduleLabel": "Module",
+      "steps": [
+        {
+          "title": "Step 1: Welcome Guide",
+          "description": "Onboarding into Voltix work ethics, execution discipline, and client delivery standards from day one."
+        },
+        {
+          "title": "Step 2: Video Training",
+          "description": "Comprehensive safety protocol simulations covering hazards identification, controls, and operational response."
+        },
+        {
+          "title": "Step 3: Professional Certification Training",
+          "description": "Rigorous internal testing and re-professionalization pathways aligned to company certification requirements."
+        },
+        {
+          "title": "Step 4: External Technical Training",
+          "description": "National and regional compliance certifications for every site assignment and legal operating framework."
+        },
+        {
+          "title": "Step 5: Daily Toolbox Insights",
+          "description": "Morning safety alignment briefs with weekly technical summaries and executive management directives."
+        },
+        {
+          "title": "Step 6: Mentoring and Knowledge Support",
+          "description": "Structured video-based reinforcement and direct field support to accelerate competency for each role."
+        },
+        {
+          "title": "Step 7: Knowledge Validation",
+          "description": "Mandatory weekly American-style proficiency checks to map strengths, close gaps, and certify readiness."
+        },
+        {
+          "title": "Step 8: One-on-One Mentorship Integration",
+          "description": "Automated mentor matching links specialists with any personnel requiring targeted active support."
+        }
+      ],
+      "safetyTitle": "Safety, Honors, and Compliance",
+      "safetyBody": "Voltix Academy sustains a disciplined safety culture through recurring audits, recognition frameworks, and measurable capability progression aligned with international management standards.",
+      "honors": [
+        "Safety Week Excellence recognition",
+        "Project Distinction awards across strategic mandates",
+        "Monthly performance stars and yearly achievement honors"
+      ],
+      "compliance": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 27001"
+      ],
+      "diversityTitle": "Workplace Diversity Framework",
+      "diversityBody": "Global integration is embedded into academy operations through multilingual manuals and communication protocols that support every worker at the point of execution.",
+      "languages": [
+        "English",
+        "Hebrew",
+        "Arabic",
+        "Russian"
+      ],
+      "workforceAlt": "Voltix Academy workforce development"
+    }
+  },
+  "careers": {
+    "documentTitle": "VOLTIX Careers — Industrial Job Board",
+    "cleanupTitle": "VOLTIX — Industrial EPC Joint Venture",
+    "backToHome": "Back to Home",
+    "label": "Careers",
+    "title": "Industrial Careers at Voltix",
+    "subtitle": "Join a mega-scale EPC platform executing structural steel, high-pressure piping, and heavy industrial infrastructure across Israel and the region.",
+    "openPositions": "Open Positions",
+    "positionsAvailable": "Roles Available",
+    "generalApplication": {
+      "title": "General CV Submission",
+      "description": "No matching role listed? Submit your resume for consideration across project management, engineering, fabrication, site execution, and corporate support functions.",
+      "cta": "Submit General Application"
+    },
+    "applyNow": "View Role & Apply",
+    "close": "Close",
+    "overview": "Role Overview",
+    "requirements": "Requirements",
+    "form": {
+      "title": "Application Form",
+      "applyingFor": "Applying for",
+      "fullName": "Full Name",
+      "city": "City of Residence",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "resume": "Resume / CV Upload",
+      "resumeHint": "Accepted formats: PDF, DOC, DOCX",
+      "resumePlaceholder": "Select a file to upload",
+      "submit": "Submit Application"
+    },
+    "toast": {
+      "title": "Application Received",
+      "message": "Your application has been logged. Our HR team will review your profile and respond if your experience matches an active mandate."
+    }
+  },
+  "suppliers": {
+    "documentTitle": "VOLTIX Suppliers — Supply Chain Onboarding",
+    "cleanupTitle": "VOLTIX — Industrial EPC Joint Venture",
+    "backToHome": "Back to Home",
+    "label": "Suppliers",
+    "title": "Industrial Supply Chain Onboarding",
+    "subtitle": "VOLTIX partners with qualified vendors who strengthen our mega-scale execution platform — from raw materials and heavy logistics to precision machining and technical component fabrication.",
+    "partnerTypes": {
+      "title": "Partners We Source",
+      "items": [
+        {
+          "title": "Raw Materials",
+          "description": "Structural steel feedstock, plate, sections, and certified alloys aligned to project specifications and EN / ASME frameworks."
+        },
+        {
+          "title": "Heavy Logistics",
+          "description": "Engineered transport, heavy-lift coordination, and site logistics partners for multi-ton modules and critical path deliveries."
+        },
+        {
+          "title": "Machining & Tools",
+          "description": "Precision machining, tooling, and fabrication support for mechanical packages, skids, and field-ready assemblies."
+        },
+        {
+          "title": "Technical Component Fabricators",
+          "description": "Specialized fabricators delivering piping fittings, pressure parts, and engineered components for industrial EPC mandates."
+        }
+      ]
+    },
+    "form": {
+      "title": "Supplier Registration Request",
+      "companyName": "Company Full Registered Name",
+      "taxId": "Corporate Tax ID / Business Number",
+      "contactName": "Contact Person Name",
+      "contactEmail": "Contact Email",
+      "contactPhone": "Direct Mobile Phone",
+      "category": "Supply Category",
+      "categoryPlaceholder": "Select supply category",
+      "categories": {
+        "steelProcurement": "Steel Procurement",
+        "pipingFittings": "Piping Fittings",
+        "machiningTools": "Machining & Tools",
+        "specializedServices": "Specialized Services"
+      },
+      "attachment": "Company Profile & Certifications",
+      "attachmentHint": "PDF company profiles and ISO certifications — max 10MB",
+      "attachmentPlaceholder": "Drag and drop files here, or click to browse",
+      "attachmentSelected": "File attached",
+      "message": "Technical Message / Capability Overview",
+      "submit": "Submit Supplier Request"
+    },
+    "toast": {
+      "title": "Request Received",
+      "message": "Your supplier onboarding request has been logged. Our procurement team will review your profile and respond within one business week."
+    }
+  },
+  "team": {
+    "label": "06 — القيادة",
+    "title": "Executive Command",
+    "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
+    "members": [
+      {
+        "id": "hamudi-najami",
+        "name": "Hamudi Najami",
+        "role": "Director",
+        "image": "/images/team/hamudi_najami.JPG"
+      },
+      {
+        "id": "rami-zatout",
+        "name": "Rami Zatout",
+        "role": "Director",
+        "image": "/images/team/rami_zatout.PNG"
+      },
+      {
+        "id": "alon-hadad",
+        "name": "Alon Hadad",
+        "role": "Mechanical Project Manager",
+        "image": "/images/team/alon-hadad.jpg"
+      },
+      {
+        "id": "erez-peles",
+        "name": "Erez Peles",
+        "role": "CSA Project Manager",
+        "image": "/images/team/erez_peles.JPG"
+      },
+      {
+        "id": "joseph-safieh",
+        "name": "Joseph Safieh",
+        "role": "Construction Manager",
+        "image": "/images/team/joseph_safieh.jpg"
+      },
+      {
+        "id": "allaa-bakri",
+        "name": "Allaa Bakri",
+        "role": "Project Integrator",
+        "image": "/images/team/allaa-bakri.jpg"
+      }
+    ]
+  },
+  "projects": {
+    "label": "04 — المشاريع",
+    "title": "تنفيذ صناعي مثبت",
+    "subtitle": "Reference projects executed individually or jointly by Sami Najami and Sami Zatout as part of the VOLTIX alliance framework.",
+    "backToProjects": "← العودة إلى المشاريع",
+    "detail": {
+      "datasheet": "ورقة بيانات المشروع",
+      "projectName": "اسم المشروع",
+      "client": "العميل المتعاقد",
+      "timeline": "الجدول الزمني الدقيق",
+      "location": "الموقع والمنطقة",
+      "scope": "النطاق الهندسي الكامل / الوصف الفني"
+    }
+  },
+  "portfolio": {
+    "label": "05 — المحفوظة",
+    "title": "مندوبات منفذة",
+    "subtitle": "تسليم مثبت عبر الطاقة والفولاذ ومياه البنية التحتية.",
+    "filters": {
+      "energy": "الطاقة",
+      "steel": "الفولاذ",
+      "water": "المياه"
+    },
+    "coreExpertise": "الخبرة الأساسية",
+    "sectors": {
+      "energy": {
+        "summary": "VOLTIX delivers integrated EPC execution across power generation, refining, and petrochemical infrastructure — combining massive in-house fabrication with ASME-compliant process piping and a proven record of on-schedule energization at national scale.",
+        "expertise": [
+          "High-pressure steam and process piping systems",
+          "Power plant structural steel and pipe rack networks",
+          "Refinery turnaround mechanical works",
+          "Petrochemical facility EPC integration"
+        ]
+      },
+      "steel": {
+        "summary": "With massive structural steel throughput and EN 1090-certified fabrication lines, VOLTIX commands end-to-end delivery of heavy steel packages — from rolling and CNC cutting through on-site erection — eliminating interface risk on mission-critical structural paths.",
+        "expertise": [
+          "Structural steel fabrication at industrial scale",
+          "Pressure vessels and heavy plate assemblies",
+          "High-rise and industrial core steel erection",
+          "ISO 3834 / EN 1090 certified welding & coating"
+        ]
+      },
+      "water": {
+        "summary": "Cross-country water transmission, desalination feed systems, and municipal pipeline networks form a core VOLTIX discipline — engineered, procured, and installed under single-contract accountability with full hydrostatic testing and commissioning protocols.",
+        "expertise": [
+          "National water carrier transmission pipelines",
+          "Desalination RO plant piping and pump stations",
+          "Large-diameter welded network installation",
+          "HDD, tie-ins, and hydrostatic commissioning"
+        ]
+      }
+    }
+  },
+  "credibility": {
+    "label": "06 — Credibility",
+    "title": "Strategic Partnership & Operational Cooperation",
+    "subtitle": "Two industrial principals — Sami Najami and Sami Zatout — whose proven execution platforms and complementary capabilities form the operational foundation of VOLTIX.",
+    "dunsProfile": "DUNS 100 Profile",
+    "bdiProfile": "BDI CODE Profile",
+    "partners": {
+      "najami": {
+        "name": "SAMI NAJAMI",
+        "focus": "Industrial Execution & Structural Engineering",
+        "description": "A proven industrial execution platform built on core engineering capability, large-scale structural steel manufacturing, and disciplined project management across national infrastructure mandates.",
+        "capabilities": [
+          "Large-scale structural steel fabrication and erection",
+          "Integrated engineering, procurement, and project management",
+          "82,000 sqm manufacturing footprint with 60,000 tons annual capacity",
+          "DUNS 100 and BDi CODE recognized industrial leadership"
+        ]
+      },
+      "zatout": {
+        "name": "SAMI ZATOUT",
+        "focus": "Heavy Lifting & Industrial Logistics",
+        "description": "Specialized heavy lifting, engineering logistics, and advanced transport machinery supporting complex industrial infrastructure — delivering the complementary field execution that completes the VOLTIX command structure.",
+        "capabilities": [
+          "Heavy lifting and engineered transport operations",
+          "Specialized machinery for industrial and infrastructure sites",
+          "Process piping, mechanical works, and field logistics integration",
+          "DUNS 100 and BDi CODE recognized operational excellence"
+        ]
+      }
+    }
+  },
+  "cta": {
+    "label": "07 — اتصل",
+    "title": "اطلب تنفيذاً\nصناعياً",
+    "subtitle": "Steel structures, process piping networks, or full EPC mandates — transmit your project brief and our command team will respond within one business day.",
+    "primary": "إرسال ملخص المشروع",
+    "secondary": "تنزيل ملف قدرات VOLTIX",
+    "wazeNavigate": "Navigate via Waze"
+  },
+  "footer": {
+    "brandDescription": "Mega-scale engineering contractor delivering massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure.",
+    "form": {
+      "title": "اتصل بالقيادة",
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "mobilePhone": "هاتف نقال",
+      "company": "المؤسسة",
+      "message": "ملخص المشروع / استفسار",
+      "attachment": "إرفاق ملخص المشروع / المواصفات (PDF, DWG, ZIP)",
+      "attachmentDrop": "اسحب وأفلت الملفات هنا، أو انقر للتصفح",
+      "attachmentSelected": "تم إرفاق الملف",
+      "preferredTime": "الوقت المفضل للمكالمة / الاجتماع",
+      "meetingPlaceholder": "اختر نافذة زمنية",
+      "meetingSlots": [
+        "08:00 — 10:00",
+        "10:00 — 12:00",
+        "12:00 — 14:00",
+        "14:00 — 16:00",
+        "16:00 — 18:00"
+      ],
+      "submit": "إرسال"
+    },
+    "toast": {
+      "title": "تم تأكيد الإرسال",
+      "message": "تم تسجيل استفسارك. سيرد مدير المشروع خلال 24 ساعة."
+    },
+    "columns": {
+      "headquarters": "مقر المشروع الرئيسي",
+      "addressLine1": "Industrial Zone 4, Plot 17-A",
+      "addressLine2": "Haifa Bay, Israel 3109001",
+      "address": "Industrial Zone 4, Plot 17-A\nHaifa Bay, Israel 3109001",
+      "commercial": "Commercial Inquiries",
+      "telLabel": "Tel",
+      "emailLabel": "Email",
+      "phone": "+972 4 855 2200",
+      "phoneLabel": "Phone",
+      "email": "command@voltix.com",
+      "navigation": "التنقل",
+      "legal": "قانوني",
+      "privacy": "سياسة الخصوصية",
+      "terms": "شروط التنفيذ"
+    },
+    "copyright": "© 2026 Voltix Website. جميع الحقوق محفوظة."
+  }
+}

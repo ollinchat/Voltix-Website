@@ -1,5 +1,5 @@
 import { useI18n } from '../../i18n';
-import { navigate } from '../../lib/navigation';
+import { getPathname, isHomePath, navigate } from '../../lib/navigation';
 import { Logo } from '../ui/Logo';
 
 const columnHeading =
@@ -8,16 +8,21 @@ const columnHeading =
 export function Footer() {
   const { t } = useI18n();
 
-  const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+  const goToHash = (id: string) => {
+    if (isHomePath(getPathname())) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+      window.history.replaceState({}, '', `/#${id}`);
+      return;
+    }
+    navigate(`/#${id}`);
   };
 
   const navLinks = [
-    { id: 'about', label: t.nav.about },
-    { id: 'projects', label: t.nav.projects },
-    { id: 'portfolio', label: t.nav.portfolio },
-    { id: 'contact', label: t.nav.contact },
-  ];
+    { path: '/about', label: t.nav.about },
+    { path: '/academy', label: t.nav.academy },
+    { path: '/suppliers', label: t.nav.suppliers },
+    { path: '/careers', label: t.nav.careers },
+  ] as const;
 
   return (
     <footer className="border-t border-slate-200 bg-slate-50">
@@ -70,16 +75,34 @@ export function Footer() {
             <h4 className={columnHeading}>{t.footer.columns.navigation}</h4>
             <ul className="space-y-2">
               {navLinks.map((link) => (
-                <li key={link.id}>
+                <li key={link.path}>
                   <button
                     type="button"
-                    onClick={() => scrollTo(link.id)}
+                    onClick={() => navigate(link.path)}
                     className="focus-ring text-sm text-slate-600 transition-colors hover:text-[#1a2d4a]"
                   >
                     {link.label}
                   </button>
                 </li>
               ))}
+              <li>
+                <button
+                  type="button"
+                  onClick={() => goToHash('team')}
+                  className="focus-ring text-sm text-slate-600 transition-colors hover:text-[#1a2d4a]"
+                >
+                  {t.nav.team}
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => goToHash('contact')}
+                  className="focus-ring text-sm text-slate-600 transition-colors hover:text-[#1a2d4a]"
+                >
+                  {t.nav.contact}
+                </button>
+              </li>
             </ul>
           </div>
         </div>

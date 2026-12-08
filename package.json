@@ -4,9 +4,13 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview --host 127.0.0.1 --port 5173",
+    "vercel:link": "vercel link --yes --project voltix-website",
+    "deploy:prod": "echo 'Blocked: production alias voltix-website-psi.vercel.app is frozen. Use npm run deploy:staging or explicitly authorize a production publish.' && exit 1",
+    "deploy:staging": "vercel",
+    "deploy:logs": "vercel logs --follow"
   },
   "dependencies": {
     "framer-motion": "^12.4.7",

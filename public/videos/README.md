@@ -1,13 +1,13 @@
 # Hero background videos
 
-Drop your `.mp4` files here with these exact names:
+Web-optimized clips for the Home `HeroSlider`:
 
 | File | Slide |
 |---|---|
-| `hero-forge.mp4` | Slide 1 — Steel / Iron |
-| `hero-factory.mp4` | Slide 2 — EPC / Factory |
-| `hero-pipeline.mp4` | Slide 3 — Pipeline |
+| `hero-1.mp4` | Slide 1 |
+| `hero-2.mp4` | Slide 2 |
+| `hero-3.mp4` | Slide 3 |
 
-Recommended: H.264, 1920×1080, under 15 MB per clip for fast loading.
+Format: H.264 Main, `yuv420p`, muted, `+faststart`, max 1920px (or 1280px when needed), target under ~12–15 MB for mobile-friendly playback.
 
-Until videos are added, the hero falls back to poster images from `/public/images/`.
+Until a clip loads, the hero falls back to poster images from `/public/images/`.

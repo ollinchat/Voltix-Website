@@ -1,6 +1,7 @@
 import { DragEvent, FormEvent, useRef, useState } from 'react';
 import { useI18n } from '../../i18n';
-import { AnimateOnScroll } from '../ui/AnimateOnScroll';
+import { HomeReveal } from '../home/HomeReveal';
+import { MagneticButton } from '../home/MagneticButton';
 import { Toast } from '../ui/Toast';
 
 const HAIFA_BAY_MAP_EMBED =
@@ -42,7 +43,7 @@ function UploadIcon() {
 const fieldClass =
   'focus-ring w-full rounded-xl border-0 border-b-2 border-transparent bg-slate-50 px-4 py-3.5 text-sm text-slate-800 transition-colors placeholder:text-slate-400 focus:border-[#1a2d4a] focus:bg-white focus:outline-none';
 
-const labelClass = 'mb-2 block font-mono text-[10px] uppercase tracking-widest text-slate-500';
+const labelClass = 'mb-2 block text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500';
 
 export function CTA() {
   const { t } = useI18n();
@@ -92,24 +93,25 @@ export function CTA() {
         onDismiss={() => setToastVisible(false)}
       />
 
-      <section id="contact" className="relative bg-slate-50 py-16 md:py-20">
-        <div className="absolute inset-0 blueprint-grid opacity-40" />
+      <section id="contact" className="relative bg-[#F4F7FB] py-16 md:py-20">
+        <div className="pointer-events-none absolute -left-10 bottom-10 h-64 w-64 rounded-full bg-[#002147]/8 blur-3xl" />
+        <div className="absolute inset-0 blueprint-grid opacity-30" />
 
         <div className="relative mx-auto max-w-7xl px-6 md:px-12">
-          <AnimateOnScroll>
+          <HomeReveal>
             <header className="mb-10 text-center md:mb-12">
-              <span className="industrial-label mb-4 block">{t.cta.label}</span>
-              <h2 className="whitespace-pre-line text-3xl font-bold uppercase leading-tight tracking-wide text-[#1a2d4a] md:text-4xl">
+              <span className="industrial-label mb-4 block text-[#002147]">{t.cta.label}</span>
+              <h2 className="whitespace-pre-line text-3xl font-extrabold leading-tight tracking-tight text-[#002147] md:text-4xl">
                 {t.cta.title}
               </h2>
               <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg">
                 {t.cta.subtitle}
               </p>
             </header>
-          </AnimateOnScroll>
+          </HomeReveal>
 
-          <AnimateOnScroll delay={0.08}>
-            <div className="rounded-2xl border border-slate-100 bg-white p-10 shadow-xl md:p-12">
+          <HomeReveal delay={0.08}>
+            <div className="home-arch-card bg-white p-10 shadow-xl md:p-12">
               <div className="grid gap-12 lg:grid-cols-2 lg:items-stretch lg:gap-16 xl:gap-20">
                 <div className="flex flex-col gap-4">
                   <div className="flex min-h-[350px] flex-1 flex-col overflow-hidden rounded-xl border border-slate-200 shadow-sm lg:min-h-0">
@@ -126,7 +128,7 @@ export function CTA() {
                     href={WAZE_NAVIGATION_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="focus-ring flex w-full shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 font-mono text-[10px] font-semibold uppercase tracking-widest text-[#1a2d4a] transition-colors hover:border-[#1a2d4a] hover:bg-white"
+                    className="focus-ring flex w-full shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1a2d4a] transition-colors hover:border-[#1a2d4a] hover:bg-white"
                   >
                     {t.cta.wazeNavigate}
                     <span aria-hidden className="[dir=rtl]:rotate-180">
@@ -136,7 +138,7 @@ export function CTA() {
                 </div>
 
                 <div>
-                  <h3 className="mb-8 font-mono text-xs font-semibold uppercase tracking-[0.25em] text-[#1a2d4a]">
+                  <h3 className="mb-8 text-xs font-semibold uppercase tracking-[0.18em] text-[#1a2d4a]">
                     {t.footer.form.title}
                   </h3>
 
@@ -250,17 +252,18 @@ export function CTA() {
                       </div>
                     </div>
 
-                    <button
+                    <MagneticButton
                       type="submit"
-                      className="focus-ring w-full rounded-xl bg-[#1a2d4a] px-6 py-4 font-mono text-xs font-semibold uppercase tracking-widest text-white transition-colors hover:bg-[#152238]"
+                      className="group relative w-full overflow-hidden rounded-xl bg-[#1a2d4a] px-6 py-4 text-xs font-semibold uppercase tracking-[0.14em] text-white"
                     >
-                      {t.footer.form.submit}
-                    </button>
+                      <span className="absolute inset-0 origin-left scale-x-0 bg-[#00A8E8] transition-transform duration-500 group-hover:scale-x-100" />
+                      <span className="relative z-10">{t.footer.form.submit}</span>
+                    </MagneticButton>
                   </form>
                 </div>
               </div>
             </div>
-          </AnimateOnScroll>
+          </HomeReveal>
         </div>
       </section>
     </>

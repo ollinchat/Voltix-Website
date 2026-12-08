@@ -8,14 +8,13 @@ export interface Translation {
     tagline: string;
   };
   nav: {
+    home: string;
     about: string;
-    synergy: string;
+    academy: string;
     team: string;
-    projects: string;
-    portfolio: string;
-    credibility: string;
     contact: string;
-    joinUs: string;
+    careers: string;
+    suppliers: string;
   };
   hero: {
     slides: Array<{
@@ -30,8 +29,47 @@ export interface Translation {
     label: string;
     title: string;
     description: string;
-    stats: Array<{ value: string; label: string }>;
+    fullStoryCta: string;
+    stats: Array<{
+      value: string;
+      label: string;
+      target?: number;
+      prefix?: string;
+      suffix?: string;
+    }>;
+    specializations: string[];
     pillars: Array<{ title: string; description: string }>;
+  };
+  lifecycle: {
+    label: string;
+    title: string;
+    subtitle: string;
+    steps: Array<{ id: string; title: string; detail: string }>;
+    domainsLabel: string;
+    domains: Array<{
+      title: string;
+      summary: string;
+      highlights: string[];
+    }>;
+  };
+  flagship: {
+    label: string;
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    packages: string;
+    specs: Array<{ label: string; value: string }>;
+    cta: string;
+  };
+  homeKinetic: {
+    partnersLabel: string;
+    partnersTitle: string;
+    lifecycleTab: string;
+    domainsTab: string;
+    featuredMetric: string;
+    scrollZoom: {
+      headline: string;
+    };
   };
   synergy: {
     label: string;
@@ -42,19 +80,125 @@ export interface Translation {
       body: string;
     };
   };
+  academy: {
+    preview: {
+      label: string;
+      title: string;
+      subtitle: string;
+      metricLabel: string;
+      metricValue: string;
+      timelineLabel: string;
+      milestones: string[];
+      cta: string;
+      facilityAlt: string;
+    };
+    page: {
+      documentTitle: string;
+      cleanupTitle: string;
+      backToHome: string;
+      label: string;
+      title: string;
+      subtitle: string;
+      moduleLabel: string;
+      steps: Array<{ title: string; description: string }>;
+      safetyTitle: string;
+      safetyBody: string;
+      honors: string[];
+      compliance: string[];
+      diversityTitle: string;
+      diversityBody: string;
+      languages: string[];
+      workforceAlt: string;
+    };
+  };
+  careers: {
+    documentTitle: string;
+    cleanupTitle: string;
+    backToHome: string;
+    label: string;
+    title: string;
+    subtitle: string;
+    openPositions: string;
+    positionsAvailable: string;
+    generalApplication: {
+      title: string;
+      description: string;
+      cta: string;
+    };
+    applyNow: string;
+    close: string;
+    overview: string;
+    requirements: string;
+    form: {
+      title: string;
+      applyingFor: string;
+      fullName: string;
+      city: string;
+      email: string;
+      phone: string;
+      resume: string;
+      resumeHint: string;
+      resumePlaceholder: string;
+      submit: string;
+    };
+    toast: {
+      title: string;
+      message: string;
+    };
+  };
+  suppliers: {
+    documentTitle: string;
+    cleanupTitle: string;
+    backToHome: string;
+    label: string;
+    title: string;
+    subtitle: string;
+    partnerTypes: {
+      title: string;
+      items: Array<{ title: string; description: string }>;
+    };
+    form: {
+      title: string;
+      companyName: string;
+      taxId: string;
+      contactName: string;
+      contactEmail: string;
+      contactPhone: string;
+      category: string;
+      categoryPlaceholder: string;
+      categories: {
+        steelProcurement: string;
+        pipingFittings: string;
+        machiningTools: string;
+        specializedServices: string;
+      };
+      attachment: string;
+      attachmentHint: string;
+      attachmentPlaceholder: string;
+      attachmentSelected: string;
+      message: string;
+      submit: string;
+    };
+    toast: {
+      title: string;
+      message: string;
+    };
+  };
   team: {
     label: string;
     title: string;
     subtitle: string;
     members: Array<{
+      id: string;
       name: string;
       role: string;
-      specialty: string;
+      image: string;
     }>;
   };
   projects: {
     label: string;
     title: string;
+    subtitle: string;
     backToProjects: string;
     detail: {
       datasheet: string;
@@ -89,7 +233,9 @@ export interface Translation {
       'najami' | 'zatout',
       {
         name: string;
+        focus: string;
         description: string;
+        capabilities: string[];
       }
     >;
   };

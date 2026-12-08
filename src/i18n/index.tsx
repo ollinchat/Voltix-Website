@@ -7,18 +7,23 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { ar } from './ar';
 import {
   DEFAULT_LOCALE,
   isRtlLocale,
   isValidLocale,
 } from './config';
-import { en } from './en';
-import { he } from './he';
-import { ru } from './ru';
+import enJson from '../locales/en.json';
+import heJson from '../locales/he.json';
+import ruJson from '../locales/ru.json';
+import arJson from '../locales/ar.json';
 import type { Locale, Translation } from './types';
 
-const translations: Record<Locale, Translation> = { en, he, ru, ar };
+const translations: Record<Locale, Translation> = {
+  en: enJson as Translation,
+  he: heJson as Translation,
+  ru: ruJson as Translation,
+  ar: arJson as Translation,
+};
 
 interface I18nContextValue {
   locale: Locale;

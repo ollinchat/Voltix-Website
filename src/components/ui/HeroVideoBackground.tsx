@@ -1,4 +1,10 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import {
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+  type VideoHTMLAttributes,
+} from 'react';
 
 interface HeroVideoBackgroundProps {
   src: string;
@@ -26,13 +32,28 @@ export function HeroVideoBackground({
     const video = videoRef.current;
     if (!video) return;
 
+    video.muted = true;
+    video.defaultMuted = true;
+    video.setAttribute('muted', '');
+    video.setAttribute('playsinline', 'true');
+    video.setAttribute('webkit-playsinline', 'true');
+  }, [src]);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
     if (active) {
       setUsePoster(false);
+      video.muted = true;
       video.currentTime = 0;
-      video.play().catch(() => {
-        setUsePoster(true);
-        onMediaFallback?.();
-      });
+      const playPromise = video.play();
+      if (playPromise) {
+        playPromise.catch(() => {
+          setUsePoster(true);
+          onMediaFallback?.();
+        });
+      }
     } else {
       video.pause();
     }
@@ -63,8 +84,10 @@ export function HeroVideoBackground({
       loop={loop}
       muted
       playsInline
+      // Legacy iOS Safari autoplay attribute
+      {...({ 'webkit-playsinline': 'true' } as VideoHTMLAttributes<HTMLVideoElement>)}
       poster={poster}
-      preload="auto"
+      preload="metadata"
       onError={() => {
         setUsePoster(true);
         onMediaFallback?.();
@@ -91,11 +114,10 @@ interface HeroVideoOverlayProps {
 
 export function HeroVideoOverlay({ className = '' }: HeroVideoOverlayProps) {
   return (
-    <div className={`pointer-events-none absolute inset-0 ${className}`} aria-hidden>
-      <div className="absolute inset-0 bg-[#1a2d4a]/[0.05]" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_50%,rgba(255,255,255,0.92)_0%,rgba(255,255,255,0.75)_45%,rgba(248,250,252,0.55)_100%)]" />
-      <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/60 to-white/30" />
-    </div>
+    <div
+      className={`pointer-events-none absolute inset-0 z-10 bg-gradient-to-r from-slate-950/85 via-slate-900/65 to-transparent ${className}`}
+      aria-hidden
+    />
   );
 }
 

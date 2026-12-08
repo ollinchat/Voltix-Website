@@ -5,9 +5,20 @@ import { AnimateOnScroll } from '../ui/AnimateOnScroll';
 
 const PARTNER_ORDER: CredibilityPartnerId[] = ['najami', 'zatout'];
 
+const PARTNER_LOGOS: Record<CredibilityPartnerId, { src: string; alt: string }> = {
+  najami: {
+    src: '/images/sami-najami-logo.png',
+    alt: 'Sami Najami Engineering and Projects',
+  },
+  zatout: {
+    src: '/images/sami-zatout-logo.png',
+    alt: 'Zatout Group',
+  },
+};
+
 function RankingBadges() {
   return (
-    <div className="mb-4 inline-flex items-center gap-3 self-start rounded-lg border border-slate-200/60 bg-slate-50 px-3 py-2">
+    <div className="inline-flex items-center gap-3 rounded-lg border border-slate-200/60 bg-slate-50 px-3 py-2">
       <img
         src={images.credibility.duns100}
         alt="DUNS 100 — The Standard of Achievement"
@@ -42,25 +53,57 @@ export function Credibility() {
             <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-slate-600 md:text-lg">
               {t.credibility.subtitle}
             </p>
+            <div className="mt-8 flex justify-center">
+              <RankingBadges />
+            </div>
           </header>
         </AnimateOnScroll>
 
-        <div className="grid gap-8 md:grid-cols-2">
+        <div className="grid items-stretch gap-8 md:grid-cols-2">
           {PARTNER_ORDER.map((partnerId, i) => {
             const partner = t.credibility.partners[partnerId];
             const profiles = CREDIBILITY_PROFILES[partnerId];
+            const logo = PARTNER_LOGOS[partnerId];
 
             return (
-              <AnimateOnScroll key={partnerId} delay={i * 0.1}>
-                <article className="flex h-full flex-col border border-slate-100 border-s-4 border-s-[#1a2d4a] bg-white p-8 shadow-md">
-                  <RankingBadges />
-                  <h3 className="mb-4 text-xl font-black uppercase tracking-wide text-[#1a2d4a] md:text-2xl">
-                    {partner.name}
-                  </h3>
-                  <p className="mb-8 flex-1 text-sm leading-relaxed text-slate-600 md:text-base">
+              <AnimateOnScroll key={partnerId} delay={i * 0.1} className="h-full">
+                <article className="flex h-full flex-col border border-slate-100 border-s-4 border-s-[#1a2d4a] bg-white p-8 shadow-md md:p-10">
+                  <div className="mb-6 border-b border-slate-100 pb-6">
+                    <div className="mb-6 flex min-h-16 items-center rounded-lg border border-slate-100 bg-slate-50 px-4 py-3 text-left">
+                      <img
+                        src={logo.src}
+                        alt={logo.alt}
+                        className="h-16 w-auto max-w-full object-contain object-left"
+                      />
+                    </div>
+                    <p className="font-mono text-[10px] uppercase tracking-widest text-voltix-600">
+                      {String(i + 1).padStart(2, '0')} — Principal Partner
+                    </p>
+                    <h3 className="mt-3 text-2xl font-black uppercase tracking-wide text-[#1a2d4a] md:text-3xl">
+                      {partner.name}
+                    </h3>
+                    <p className="mt-3 font-mono text-[10px] font-semibold uppercase tracking-widest text-slate-500">
+                      {partner.focus}
+                    </p>
+                  </div>
+
+                  <p className="min-h-[5.5rem] text-sm leading-relaxed text-slate-600 md:min-h-[6rem] md:text-base">
                     {partner.description}
                   </p>
-                  <div className="grid grid-cols-2 gap-4">
+
+                  <ul className="mt-8 flex-1 space-y-3 border-t border-slate-100 pt-8">
+                    {partner.capabilities.map((capability) => (
+                      <li
+                        key={capability}
+                        className="flex gap-3 text-sm leading-relaxed text-slate-600 md:text-base"
+                      >
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-voltix-600" aria-hidden />
+                        <span>{capability}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="mt-8 grid grid-cols-2 gap-4 border-t border-slate-100 pt-8">
                     <a
                       href={profiles.duns}
                       target="_blank"

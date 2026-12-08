@@ -1,12 +1,28 @@
 import { motion } from 'framer-motion';
 import { useEffect } from 'react';
 import { ProjectHeader } from '../components/layout/ProjectHeader';
-import { getProjectById } from '../data/projects';
+import { getProjectById, getProjectMediaItems, type ProjectMedia } from '../data/projects';
 import { useI18n } from '../i18n';
 import { navigateToProjects } from '../lib/navigation';
 
 interface ProjectPageProps {
   id: string;
+}
+
+function ProjectDetailMedia({ media, alt, className }: { media: ProjectMedia; alt: string; className: string }) {
+  if (media.mediaType === 'video') {
+    return (
+      <video
+        src={media.mediaUrl}
+        controls
+        playsInline
+        className={className}
+        aria-label={alt}
+      />
+    );
+  }
+
+  return <img src={media.mediaUrl} alt={alt} className={className} />;
 }
 
 export function ProjectPage({ id }: ProjectPageProps) {
@@ -45,15 +61,18 @@ export function ProjectPage({ id }: ProjectPageProps) {
     );
   }
 
+  const mediaItems = getProjectMediaItems(project);
+  const [hero, ...gallery] = mediaItems;
+
   const rows = [
     { label: t.projects.detail.projectName, value: project.title },
-    { label: t.projects.detail.client, value: project.client },
-    { label: t.projects.detail.timeline, value: project.dates },
+    { label: t.projects.detail.client, value: project.clientName },
+    { label: t.projects.detail.timeline, value: project.year },
     { label: t.projects.detail.location, value: project.location },
-    { label: t.projects.detail.scope, value: project.fullDetails },
+    ...(project.fullDetails
+      ? [{ label: t.projects.detail.scope, value: project.fullDetails }]
+      : []),
   ];
-
-  const [hero, ...gallery] = project.images;
 
   return (
     <>
@@ -78,9 +97,26 @@ export function ProjectPage({ id }: ProjectPageProps) {
             </button>
 
             <span className="industrial-label mb-4 block">{t.projects.label}</span>
+            <p className="mb-3 font-mono text-[10px] font-semibold uppercase tracking-widest text-[#1a2d4a]">
+              {project.category}
+            </p>
             <h1 className="text-3xl font-black uppercase leading-tight tracking-wide text-[#1a2d4a] md:text-4xl lg:text-5xl">
               {project.title}
             </h1>
+            <div className="mt-6 flex max-w-md items-start gap-3 border border-slate-100 bg-slate-50 p-4">
+              <img
+                src={project.executedBy === 'najami' ? '/images/sami-najami-logo.png' : '/images/sami-zatout-logo.png'}
+                className="h-6 w-auto shrink-0 object-contain"
+                alt=""
+              />
+              <p className="text-xs font-medium leading-relaxed text-slate-600">
+                This project was executed by{' '}
+                {project.executedBy === 'najami'
+                  ? 'Sami Najami Engineering & Projects L.T.D'
+                  : 'Zatout Group'}
+                .
+              </p>
+            </div>
           </motion.div>
 
           <motion.div
@@ -91,21 +127,21 @@ export function ProjectPage({ id }: ProjectPageProps) {
           >
             <div className="grid gap-3 md:gap-4">
               <div className="overflow-hidden border border-slate-100 bg-slate-100 shadow-md">
-                <img
-                  src={hero}
+                <ProjectDetailMedia
+                  media={hero}
                   alt={project.title}
                   className="aspect-[21/9] w-full object-cover"
                 />
               </div>
               {gallery.length > 0 && (
                 <div className="grid gap-3 sm:grid-cols-2 md:gap-4">
-                  {gallery.map((src) => (
+                  {gallery.map((media) => (
                     <div
-                      key={src}
+                      key={`${media.mediaType}-${media.mediaUrl}`}
                       className="overflow-hidden border border-slate-100 bg-slate-100 shadow-md"
                     >
-                      <img
-                        src={src}
+                      <ProjectDetailMedia
+                        media={media}
                         alt={project.title}
                         className="aspect-[4/3] w-full object-cover"
                       />

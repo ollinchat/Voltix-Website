@@ -2,15 +2,26 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { useState } from 'react';
 import { useI18n } from '../../i18n';
 import { useScrollSpy } from '../../hooks/useScrollSpy';
+import { usePathname } from '../../hooks/usePathname';
 import { LanguageToggle } from '../ui/LanguageToggle';
+import { isHomePath, navigate, navigateHome, normalizePath } from '../../lib/navigation';
 import { Logo } from '../ui/Logo';
 
-const SECTION_IDS = ['about', 'synergy', 'projects', 'team', 'portfolio', 'credibility', 'contact'];
+const HOME_SECTION_IDS = ['about', 'lifecycle', 'flagship', 'academy', 'team', 'contact'];
+
+type NavItem =
+  | { key: string; label: string; kind: 'home' }
+  | { key: string; label: string; kind: 'route'; path: string }
+  | { key: string; label: string; kind: 'section'; id: string }
+  | { key: string; label: string; kind: 'contact' };
 
 export function Header() {
   const { t } = useI18n();
+  const pathname = usePathname();
+  const normalizedPath = normalizePath(pathname);
+  const onHomePage = isHomePath(pathname);
   const [menuOpen, setMenuOpen] = useState(false);
-  const activeId = useScrollSpy(SECTION_IDS);
+  const activeId = useScrollSpy(HOME_SECTION_IDS);
   const { scrollY } = useScroll();
   const headerBg = useTransform(scrollY, [0, 80], ['rgba(255,255,255,0)', 'rgba(255,255,255,0.95)']);
   const headerBorder = useTransform(
@@ -19,18 +30,84 @@ export function Header() {
     ['rgba(26,45,74,0)', 'rgba(26,45,74,0.1)'],
   );
 
-  const navItems = [
-    { id: 'about', label: t.nav.about },
-    { id: 'synergy', label: t.nav.synergy },
-    { id: 'projects', label: t.nav.projects },
-    { id: 'team', label: t.nav.team },
-    { id: 'portfolio', label: t.nav.portfolio },
-    { id: 'credibility', label: t.nav.credibility },
+  const navItems: NavItem[] = [
+    { key: 'home', label: t.nav.home, kind: 'home' },
+    { key: 'about', label: t.nav.about, kind: 'route', path: '/about' },
+    { key: 'academy', label: t.nav.academy, kind: 'route', path: '/academy' },
+    { key: 'team', label: t.nav.team, kind: 'section', id: 'team' },
+    { key: 'contact', label: t.nav.contact, kind: 'contact' },
   ];
 
-  const scrollTo = (id: string) => {
+  const isActive = (item: NavItem) => {
+    if (item.kind === 'home') {
+      return onHomePage && (activeId === 'about' || activeId === 'hero' || !activeId);
+    }
+    if (item.kind === 'contact') {
+      return onHomePage && activeId === 'contact';
+    }
+    if (item.kind === 'section') {
+      return onHomePage && activeId === item.id;
+    }
+    if (item.path === '/about') {
+      return normalizedPath === '/about' || normalizedPath.startsWith('/projects/');
+    }
+    return normalizedPath === item.path;
+  };
+
+  const goHomeAbout = () => {
     setMenuOpen(false);
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+    if (onHomePage) {
+      document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
+      window.history.replaceState({}, '', '/#about');
+      return;
+    }
+    navigate('/#about');
+  };
+
+  const goToContact = () => {
+    setMenuOpen(false);
+    if (onHomePage) {
+      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+      window.history.replaceState({}, '', '/#contact');
+      return;
+    }
+    navigate('/#contact');
+  };
+
+  const goToSection = (id: string) => {
+    setMenuOpen(false);
+    if (onHomePage) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+      window.history.replaceState({}, '', `/#${id}`);
+      return;
+    }
+    navigate(`/#${id}`);
+  };
+
+  const goToRoute = (path: string) => {
+    setMenuOpen(false);
+    navigate(path);
+  };
+
+  const goHome = () => {
+    setMenuOpen(false);
+    navigateHome();
+  };
+
+  const onNavClick = (item: NavItem) => {
+    if (item.kind === 'home') {
+      goHomeAbout();
+      return;
+    }
+    if (item.kind === 'contact') {
+      goToContact();
+      return;
+    }
+    if (item.kind === 'section') {
+      goToSection(item.id);
+      return;
+    }
+    goToRoute(item.path);
   };
 
   return (
@@ -39,39 +116,55 @@ export function Header() {
       className="fixed inset-x-0 top-0 z-50 border-b border-transparent backdrop-blur-md"
     >
       <div className="mx-auto flex h-20 max-w-[1600px] items-center justify-between px-6 md:px-12 lg:px-20">
-        <button onClick={() => scrollTo('hero')} className="focus-ring flex shrink-0 items-center" aria-label="Home">
+        <a
+          href="/"
+          onClick={(event) => {
+            event.preventDefault();
+            goHome();
+          }}
+          className="focus-ring flex shrink-0 items-center"
+          aria-label="Home"
+        >
           <Logo size="nav" />
-        </button>
+        </a>
 
         <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Main navigation">
-          {navItems.map((item) => (
-            <button
-              key={item.id}
-              onClick={() => scrollTo(item.id)}
-              className={`focus-ring relative px-3 py-2 font-mono text-[10px] font-medium uppercase tracking-widest transition-colors ${
-                activeId === item.id
-                  ? 'text-voltix-600'
-                  : 'text-voltix-500 hover:text-voltix-800'
-              }`}
-            >
-              {item.label}
-              {activeId === item.id && (
-                <motion.div
-                  layoutId="nav-indicator"
-                  className="absolute inset-x-3 -bottom-px h-px bg-voltix-600"
-                />
-              )}
-            </button>
-          ))}
+          {navItems.map((item) => {
+            const active = isActive(item);
+
+            return (
+              <button
+                key={item.key}
+                onClick={() => onNavClick(item)}
+                className={`focus-ring relative px-3 py-2 font-mono text-[10px] font-medium uppercase tracking-widest transition-colors ${
+                  active ? 'text-voltix-600' : 'text-voltix-500 hover:text-voltix-800'
+                }`}
+              >
+                {item.label}
+                {active && (
+                  <motion.div
+                    layoutId="nav-indicator"
+                    className="absolute inset-x-3 -bottom-px h-px bg-voltix-600"
+                  />
+                )}
+              </button>
+            );
+          })}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3">
           <LanguageToggle />
           <button
-            onClick={() => scrollTo('contact')}
-            className="focus-ring border border-voltix-600 bg-voltix-600 px-5 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:border-voltix-hover hover:bg-voltix-hover"
+            onClick={() => goToRoute('/suppliers')}
+            className="focus-ring hidden border border-voltix-600 bg-transparent px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest text-voltix-600 transition-all hover:border-voltix-hover hover:bg-voltix-600 hover:text-white sm:inline-block"
           >
-            {t.nav.joinUs}
+            {t.nav.suppliers}
+          </button>
+          <button
+            onClick={() => goToRoute('/careers')}
+            className="focus-ring border border-voltix-600 bg-voltix-600 px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:border-voltix-hover hover:bg-voltix-hover sm:px-5"
+          >
+            {t.nav.careers}
           </button>
           <button
             onClick={() => setMenuOpen(!menuOpen)}
@@ -94,18 +187,24 @@ export function Header() {
         <div className="flex flex-col px-6 py-4">
           {navItems.map((item) => (
             <button
-              key={item.id}
-              onClick={() => scrollTo(item.id)}
+              key={item.key}
+              onClick={() => onNavClick(item)}
               className="focus-ring border-b border-voltix-100 py-4 text-start font-mono text-xs uppercase tracking-widest text-voltix-600 hover:text-voltix-900"
             >
               {item.label}
             </button>
           ))}
           <button
-            onClick={() => scrollTo('contact')}
-            className="focus-ring mt-4 border border-voltix-600 bg-voltix-600 py-3 font-mono text-xs font-bold uppercase tracking-widest text-white"
+            onClick={() => goToRoute('/suppliers')}
+            className="focus-ring mt-4 border border-voltix-600 bg-transparent py-3 font-mono text-xs font-bold uppercase tracking-widest text-voltix-600"
           >
-            {t.nav.joinUs}
+            {t.nav.suppliers}
+          </button>
+          <button
+            onClick={() => goToRoute('/careers')}
+            className="focus-ring mt-3 border border-voltix-600 bg-voltix-600 py-3 font-mono text-xs font-bold uppercase tracking-widest text-white"
+          >
+            {t.nav.careers}
           </button>
         </div>
       </motion.nav>

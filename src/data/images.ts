@@ -7,6 +7,7 @@ export const images = {
     '/images/hero-factory.jpg',
     '/images/hero-pipeline.jpg',
   ],
+  academyWorkers: '/images/factory-workers-voltix.jpg',
   about: '/images/about-industrial.jpg',
   /** Remote fallback if the local about image is missing or fails to load */
   aboutFallback:
