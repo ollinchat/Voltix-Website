@@ -62,11 +62,15 @@ export interface Translation {
     cta: string;
   };
   homeKinetic: {
-    partnersLabel: string;
-    partnersTitle: string;
     lifecycleTab: string;
     domainsTab: string;
     featuredMetric: string;
+    network: {
+      label: string;
+      title: string;
+      subtitle: string;
+      cards: Array<{ title: string; description: string }>;
+    };
   };
   synergy: {
     label: string;

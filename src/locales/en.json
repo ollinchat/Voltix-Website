@@ -191,11 +191,32 @@
     "cta": "Explore Full Project Record"
   },
   "homeKinetic": {
-    "partnersLabel": "03 — Trusted Partners",
-    "partnersTitle": "Industrial Delivery Network",
     "lifecycleTab": "Lifecycle Phases",
     "domainsTab": "Core Domains",
-    "featuredMetric": "800 MW Power Plant EPC"
+    "featuredMetric": "800 MW Power Plant EPC",
+    "network": {
+      "label": "03 — EXECUTION NETWORK",
+      "title": "A Unified Industrial Ecosystem",
+      "subtitle": "Backed by deep-rooted industry relationships, certified supply chains, and multi-disciplinary engineering reach across Israel's most complex energy and infrastructure projects.",
+      "cards": [
+        {
+          "title": "Power & OEM Alignment",
+          "description": "Direct technical coordination with global turbine, HRSG, and utility-scale power island manufacturers."
+        },
+        {
+          "title": "Heavy Supply Chain",
+          "description": "Integrated access to structural steel fabrication yards, alloy piping mills, and heavy-lift crane fleets."
+        },
+        {
+          "title": "Certified QA & Engineering",
+          "description": "Multi-station LOD 400 BIM modeling, NDT weld inspection, and international code compliance."
+        },
+        {
+          "title": "National Mobilization",
+          "description": "Rapid deployment of 630+ organic engineers, certified welders, and field commanders nationwide."
+        }
+      ]
+    }
   },
   "synergy": {
     "label": "02 — JV Synergy",

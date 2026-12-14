@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { Header } from '../components/layout/Header';
 import { Footer } from '../components/layout/Footer';
 import { ScrollProgress } from '../components/home/ScrollProgress';
-import { HomePartnersMarquee } from '../components/home/HomePartnersMarquee';
+import { ExecutionNetwork } from '../components/home/ExecutionNetwork';
 import { HeroSlider } from '../components/sections/HeroSlider';
 import { About } from '../components/sections/About';
 import { FlagshipSpotlight } from '../components/sections/FlagshipSpotlight';
@@ -28,7 +28,7 @@ export function HomePage() {
         <HeroSlider />
         <About />
         <FlagshipSpotlight />
-        <HomePartnersMarquee />
+        <ExecutionNetwork />
         <AcademyPreview />
         <Team />
         <CTA />
