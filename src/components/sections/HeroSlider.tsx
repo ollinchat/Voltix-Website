@@ -105,9 +105,9 @@ export function HeroSlider() {
     <section
       ref={sectionRef}
       id="hero"
-      className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-[#050D1A]"
+      className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-[#0A121E]"
     >
-      <motion.div className="absolute inset-0" style={{ scale: videoScale, y: videoY }}>
+      <motion.div className="absolute inset-0 bg-[#0A121E]" style={{ scale: videoScale, y: videoY }}>
         {slides.map((slide, i) => (
           <HeroVideoSlide key={slide.video} visible={i === current}>
             <HeroVideoBackground

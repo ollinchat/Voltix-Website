@@ -1,5 +1,3 @@
-import { images } from './images';
-
 /** Hero background videos — drop .mp4 files into /public/videos/ */
 export const heroVideos = [
   '/videos/hero-1.mp4',
@@ -7,8 +5,12 @@ export const heroVideos = [
   '/videos/hero-3.mp4',
 ] as const;
 
-/** Poster fallbacks when video is loading or unavailable */
-export const heroPosters = images.hero;
+/** First-frame posters extracted from the matching hero videos (never stock photos) */
+export const heroPosters = [
+  '/videos/poster-1.jpg',
+  '/videos/poster-2.jpg',
+  '/videos/poster-3.jpg',
+] as const;
 
 /** Synergy section featured video */
 export const synergyVideo = '/videos/jv-synergy-execution.mp4';

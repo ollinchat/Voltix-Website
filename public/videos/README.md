@@ -2,12 +2,12 @@
 
 Web-optimized clips for the Home `HeroSlider`:
 
-| File | Slide |
-|---|---|
-| `hero-1.mp4` | Slide 1 |
-| `hero-2.mp4` | Slide 2 |
-| `hero-3.mp4` | Slide 3 |
+| File | Slide | Matching poster |
+|---|---|---|
+| `hero-1.mp4` | Slide 1 | `poster-1.jpg` (first frame) |
+| `hero-2.mp4` | Slide 2 | `poster-2.jpg` (first frame) |
+| `hero-3.mp4` | Slide 3 | `poster-3.jpg` (first frame) |
 
-Format: H.264 Main, `yuv420p`, muted, `+faststart`, max 1920px (or 1280px when needed), target under ~12–15 MB for mobile-friendly playback.
+Format: H.264 Main, `yuv420p`, muted, `+faststart`, max 1920px (or 1280px when needed).
 
-Until a clip loads, the hero falls back to poster images from `/public/images/`.
+Posters are extracted from the matching video first frame — never unrelated stock photos.

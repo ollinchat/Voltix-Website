@@ -1,4 +1,10 @@
-import { useEffect, useRef, type ReactNode, type VideoHTMLAttributes } from 'react';
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  type ReactNode,
+  type VideoHTMLAttributes,
+} from 'react';
 
 interface HeroVideoBackgroundProps {
   src: string;
@@ -10,7 +16,17 @@ interface HeroVideoBackgroundProps {
   onMediaFallback?: () => void;
 }
 
-/** Always renders a real <video> (never swaps to <img>) for reliable mobile autoplay. */
+function unlockMutedPlayback(video: HTMLVideoElement) {
+  video.muted = true;
+  video.defaultMuted = true;
+  video.playsInline = true;
+  video.setAttribute('muted', '');
+  video.setAttribute('playsinline', 'true');
+  video.setAttribute('webkit-playsinline', 'true');
+  video.setAttribute('x5-playsinline', 'true');
+}
+
+/** Always renders a real <video> with matching first-frame poster — never stock photos. */
 export function HeroVideoBackground({
   src,
   poster,
@@ -22,15 +38,23 @@ export function HeroVideoBackground({
 }: HeroVideoBackgroundProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
+  const tryPlay = useCallback(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    unlockMutedPlayback(video);
+    const playPromise = video.play();
+    if (playPromise) {
+      playPromise.catch(() => {
+        // Keep the <video> mounted; never swap to an unrelated static image.
+        onMediaFallback?.();
+      });
+    }
+  }, [onMediaFallback]);
+
   useEffect(() => {
     const video = videoRef.current;
     if (!video) return;
-
-    video.muted = true;
-    video.defaultMuted = true;
-    video.setAttribute('muted', '');
-    video.setAttribute('playsinline', 'true');
-    video.setAttribute('webkit-playsinline', 'true');
+    unlockMutedPlayback(video);
   }, [src]);
 
   useEffect(() => {
@@ -42,38 +66,42 @@ export function HeroVideoBackground({
       return;
     }
 
-    video.muted = true;
-    const tryPlay = () => {
-      video.muted = true;
-      const playPromise = video.play();
-      if (playPromise) {
-        playPromise.catch(() => {
-          // Keep the <video> mounted; retry once after a tick for iOS quirks.
-          window.setTimeout(() => {
-            video.muted = true;
-            video.play().catch(() => onMediaFallback?.());
-          }, 120);
-        });
+    unlockMutedPlayback(video);
+
+    const onReady = () => {
+      try {
+        video.currentTime = 0;
+      } catch {
+        /* ignore seek race on some mobile browsers */
       }
+      tryPlay();
     };
 
-    try {
-      if (video.readyState >= 2) {
-        video.currentTime = 0;
-        tryPlay();
-      } else {
-        const onReady = () => {
-          video.currentTime = 0;
-          tryPlay();
-        };
-        video.addEventListener('loadeddata', onReady, { once: true });
-        video.load();
-        return () => video.removeEventListener('loadeddata', onReady);
-      }
-    } catch {
-      tryPlay();
+    if (video.readyState >= 2) {
+      onReady();
+      return;
     }
-  }, [active, src, onMediaFallback]);
+
+    video.addEventListener('loadeddata', onReady, { once: true });
+    video.load();
+    return () => video.removeEventListener('loadeddata', onReady);
+  }, [active, src, tryPlay]);
+
+  // iOS Low Power Mode / deferred autoplay: unlock on first user gesture
+  useEffect(() => {
+    if (!active) return;
+
+    const resume = () => {
+      tryPlay();
+    };
+
+    window.addEventListener('touchstart', resume, { once: true, passive: true });
+    window.addEventListener('scroll', resume, { once: true, passive: true });
+    return () => {
+      window.removeEventListener('touchstart', resume);
+      window.removeEventListener('scroll', resume);
+    };
+  }, [active, tryPlay]);
 
   return (
     <video
@@ -86,7 +114,10 @@ export function HeroVideoBackground({
       muted
       playsInline
       preload="auto"
-      {...({ 'webkit-playsinline': 'true' } as VideoHTMLAttributes<HTMLVideoElement>)}
+      {...({
+        'webkit-playsinline': 'true',
+        'x5-playsinline': 'true',
+      } as VideoHTMLAttributes<HTMLVideoElement>)}
       onError={() => onMediaFallback?.()}
       onEnded={() => {
         if (active) onEnded?.();
@@ -96,7 +127,7 @@ export function HeroVideoBackground({
         if (!video || !active) return;
         onTimeUpdate?.(video.currentTime, video.duration || 0);
       }}
-      className="absolute inset-0 h-full w-full object-cover"
+      className="absolute inset-0 h-full w-full bg-[#0A121E] object-cover"
       aria-hidden
     />
   );
@@ -124,7 +155,7 @@ export function HeroVideoSlide({
 }) {
   return (
     <div
-      className={`absolute inset-0 transition-opacity duration-700 ease-out ${
+      className={`absolute inset-0 bg-[#0A121E] transition-opacity duration-700 ease-out ${
         visible ? 'opacity-100' : 'pointer-events-none opacity-0'
       }`}
       aria-hidden={!visible}
