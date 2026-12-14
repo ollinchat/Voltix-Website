@@ -39,7 +39,7 @@ export function FlagshipSpotlight() {
                 {t.flagship.label}
               </span>
               <p className="text-sm font-medium text-white/55">{t.flagship.eyebrow}</p>
-              <h2 className="mt-3 font-extrabold uppercase leading-[0.95] tracking-tight text-[clamp(3rem,6vw,5.5rem)]">
+              <h2 className="mt-3 max-w-xl text-3xl font-extrabold uppercase leading-[1.12] tracking-tight sm:text-4xl lg:text-[2.75rem]">
                 {t.flagship.title}
               </h2>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-white/70 md:text-lg">
