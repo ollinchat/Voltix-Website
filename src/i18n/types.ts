@@ -96,6 +96,10 @@ export interface Translation {
       subtitle: string;
       pillarLabel: string;
       pillars: Array<{ title: string; description: string }>;
+      recognitionLabel: string;
+      recognitionTitle: string;
+      recognitionBody: string;
+      recognitionAlt: string;
       certificationsLabel: string;
       certifications: string[];
       careersCta: string;

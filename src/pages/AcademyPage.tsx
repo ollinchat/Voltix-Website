@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { useEffect } from 'react';
 import { Footer } from '../components/layout/Footer';
 import { Header } from '../components/layout/Header';
+import { images } from '../data/images';
 import { useI18n } from '../i18n';
 import { navigate } from '../lib/navigation';
 
@@ -78,6 +79,29 @@ export function AcademyPage() {
                 </p>
               </article>
             ))}
+          </section>
+
+          <section className="mb-12 overflow-hidden border border-slate-100 bg-white shadow-md md:mb-16">
+            <div className="grid items-stretch lg:grid-cols-[1.15fr_0.85fr]">
+              <div className="relative min-h-[280px] bg-slate-100 md:min-h-[360px]">
+                <img
+                  src={images.academyWorkers}
+                  alt={t.academy.page.recognitionAlt}
+                  className="absolute inset-0 h-full w-full object-cover object-center"
+                />
+              </div>
+              <div className="flex flex-col justify-center p-8 md:p-10">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#00A8E8]">
+                  {t.academy.page.recognitionLabel}
+                </p>
+                <h2 className="mt-3 text-2xl font-extrabold leading-tight tracking-tight text-[#1a2d4a] md:text-3xl">
+                  {t.academy.page.recognitionTitle}
+                </h2>
+                <p className="mt-4 text-sm leading-relaxed text-slate-600 md:text-base md:leading-[1.85]">
+                  {t.academy.page.recognitionBody}
+                </p>
+              </div>
+            </div>
           </section>
 
           <section className="mb-10 border border-slate-100 bg-[#F8FAFC] p-8 md:p-10">
