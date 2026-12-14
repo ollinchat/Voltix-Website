@@ -36,6 +36,7 @@ function AppRoutes({ pathname }: { pathname: string }) {
     case '/projects':
       return <RedirectToAboutProjects />;
     case '/academy':
+    case '/standard':
       return <AcademyPage />;
     case '/legal':
     case '/terms':

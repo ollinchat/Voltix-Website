@@ -82,12 +82,10 @@ export interface Translation {
       label: string;
       title: string;
       subtitle: string;
-      metricLabel: string;
-      metricValue: string;
-      timelineLabel: string;
-      milestones: string[];
+      pillars: Array<{ title: string; description: string }>;
       cta: string;
-      facilityAlt: string;
+      supportTitle: string;
+      supportBody: string;
     };
     page: {
       documentTitle: string;
@@ -96,16 +94,12 @@ export interface Translation {
       label: string;
       title: string;
       subtitle: string;
-      moduleLabel: string;
-      steps: Array<{ title: string; description: string }>;
-      safetyTitle: string;
-      safetyBody: string;
-      honors: string[];
-      compliance: string[];
-      diversityTitle: string;
-      diversityBody: string;
-      languages: string[];
-      workforceAlt: string;
+      pillarLabel: string;
+      pillars: Array<{ title: string; description: string }>;
+      certificationsLabel: string;
+      certifications: string[];
+      careersCta: string;
+      contactCta: string;
     };
   };
   careers: {
