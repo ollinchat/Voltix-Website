@@ -71,6 +71,12 @@ export interface Translation {
       subtitle: string;
       cards: Array<{ title: string; description: string }>;
     };
+    future: {
+      label: string;
+      title: string;
+      subtitle: string;
+      cards: Array<{ title: string; description: string }>;
+    };
   };
   synergy: {
     label: string;

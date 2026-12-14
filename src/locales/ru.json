@@ -216,6 +216,25 @@
           "description": "Быстрое развертывание 630+ органических инженеров, сертифицированных сварщиков и полевых командиров по всей стране."
         }
       ]
+    },
+    "future": {
+      "label": "04 — БУДУЩЕЕ И ИННОВАЦИИ",
+      "title": "Спроектировано для энергетики следующего поколения и масштаба",
+      "subtitle": "Сочетаем высокоэффективную турбинную инфраструктуру, промышленную модульную заводскую сборку и цифровую инженерию — чтобы строить энергетические и промышленные активы на десятилетия вперёд.",
+      "cards": [
+        {
+          "title": "Готовность к энергетике следующего поколения",
+          "description": "Инфраструктура utility-класса для комбинированного цикла и высокоэффективной генерации, рассчитанная на эволюцию сети и низкоэмиссионные энергетические пути."
+        },
+        {
+          "title": "Модульная заводская сборка (PPMOF)",
+          "description": "Заводская модульная сборка на промышленных площадках — сжатие графиков на объекте, снижение полевых рисков и повторяемая точность."
+        },
+        {
+          "title": "Цифровой двойник и LOD 400",
+          "description": "Полное 3D-обнаружение коллизий, проверка конструктабельности и инженерная прослеживаемость до начала изготовления стали и тяжёлых подъёмов."
+        }
+      ]
     }
   },
   "synergy": {
@@ -229,7 +248,7 @@
   },
   "academy": {
     "preview": {
-      "label": "04 — СТАНДАРТ VOLTIX",
+      "label": "05 — СТАНДАРТ VOLTIX",
       "title": "СТАНДАРТ VOLTIX",
       "subtitle": "Отбор персонала, протокол площадки Zero-Harm и бескомпромиссный QA/QC — система управления за каждым энергетическим и промышленным мандатом VOLTIX.",
       "pillars": [
@@ -383,7 +402,7 @@
     }
   },
   "team": {
-    "label": "05 — Executive Command",
+    "label": "06 — Executive Command",
     "title": "Executive Command",
     "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
     "members": [
@@ -487,7 +506,7 @@
     }
   },
   "cta": {
-    "label": "06 — Контакт",
+    "label": "07 — Контакт",
     "title": "Zakazat\npromyshlennoe ispolnenie",
     "subtitle": "Stalnye konstruktsii, truboprovodnye seti ili polnye mandaty EPC — otpravte brif, i nasha komanda otvetit v techenie odnogo rabochego dnya.",
     "primary": "Otpravit brif proekta",

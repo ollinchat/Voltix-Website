@@ -216,6 +216,25 @@
           "description": "Rapid deployment of 630+ organic engineers, certified welders, and field commanders nationwide."
         }
       ]
+    },
+    "future": {
+      "label": "04 — FUTURE & INNOVATION",
+      "title": "Engineered for Next-Gen Power & Scale",
+      "subtitle": "Combining high-efficiency turbine infrastructure, industrial prefabrication, and digital engineering to build energy and industrial assets built for the decades ahead.",
+      "cards": [
+        {
+          "title": "Next-Gen Power Readiness",
+          "description": "Utility-scale combined-cycle and high-efficiency generation infrastructure designed to adapt to evolving grid and low-emission energy pathways."
+        },
+        {
+          "title": "Modular Prefabrication (PPMOF)",
+          "description": "Offsite modular assembly across industrial fabrication yards to compress site schedules, reduce field risk, and maintain repeatable precision."
+        },
+        {
+          "title": "Digital Twin & LOD 400",
+          "description": "Full 3D clash detection, constructability verification, and engineering traceability before steel fabrication and heavy lifting begin."
+        }
+      ]
     }
   },
   "synergy": {
@@ -229,7 +248,7 @@
   },
   "academy": {
     "preview": {
-      "label": "04 — THE VOLTIX STANDARD",
+      "label": "05 — THE VOLTIX STANDARD",
       "title": "THE VOLTIX STANDARD",
       "subtitle": "Workforce vetting, zero-harm site protocol, and uncompromising QA/QC — the governance system behind every VOLTIX power and industrial mandate.",
       "pillars": [
@@ -383,7 +402,7 @@
     }
   },
   "team": {
-    "label": "05 — Executive Command",
+    "label": "06 — Executive Command",
     "title": "Executive Command",
     "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
     "members": [
@@ -487,7 +506,7 @@
     }
   },
   "cta": {
-    "label": "06 — Contact",
+    "label": "07 — Contact",
     "title": "Commission\nIndustrial Execution",
     "subtitle": "Steel structures, pipeline networks, or full EPC mandates — transmit your project brief and our command team will respond within one business day.",
     "primary": "Transmit Project Brief",

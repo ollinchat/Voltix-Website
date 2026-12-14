@@ -216,6 +216,25 @@
           "description": "نشر سريع لأكثر من 630 مهندساً عضوياً وملحّمين معتمدين وقادة ميدان في أنحاء البلاد."
         }
       ]
+    },
+    "future": {
+      "label": "04 — المستقبل والابتكار",
+      "title": "هندسة لجيل الطاقة القادم وعلى نطاق واسع",
+      "subtitle": "نجمع بين بنية تحتية توربينية عالية الكفاءة والتصنيع المسبق الصناعي والهندسة الرقمية لبناء أصول طاقة وصناعة مصممة للعقود المقبلة.",
+      "cards": [
+        {
+          "title": "جاهزية لجيل الطاقة التالي",
+          "description": "بنية تحتية لتوليد الدورة المركبة عالية الكفاءة على نطاق المرافق، مصممة للتكيف مع تطور الشبكة ومسارات الطاقة منخفضة الانبعاثات."
+        },
+        {
+          "title": "تصنيع مسبق نمطي (PPMOF)",
+          "description": "تجميع نمطي خارج الموقع في ساحات التصنيع الصناعية لضغط جداول الموقع وتقليل المخاطر الميدانية والحفاظ على دقة قابلة للتكرار."
+        },
+        {
+          "title": "التوأم الرقمي وLOD 400",
+          "description": "كشف كامل للتصادمات ثلاثي الأبعاد والتحقق من قابلية البناء والتتبع الهندسي قبل بدء تصنيع الفولاذ والرفع الثقيل."
+        }
+      ]
     }
   },
   "synergy": {
@@ -229,7 +248,7 @@
   },
   "academy": {
     "preview": {
-      "label": "04 — معيار VOLTIX",
+      "label": "05 — معيار VOLTIX",
       "title": "معيار VOLTIX",
       "subtitle": "فرز القوى العاملة وبروتوكول الموقع Zero-Harm وضمان الجودة بلا تنازلات — نظام الحوكمة خلف كل مهمة طاقة وصناعة لدى VOLTIX.",
       "pillars": [
@@ -383,7 +402,7 @@
     }
   },
   "team": {
-    "label": "05 — القيادة التنفيذية",
+    "label": "06 — القيادة التنفيذية",
     "title": "Executive Command",
     "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
     "members": [
@@ -487,7 +506,7 @@
     }
   },
   "cta": {
-    "label": "06 — اتصل",
+    "label": "07 — اتصل",
     "title": "اطلب تنفيذاً\nصناعياً",
     "subtitle": "Steel structures, process piping networks, or full EPC mandates — transmit your project brief and our command team will respond within one business day.",
     "primary": "إرسال ملخص المشروع",

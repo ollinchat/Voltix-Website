@@ -3,6 +3,7 @@ import { Header } from '../components/layout/Header';
 import { Footer } from '../components/layout/Footer';
 import { ScrollProgress } from '../components/home/ScrollProgress';
 import { ExecutionNetwork } from '../components/home/ExecutionNetwork';
+import { FutureInnovation } from '../components/home/FutureInnovation';
 import { HeroSlider } from '../components/sections/HeroSlider';
 import { About } from '../components/sections/About';
 import { FlagshipSpotlight } from '../components/sections/FlagshipSpotlight';
@@ -29,6 +30,7 @@ export function HomePage() {
         <About />
         <FlagshipSpotlight />
         <ExecutionNetwork />
+        <FutureInnovation />
         <AcademyPreview />
         <Team />
         <CTA />
