@@ -25,7 +25,7 @@ const slideVariants = {
 function KineticHeadline({ text }: { text: string }) {
   const lines = text.split('\n');
   return (
-    <h1 className="mb-7 text-5xl font-extrabold uppercase leading-[0.95] tracking-tight text-white md:text-6xl lg:text-7xl">
+    <h1 className="mb-7 text-5xl font-extrabold uppercase leading-[0.95] tracking-tight text-white drop-shadow-[0_2px_18px_rgba(0,0,0,0.45)] md:text-6xl lg:text-7xl">
       {lines.map((line, index) => (
         <span key={`${line}-${index}`} className="block overflow-hidden py-1">
           <motion.span
@@ -121,7 +121,24 @@ export function HeroSlider() {
           </HeroVideoSlide>
         ))}
       </motion.div>
-      <div className="absolute inset-0 z-10 bg-gradient-to-r from-[#050D1A]/88 via-[#00152E]/55 to-transparent" />
+      {/* Left-to-right wash for headline/CTA contrast over bright aerial frames */}
+      <div
+        className="absolute inset-0 z-10"
+        style={{
+          background:
+            'linear-gradient(90deg, rgba(10,18,30,0.82) 0%, rgba(10,18,30,0.55) 42%, rgba(10,18,30,0.22) 72%, rgba(10,18,30,0.12) 100%)',
+        }}
+        aria-hidden
+      />
+      {/* Top wash so navbar links stay readable over bright sky/ground */}
+      <div
+        className="absolute inset-x-0 top-0 z-10 h-40 md:h-48"
+        style={{
+          background:
+            'linear-gradient(180deg, rgba(10,18,30,0.78) 0%, rgba(10,18,30,0.35) 55%, rgba(10,18,30,0) 100%)',
+        }}
+        aria-hidden
+      />
 
       <div className="relative z-20 section-padding pb-16 pt-32">
         <div className="mx-auto max-w-[1600px]">
@@ -136,11 +153,11 @@ export function HeroSlider() {
                 exit="exit"
                 transition={{ duration: 0.55, ease: [0.25, 0.1, 0.25, 1] }}
               >
-                <p className="mb-5 text-xs font-semibold uppercase tracking-[0.18em] text-[#00A8E8]">
+                <p className="mb-5 text-xs font-semibold uppercase tracking-[0.18em] text-slate-100 drop-shadow-[0_1px_8px_rgba(0,0,0,0.55)]">
                   {slides[current].tag}
                 </p>
                 <KineticHeadline text={slides[current].title} />
-                <p className="max-w-xl text-base leading-relaxed text-white/75 md:text-lg">
+                <p className="max-w-xl text-base leading-relaxed text-white/90 md:text-lg">
                   {slides[current].subtitle}
                 </p>
                 <MagneticButton

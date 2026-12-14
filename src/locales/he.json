@@ -394,30 +394,6 @@
         "name": "ראמי זעטות",
         "role": "דירקטור",
         "image": "/images/team/rami_zatout.PNG"
-      },
-      {
-        "id": "alon-hadad",
-        "name": "אלון חדד",
-        "role": "מנהל פרויקטים מכניים",
-        "image": "/images/team/alon-hadad.jpg"
-      },
-      {
-        "id": "erez-peles",
-        "name": "ארז פלס",
-        "role": "מנהל פרויקטים הנדסה אזרחית (CSA)",
-        "image": "/images/team/erez_peles.JPG"
-      },
-      {
-        "id": "joseph-safieh",
-        "name": "ג'וזף ספיה",
-        "role": "מנהל הקמה בשטח",
-        "image": "/images/team/joseph_safieh.jpg"
-      },
-      {
-        "id": "allaa-bakri",
-        "name": "עלאא בכרי",
-        "role": "אינטגרטור פרויקטים",
-        "image": "/images/team/allaa-bakri.jpg"
       }
     ]
   },

@@ -15,15 +15,13 @@ export function Team() {
           <SectionHeading label={t.team.label} title={t.team.title} subtitle={t.team.subtitle} />
         </HomeReveal>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-2">
           {t.team.members.map((member, i) => (
             <HomeReveal key={member.id} delay={i * 0.05}>
               <motion.article
                 whileHover={{ y: -6 }}
                 transition={{ type: 'spring', stiffness: 340, damping: 24 }}
-                className={`home-arch-card group h-full overflow-hidden bg-white p-0 ${
-                  i < 3 ? 'ring-1 ring-[#00A8E8]/25' : ''
-                }`}
+                className="home-arch-card group h-full overflow-hidden bg-white p-0 ring-1 ring-[#00A8E8]/25"
               >
                 <div className="relative aspect-[4/5] overflow-hidden bg-slate-100">
                   <img

@@ -1,4 +1,4 @@
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion, useMotionValueEvent, useScroll, useTransform } from 'framer-motion';
 import { useState } from 'react';
 import { useI18n } from '../../i18n';
 import { useScrollSpy } from '../../hooks/useScrollSpy';
@@ -21,6 +21,7 @@ export function Header() {
   const normalizedPath = normalizePath(pathname);
   const onHomePage = isHomePath(pathname);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const activeId = useScrollSpy(HOME_SECTION_IDS);
   const { scrollY } = useScroll();
   const headerBg = useTransform(scrollY, [0, 80], ['rgba(255,255,255,0)', 'rgba(255,255,255,0.95)']);
@@ -29,6 +30,13 @@ export function Header() {
     [0, 80],
     ['rgba(26,45,74,0)', 'rgba(26,45,74,0.1)'],
   );
+
+  useMotionValueEvent(scrollY, 'change', (value) => {
+    setScrolled(value > 48);
+  });
+
+  /** Light nav chrome while sitting over the bright Home hero */
+  const onHero = onHomePage && !scrolled && !menuOpen;
 
   const navItems: NavItem[] = [
     { key: 'home', label: t.nav.home, kind: 'home' },
@@ -125,7 +133,7 @@ export function Header() {
           className="focus-ring flex shrink-0 items-center"
           aria-label="Home"
         >
-          <Logo size="nav" />
+          <Logo size="nav" className={onHero ? 'brightness-110 drop-shadow-[0_1px_10px_rgba(0,0,0,0.45)]' : ''} />
         </a>
 
         <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Main navigation">
@@ -135,16 +143,23 @@ export function Header() {
             return (
               <button
                 key={item.key}
+                type="button"
                 onClick={() => onNavClick(item)}
                 className={`focus-ring relative px-3 py-2 font-mono text-[10px] font-medium uppercase tracking-widest transition-colors ${
-                  active ? 'text-voltix-600' : 'text-voltix-500 hover:text-voltix-800'
+                  onHero
+                    ? active
+                      ? 'text-white'
+                      : 'text-slate-100 hover:text-white'
+                    : active
+                      ? 'text-voltix-600'
+                      : 'text-voltix-500 hover:text-voltix-800'
                 }`}
               >
                 {item.label}
                 {active && (
                   <motion.div
                     layoutId="nav-indicator"
-                    className="absolute inset-x-3 -bottom-px h-px bg-voltix-600"
+                    className={`absolute inset-x-3 -bottom-px h-px ${onHero ? 'bg-white' : 'bg-voltix-600'}`}
                   />
                 )}
               </button>
@@ -153,28 +168,51 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3">
-          <LanguageToggle />
+          <LanguageToggle variant={onHero ? 'onHero' : 'default'} />
           <button
+            type="button"
             onClick={() => goToRoute('/suppliers')}
-            className="focus-ring hidden border border-voltix-600 bg-transparent px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest text-voltix-600 transition-all hover:border-voltix-hover hover:bg-voltix-600 hover:text-white sm:inline-block"
+            className={`focus-ring hidden px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest transition-all sm:inline-block ${
+              onHero
+                ? 'border border-white/70 bg-transparent text-white hover:border-white hover:bg-white/15'
+                : 'border border-voltix-600 bg-transparent text-voltix-600 hover:border-voltix-hover hover:bg-voltix-600 hover:text-white'
+            }`}
           >
             {t.nav.suppliers}
           </button>
           <button
+            type="button"
             onClick={() => goToRoute('/careers')}
-            className="focus-ring border border-voltix-600 bg-voltix-600 px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:border-voltix-hover hover:bg-voltix-hover sm:px-5"
+            className={`focus-ring px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest transition-all sm:px-5 ${
+              onHero
+                ? 'border border-white bg-white text-[#002147] hover:bg-slate-100'
+                : 'border border-voltix-600 bg-voltix-600 text-white hover:border-voltix-hover hover:bg-voltix-hover'
+            }`}
           >
             {t.nav.careers}
           </button>
           <button
+            type="button"
             onClick={() => setMenuOpen(!menuOpen)}
             className="focus-ring flex flex-col gap-1.5 p-2 xl:hidden"
             aria-label="Toggle menu"
             aria-expanded={menuOpen}
           >
-            <span className={`block h-px w-6 bg-voltix-600 transition-transform ${menuOpen ? 'translate-y-[7px] rotate-45' : ''}`} />
-            <span className={`block h-px w-6 bg-voltix-600 transition-opacity ${menuOpen ? 'opacity-0' : ''}`} />
-            <span className={`block h-px w-6 bg-voltix-600 transition-transform ${menuOpen ? '-translate-y-[7px] -rotate-45' : ''}`} />
+            <span
+              className={`block h-px w-6 transition-transform ${onHero ? 'bg-white' : 'bg-voltix-600'} ${
+                menuOpen ? 'translate-y-[7px] rotate-45' : ''
+              }`}
+            />
+            <span
+              className={`block h-px w-6 transition-opacity ${onHero ? 'bg-white' : 'bg-voltix-600'} ${
+                menuOpen ? 'opacity-0' : ''
+              }`}
+            />
+            <span
+              className={`block h-px w-6 transition-transform ${onHero ? 'bg-white' : 'bg-voltix-600'} ${
+                menuOpen ? '-translate-y-[7px] -rotate-45' : ''
+              }`}
+            />
           </button>
         </div>
       </div>
@@ -188,6 +226,7 @@ export function Header() {
           {navItems.map((item) => (
             <button
               key={item.key}
+              type="button"
               onClick={() => onNavClick(item)}
               className="focus-ring border-b border-voltix-100 py-4 text-start font-mono text-xs uppercase tracking-widest text-voltix-600 hover:text-voltix-900"
             >
@@ -195,12 +234,14 @@ export function Header() {
             </button>
           ))}
           <button
+            type="button"
             onClick={() => goToRoute('/suppliers')}
             className="focus-ring mt-4 border border-voltix-600 bg-transparent py-3 font-mono text-xs font-bold uppercase tracking-widest text-voltix-600"
           >
             {t.nav.suppliers}
           </button>
           <button
+            type="button"
             onClick={() => goToRoute('/careers')}
             className="focus-ring mt-3 border border-voltix-600 bg-voltix-600 py-3 font-mono text-xs font-bold uppercase tracking-widest text-white"
           >

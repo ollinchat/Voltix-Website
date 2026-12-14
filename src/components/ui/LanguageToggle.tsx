@@ -3,10 +3,16 @@ import { LOCALE_LABELS, LOCALES } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import type { Locale } from '../../i18n/types';
 
-export function LanguageToggle() {
+interface LanguageToggleProps {
+  /** `onHero` = high-contrast control over bright hero media */
+  variant?: 'default' | 'onHero';
+}
+
+export function LanguageToggle({ variant = 'default' }: LanguageToggleProps) {
   const { locale, setLocale } = useI18n();
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
+  const onHero = variant === 'onHero';
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -31,14 +37,20 @@ export function LanguageToggle() {
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className="focus-ring inline-flex min-w-[3.25rem] items-center justify-center gap-1.5 rounded-md border border-slate-200 bg-white px-3 py-2 font-mono text-[10px] font-semibold uppercase tracking-widest text-[#1a2d4a] shadow-sm transition-colors hover:border-slate-300 hover:bg-slate-50"
+        className={`focus-ring inline-flex min-w-[3.25rem] items-center justify-center gap-1.5 rounded-md border px-3 py-2 font-mono text-[10px] font-semibold uppercase tracking-widest shadow-sm transition-colors ${
+          onHero
+            ? 'border-white/55 bg-white/10 text-white hover:border-white hover:bg-white/20'
+            : 'border-slate-200 bg-white text-[#1a2d4a] hover:border-slate-300 hover:bg-slate-50'
+        }`}
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-label="Select language"
       >
         {LOCALE_LABELS[locale]}
         <svg
-          className={`h-3 w-3 text-slate-400 transition-transform ${open ? 'rotate-180' : ''}`}
+          className={`h-3 w-3 transition-transform ${open ? 'rotate-180' : ''} ${
+            onHero ? 'text-white/80' : 'text-slate-400'
+          }`}
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
