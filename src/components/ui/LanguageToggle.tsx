@@ -9,7 +9,7 @@ interface LanguageToggleProps {
 }
 
 export function LanguageToggle({ variant = 'default' }: LanguageToggleProps) {
-  const { locale, setLocale } = useI18n();
+  const { locale, setLocale, isRtl } = useI18n();
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const onHero = variant === 'onHero';
@@ -32,12 +32,16 @@ export function LanguageToggle({ variant = 'default' }: LanguageToggleProps) {
     setOpen(false);
   };
 
+  const typeClass = isRtl
+    ? 'header-action text-[13px] font-semibold leading-snug tracking-normal lg:text-[14px]'
+    : 'header-action text-[13px] font-semibold leading-snug tracking-[0.02em] lg:text-[14px]';
+
   return (
     <div ref={containerRef} className="relative">
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className={`focus-ring inline-flex min-w-[3.25rem] items-center justify-center gap-1.5 rounded-md border px-3 py-2 font-mono text-[10px] font-semibold uppercase tracking-widest shadow-sm transition-colors ${
+        className={`focus-ring inline-flex min-w-[3.25rem] items-center justify-center gap-1.5 rounded-md border px-4 py-2 shadow-sm transition-colors ${typeClass} ${
           onHero
             ? 'border-white/55 bg-white/10 text-white hover:border-white hover:bg-white/20'
             : 'border-slate-200 bg-white text-[#1a2d4a] hover:border-slate-300 hover:bg-slate-50'
@@ -48,7 +52,7 @@ export function LanguageToggle({ variant = 'default' }: LanguageToggleProps) {
       >
         {LOCALE_LABELS[locale]}
         <svg
-          className={`h-3 w-3 transition-transform ${open ? 'rotate-180' : ''} ${
+          className={`h-3.5 w-3.5 transition-transform ${open ? 'rotate-180' : ''} ${
             onHero ? 'text-white/80' : 'text-slate-400'
           }`}
           fill="none"
@@ -73,7 +77,7 @@ export function LanguageToggle({ variant = 'default' }: LanguageToggleProps) {
               type="button"
               role="option"
               onClick={() => selectLocale(code)}
-              className="focus-ring block w-full px-4 py-2.5 text-start font-mono text-[10px] font-semibold uppercase tracking-widest text-slate-600 transition-colors hover:bg-slate-50 hover:text-[#1a2d4a]"
+              className={`focus-ring block w-full px-4 py-2.5 text-start text-slate-600 transition-colors hover:bg-slate-50 hover:text-[#1a2d4a] ${typeClass}`}
             >
               {LOCALE_LABELS[code]}
             </button>

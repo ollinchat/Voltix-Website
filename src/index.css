@@ -20,12 +20,32 @@
     overflow-x: hidden;
   }
 
-  html[lang='he'] {
-    font-family: 'Heebo', 'Rubik', 'IBM Plex Sans', 'Inter', system-ui, sans-serif;
+  html[lang='he'],
+  html[dir='rtl'] {
+    font-family: 'Heebo', 'Assistant', sans-serif;
   }
 
   html[lang='ar'] {
-    font-family: 'Heebo', 'Cairo', 'IBM Plex Sans', 'Inter', system-ui, sans-serif;
+    font-family: 'Heebo', 'Assistant', 'Cairo', sans-serif;
+  }
+
+  /* Navbar / header chrome — crisp sans, no pinched mono tracking */
+  header.site-header nav button,
+  header.site-header .header-action {
+    font-family: inherit;
+    letter-spacing: 0.01em;
+    text-transform: none;
+  }
+
+  html[lang='he'] header.site-header nav button,
+  html[lang='he'] header.site-header .header-action,
+  html[lang='ar'] header.site-header nav button,
+  html[lang='ar'] header.site-header .header-action,
+  html[dir='rtl'] header.site-header nav button,
+  html[dir='rtl'] header.site-header .header-action {
+    letter-spacing: normal;
+    text-transform: none;
+    font-feature-settings: 'kern' 1;
   }
 
   ::selection {
@@ -253,8 +273,18 @@
 }
 
 html[lang='he'] .home-kinetic,
-html[lang='ar'] .home-kinetic {
-  font-family: 'Heebo', 'Rubik', 'Cairo', system-ui, sans-serif;
+html[lang='ar'] .home-kinetic,
+html[dir='rtl'] .home-kinetic {
+  font-family: 'Heebo', 'Assistant', sans-serif;
+}
+
+html[lang='he'] .home-kinetic h1,
+html[lang='he'] .home-kinetic h2,
+html[lang='he'] .home-kinetic h3,
+html[dir='rtl'] .home-kinetic h1,
+html[dir='rtl'] .home-kinetic h2,
+html[dir='rtl'] .home-kinetic h3 {
+  letter-spacing: normal;
 }
 
 .home-kinetic .industrial-label {

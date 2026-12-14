@@ -47,8 +47,8 @@ export default {
       },
       fontFamily: {
         sans: ['Plus Jakarta Sans', 'IBM Plex Sans', 'Inter', 'system-ui', 'sans-serif'],
-        he: ['Heebo', 'Rubik', 'IBM Plex Sans', 'Inter', 'system-ui', 'sans-serif'],
-        ar: ['Heebo', 'Cairo', 'IBM Plex Sans', 'Inter', 'system-ui', 'sans-serif'],
+        he: ['Heebo', 'Assistant', 'system-ui', 'sans-serif'],
+        ar: ['Heebo', 'Assistant', 'Cairo', 'system-ui', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace'],
       },
       letterSpacing: {

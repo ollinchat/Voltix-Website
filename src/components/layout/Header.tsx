@@ -16,7 +16,7 @@ type NavItem =
   | { key: string; label: string; kind: 'contact' };
 
 export function Header() {
-  const { t } = useI18n();
+  const { t, isRtl } = useI18n();
   const pathname = usePathname();
   const normalizedPath = normalizePath(pathname);
   const onHomePage = isHomePath(pathname);
@@ -45,6 +45,14 @@ export function Header() {
     { key: 'team', label: t.nav.team, kind: 'section', id: 'team' },
     { key: 'contact', label: t.nav.contact, kind: 'contact' },
   ];
+
+  const navType = isRtl
+    ? 'text-[13px] font-medium leading-snug tracking-normal lg:text-[14px]'
+    : 'text-[13px] font-medium leading-snug tracking-[0.02em] lg:text-[14px]';
+
+  const actionType = isRtl
+    ? 'header-action text-[13px] font-semibold leading-snug tracking-normal lg:text-[14px]'
+    : 'header-action text-[13px] font-semibold leading-snug tracking-[0.02em] lg:text-[14px]';
 
   const isActive = (item: NavItem) => {
     if (item.kind === 'home') {
@@ -121,7 +129,7 @@ export function Header() {
   return (
     <motion.header
       style={{ backgroundColor: headerBg, borderBottomColor: headerBorder }}
-      className="fixed inset-x-0 top-0 z-50 border-b border-transparent backdrop-blur-md"
+      className="site-header fixed inset-x-0 top-0 z-50 border-b border-transparent backdrop-blur-md"
     >
       <div className="mx-auto flex h-20 max-w-[1600px] items-center justify-between px-6 md:px-12 lg:px-20">
         <a
@@ -136,7 +144,10 @@ export function Header() {
           <Logo size="nav" className={onHero ? 'brightness-110 drop-shadow-[0_1px_10px_rgba(0,0,0,0.45)]' : ''} />
         </a>
 
-        <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Main navigation">
+        <nav
+          className="hidden items-center gap-6 xl:flex lg:gap-8"
+          aria-label="Main navigation"
+        >
           {navItems.map((item) => {
             const active = isActive(item);
 
@@ -145,7 +156,7 @@ export function Header() {
                 key={item.key}
                 type="button"
                 onClick={() => onNavClick(item)}
-                className={`focus-ring relative px-3 py-2 font-mono text-[10px] font-medium uppercase tracking-widest transition-colors ${
+                className={`focus-ring relative py-2 ${navType} transition-colors ${
                   onHero
                     ? active
                       ? 'text-white'
@@ -159,7 +170,7 @@ export function Header() {
                 {active && (
                   <motion.div
                     layoutId="nav-indicator"
-                    className={`absolute inset-x-3 -bottom-px h-px ${onHero ? 'bg-white' : 'bg-voltix-600'}`}
+                    className={`absolute inset-x-0 -bottom-px h-px ${onHero ? 'bg-white' : 'bg-voltix-600'}`}
                   />
                 )}
               </button>
@@ -172,7 +183,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => goToRoute('/suppliers')}
-            className={`focus-ring hidden px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest transition-all sm:inline-block ${
+            className={`focus-ring hidden rounded-md px-4 py-2 transition-all sm:inline-block ${actionType} ${
               onHero
                 ? 'border border-white/70 bg-transparent text-white hover:border-white hover:bg-white/15'
                 : 'border border-voltix-600 bg-transparent text-voltix-600 hover:border-voltix-hover hover:bg-voltix-600 hover:text-white'
@@ -183,7 +194,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => goToRoute('/careers')}
-            className={`focus-ring px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-widest transition-all sm:px-5 ${
+            className={`focus-ring rounded-md px-4 py-2 transition-all ${actionType} ${
               onHero
                 ? 'border border-white bg-white text-[#002147] hover:bg-slate-100'
                 : 'border border-voltix-600 bg-voltix-600 text-white hover:border-voltix-hover hover:bg-voltix-hover'
@@ -228,7 +239,7 @@ export function Header() {
               key={item.key}
               type="button"
               onClick={() => onNavClick(item)}
-              className="focus-ring border-b border-voltix-100 py-4 text-start font-mono text-xs uppercase tracking-widest text-voltix-600 hover:text-voltix-900"
+              className={`focus-ring border-b border-voltix-100 py-4 text-start text-voltix-600 hover:text-voltix-900 ${navType}`}
             >
               {item.label}
             </button>
@@ -236,14 +247,14 @@ export function Header() {
           <button
             type="button"
             onClick={() => goToRoute('/suppliers')}
-            className="focus-ring mt-4 border border-voltix-600 bg-transparent py-3 font-mono text-xs font-bold uppercase tracking-widest text-voltix-600"
+            className={`focus-ring mt-4 rounded-md border border-voltix-600 bg-transparent px-4 py-2 text-voltix-600 ${actionType}`}
           >
             {t.nav.suppliers}
           </button>
           <button
             type="button"
             onClick={() => goToRoute('/careers')}
-            className="focus-ring mt-3 border border-voltix-600 bg-voltix-600 py-3 font-mono text-xs font-bold uppercase tracking-widest text-white"
+            className={`focus-ring mt-3 rounded-md border border-voltix-600 bg-voltix-600 px-4 py-2 text-white ${actionType}`}
           >
             {t.nav.careers}
           </button>
