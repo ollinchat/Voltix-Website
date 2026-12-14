@@ -134,6 +134,13 @@ export interface Translation {
     close: string;
     overview: string;
     requirements: string;
+    positions: Array<{
+      id: string;
+      title: string;
+      department: string;
+      description: string;
+      requirements: string[];
+    }>;
     form: {
       title: string;
       applyingFor: string;

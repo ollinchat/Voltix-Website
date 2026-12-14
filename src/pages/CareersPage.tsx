@@ -1,35 +1,38 @@
 import { motion } from 'framer-motion';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { JobDetailModal } from '../components/careers/JobDetailModal';
 import { Footer } from '../components/layout/Footer';
 import { Header } from '../components/layout/Header';
 import { Toast } from '../components/ui/Toast';
-import {
-  CAREER_POSITIONS,
-  GENERAL_APPLICATION_ID,
-  type CareerPosition,
-} from '../data/careers';
+import { GENERAL_APPLICATION_ID, type CareerPosition } from '../data/careers';
 import { useI18n } from '../i18n';
 import { navigate } from '../lib/navigation';
-
-const GENERAL_APPLICATION: CareerPosition = {
-  id: GENERAL_APPLICATION_ID,
-  title: 'General Application',
-  department: 'Human Resources',
-  description:
-    'Submit your CV for consideration across Voltix departments. Our HR team reviews general applications against current and upcoming industrial mandates including structural steel, piping, EPC, and site execution roles.',
-  requirements: [
-    'Relevant experience in heavy industrial, EPC, or fabrication environments',
-    'Valid work authorization in Israel',
-    'Professional CV outlining technical certifications and project history',
-    'Willingness to deploy to fabrication facilities and active construction sites',
-  ],
-};
 
 export function CareersPage() {
   const { t } = useI18n();
   const [selectedPosition, setSelectedPosition] = useState<CareerPosition | null>(null);
   const [toastVisible, setToastVisible] = useState(false);
+
+  const positions = useMemo(
+    () => t.careers.positions as CareerPosition[],
+    [t.careers.positions],
+  );
+
+  const generalApplication: CareerPosition = useMemo(
+    () => ({
+      id: GENERAL_APPLICATION_ID,
+      title: t.careers.generalApplication.title,
+      department: 'Human Resources',
+      description: t.careers.generalApplication.description,
+      requirements: [
+        'Relevant experience in heavy industrial, EPC, or fabrication environments',
+        'Valid work authorization in Israel',
+        'Professional CV outlining technical certifications and project history',
+        'Willingness to deploy to fabrication facilities and active construction sites',
+      ],
+    }),
+    [t.careers.generalApplication.description, t.careers.generalApplication.title],
+  );
 
   useEffect(() => {
     window.document.title = t.careers.documentTitle;
@@ -87,18 +90,12 @@ export function CareersPage() {
           <section className="mb-10 md:mb-14">
             <button
               type="button"
-              onClick={() =>
-                setSelectedPosition({
-                  ...GENERAL_APPLICATION,
-                  title: t.careers.generalApplication.title,
-                  description: t.careers.generalApplication.description,
-                })
-              }
+              onClick={() => setSelectedPosition(generalApplication)}
               className="focus-ring group flex w-full flex-col items-start gap-4 border border-voltix-200 bg-white p-6 text-start shadow-md transition-all hover:border-voltix-600 hover:shadow-lg md:flex-row md:items-center md:justify-between md:p-8"
             >
               <div>
                 <p className="font-mono text-[10px] uppercase tracking-widest text-voltix-600">
-                  {GENERAL_APPLICATION.department}
+                  Human Resources
                 </p>
                 <h2 className="mt-2 text-lg font-black uppercase tracking-wide text-[#1a2d4a] md:text-xl">
                   {t.careers.generalApplication.title}
@@ -119,12 +116,12 @@ export function CareersPage() {
                 {t.careers.openPositions}
               </h2>
               <span className="font-mono text-[10px] uppercase tracking-widest text-slate-400">
-                {CAREER_POSITIONS.length} {t.careers.positionsAvailable}
+                {positions.length} {t.careers.positionsAvailable}
               </span>
             </div>
 
             <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-              {CAREER_POSITIONS.map((position, index) => (
+              {positions.map((position, index) => (
                 <motion.button
                   key={position.id}
                   type="button"
