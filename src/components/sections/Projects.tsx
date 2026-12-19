@@ -3,6 +3,7 @@ import { useState, type MouseEvent } from 'react';
 import { getProjectMediaItems, PROJECTS, type ProjectMedia } from '../../data/projects';
 import { useI18n } from '../../i18n';
 import { navigate } from '../../lib/navigation';
+import { localizeProject } from '../../lib/projectCopy';
 import { AnimateOnScroll } from '../ui/AnimateOnScroll';
 
 const LOGO_BADGE_CLASSNAME =
@@ -76,6 +77,7 @@ function ProjectMediaSlide({ media, alt }: { media: ProjectMedia; alt: string })
 }
 
 function ProjectMediaSlider({ mediaItems, alt }: { mediaItems: ProjectMedia[]; alt: string }) {
+  const { t } = useI18n();
   const [index, setIndex] = useState(0);
 
   const go = (e: MouseEvent, direction: -1 | 1) => {
@@ -105,7 +107,7 @@ function ProjectMediaSlider({ mediaItems, alt }: { mediaItems: ProjectMedia[]; a
             type="button"
             onClick={(e) => go(e, -1)}
             className="focus-ring absolute start-2 top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center bg-white/90 text-[#1a2d4a] shadow-sm transition hover:bg-white"
-            aria-label="Previous media"
+            aria-label={t.projects.previousMedia}
           >
             ‹
           </button>
@@ -113,7 +115,7 @@ function ProjectMediaSlider({ mediaItems, alt }: { mediaItems: ProjectMedia[]; a
             type="button"
             onClick={(e) => go(e, 1)}
             className="focus-ring absolute end-2 top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center bg-white/90 text-[#1a2d4a] shadow-sm transition hover:bg-white"
-            aria-label="Next media"
+            aria-label={t.projects.nextMedia}
           >
             ›
           </button>
@@ -144,7 +146,9 @@ export function Projects() {
         </AnimateOnScroll>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-          {PROJECTS.map((project, i) => (
+          {PROJECTS.map((project, i) => {
+            const copy = localizeProject(project, t.projects);
+            return (
             <AnimateOnScroll key={project.id} delay={i * 0.06} className="h-full">
               <motion.a
                 href={`/projects/${project.id}`}
@@ -159,19 +163,19 @@ export function Projects() {
               >
                 <ProjectMediaSlider
                   mediaItems={getProjectMediaItems(project)}
-                  alt={project.title}
+                  alt={copy.title}
                 />
                 <div className="flex flex-1 flex-col justify-between p-5 md:p-6">
                   <div className="flex items-start justify-between gap-4">
                     <div className="min-w-0 flex-1">
-                      <p className="mb-2 font-mono text-[10px] font-semibold uppercase tracking-widest text-[#1a2d4a]">
-                        {project.category}
+                      <p className="mb-2 font-mono text-[10px] font-semibold uppercase tracking-widest text-[#1a2d4a] rtl:font-sans rtl:text-[11px] rtl:tracking-normal">
+                        {copy.category}
                       </p>
                       <h3 className="mb-2 text-xs font-bold tracking-tight md:text-sm">
-                        {project.title}
+                        {copy.title}
                       </h3>
-                      <p className="font-mono text-[10px] uppercase tracking-widest text-slate-500">
-                        {project.year}
+                      <p className="font-mono text-[10px] uppercase tracking-widest text-slate-500 rtl:font-sans rtl:text-[11px] rtl:tracking-normal">
+                        {copy.year}
                       </p>
                     </div>
                     <div className="flex shrink-0 flex-col items-end gap-2">
@@ -179,13 +183,14 @@ export function Projects() {
                       <ExecutorLogo executedBy={project.executedBy} />
                     </div>
                   </div>
-                  <p className="mt-auto truncate pt-4 font-mono text-[10px] uppercase tracking-widest text-slate-400">
-                    {project.city}
+                  <p className="mt-auto truncate pt-4 font-mono text-[10px] uppercase tracking-widest text-slate-400 rtl:font-sans rtl:text-[11px] rtl:tracking-normal">
+                    {copy.city}
                   </p>
                 </div>
               </motion.a>
             </AnimateOnScroll>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

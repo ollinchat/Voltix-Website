@@ -455,7 +455,7 @@
       },
       {
         "id": "rami-zatout",
-        "name": "ראמי זעטות",
+        "name": "רמי זעטוט",
         "role": "דירקטור",
         "image": "/images/team/rami_zatout.PNG"
       }
@@ -473,6 +473,54 @@
       "timeline": "לוח זמנים",
       "location": "מיקום",
       "scope": "היקף הנדסי ותיאור טכני"
+    },
+    "previousMedia": "מדיה קודמת",
+    "nextMedia": "מדיה הבאה",
+    "since": "מאז {year}",
+    "titles": {
+      "train-station-waiting-shelters": "תחנות רכבת — 800 טון פלדה לסככות המתנה",
+      "bazan-group-ongoing-maintenance": "בזן — תחזוקה ושיקום שוטפים של המפעל",
+      "kiryat-gat-stadium-pedestrian-bridge": "גשר הולכי רגל — אצטדיון קריית גת",
+      "alon-tavor-power-plant-bop-electrical": "תחנת הכוח אלון תבור — אינטגרציית BOP וחשמל",
+      "h2pro-hydrogen-production-facility": "H2Pro — מתקן לייצור מימן",
+      "osm-bridge-project": "גשר OSM — תשתית רב-מפלסית באורך 2 ק\"מ",
+      "fab38-roof-structural-lift": "גג FAB38 — הרכבת גג מודולרי במשקל 40,000 טון",
+      "noble-energy-chevron-leviathan-terminal": "נובל אנרג'י / שברון — מסוף הקונדנסט של לוויתן",
+      "chemical-factory-fire-protection": "מפעל כימי — מערכות כיבוי אש רטובות ויבשות",
+      "airport-baggage-conveyor-reinforcement": "חיזוק מסועי מזוודות בנמל התעופה",
+      "modular-structures-four-story-stairs": "הרכבה מבנית מודולרית בת 4 קומות",
+      "boiler-relocation-nier-khedira-bazan": "העתקת דוד קיטור — מנייר חדרה לבזן חיפה",
+      "naoh-storage-tank": "מכל אחסון NaOH — ייצור תעשייתי",
+      "icl-dead-sea-works-industrial": "כיל מפעלי ים המלח — אחסון, צנרת ושינוע חומרים",
+      "ipm-beer-tuvia-diesel-pipeline": "IPM באר טוביה — צנרת סולר וחיבור PRMS",
+      "iec-orot-rabin-fire-protection-upgrade": "חברת החשמל אורות רבין — שדרוג מערכות כיבוי ומכלי אחסון"
+    },
+    "categories": {
+      "HEAVY STRUCTURAL STEEL": "קונסטרוקציות פלדה כבדות",
+      "INDUSTRIAL MAINTENANCE": "תחזוקה תעשייתית",
+      "INFRASTRUCTURE BRIDGES": "גשרים ותשתיות",
+      "ENERGY INFRASTRUCTURE": "תשתיות אנרגיה",
+      "CLEAN ENERGY INFRASTRUCTURE": "תשתיות אנרגיה נקייה",
+      "HEAVY INFRASTRUCTURE": "תשתיות כבדות",
+      "FIRE PROTECTION SYSTEMS": "מערכות כיבוי אש",
+      "AVIATION LOGISTICS": "לוגיסטיקה תעופתית",
+      "MODULAR FABRICATION": "ייצור מודולרי",
+      "HEAVY LIFT ENGINEERING": "הנדסת הרמות כבדות",
+      "INDUSTRIAL STORAGE SYSTEMS": "מערכות אחסון תעשייתיות",
+      "HEAVY INDUSTRIAL FABRICATION": "ייצור תעשייתי כבד",
+      "INDUSTRIAL PIPING": "צנרת תעשייתית"
+    },
+    "cities": {
+      "Rishon LeZion": "ראשון לציון",
+      "Haifa": "חיפה",
+      "Kiryat Gat": "קריית גת",
+      "Alon Tavor": "אלון תבור",
+      "Israel": "ישראל",
+      "Caesarea": "קיסריה",
+      "Tel Aviv": "תל אביב",
+      "Dead Sea": "ים המלח",
+      "Beer Tuvia": "באר טוביה",
+      "Hadera": "חדרה"
     }
   },
   "portfolio": {
@@ -544,7 +592,8 @@
           "מצוינות תפעולית מוכרת בדירוגי DUNS 100 ו-BDi CODE"
         ]
       }
-    }
+    },
+    "principalPartner": "שותף מוביל"
   },
   "cta": {
     "label": "07 — צור קשר",
@@ -598,21 +647,20 @@
     },
     "copyright": "© 2026 Voltix. כל הזכויות שמורות."
   },
+  "partners": {
+    "label": "שותפים מובילים",
+    "title": "רשת ביצוע תעשייתית",
+    "subtitle": "קבלנים, יצרני ציוד ובעלי נכסים שלצידם אנו מבצעים את פרויקטי האנרגיה והתשתית התובעניים בישראל."
+  },
   "aboutPage": {
     "documentTitle": "אודות VOLTIX",
     "backToHome": "חזרה לדף הבית",
     "eyebrow": "אודות VOLTIX",
     "headline": [
       "פלדה, צנרת והרמות כבדות",
-      "תחת אחריות EPC אחת"
+      "אחריות EPC אחת"
     ],
-    "subtitle": "VOLTIX היא קבלן EPC להקמה מלאה בתחומי האנרגיה, תחנות הכוח והתעשייה הכבדה. בהובלת הדירקטורים חמודי נג'מי וראמי זעטות, אנו מאחדים ייצור קונסטרוקציות פלדה כבדות, צנרת תהליכית בלחץ גבוה והרמות כבדות תחת שרשרת אחריות אחת — משרטוטי הייצור ועד ההפעלה.",
-    "capabilities": [
-      "ייצור קונסטרוקציות פלדה כבדות",
-      "צנרת תהליכית בלחץ גבוה",
-      "הרמות כבדות ועבודות ריגינג",
-      "ביצוע EPC מקצה לקצה"
-    ],
+    "subtitle": "ביצוע תעשייתי מקצה לקצה — בהובלת חמודי נג'מי ורמי זעטוט.",
     "testimonials": {
       "title": "המלצות",
       "previous": "המלצה קודמת",

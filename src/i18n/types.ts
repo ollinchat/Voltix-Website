@@ -212,6 +212,16 @@ export interface Translation {
     title: string;
     subtitle: string;
     backToProjects: string;
+    previousMedia: string;
+    nextMedia: string;
+    /** "Since {year}" pattern for ongoing engagements. */
+    since: string;
+    /** Keyed by project id; missing entries fall back to the English data. */
+    titles: Record<string, string>;
+    /** Keyed by the English category in `src/data/projects.ts`. */
+    categories: Record<string, string>;
+    /** Keyed by the English city in `src/data/projects.ts`. */
+    cities: Record<string, string>;
     detail: {
       datasheet: string;
       projectName: string;
@@ -241,6 +251,7 @@ export interface Translation {
     subtitle: string;
     dunsProfile: string;
     bdiProfile: string;
+    principalPartner: string;
     partners: Record<
       'najami' | 'zatout',
       {
@@ -297,13 +308,17 @@ export interface Translation {
     };
     copyright: string;
   };
+  partners: {
+    label: string;
+    title: string;
+    subtitle: string;
+  };
   aboutPage: {
     documentTitle: string;
     backToHome: string;
     eyebrow: string;
     headline: string[];
     subtitle: string;
-    capabilities: string[];
     testimonials: {
       title: string;
       previous: string;

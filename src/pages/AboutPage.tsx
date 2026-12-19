@@ -21,50 +21,6 @@ const QUOTE_MARKS: Record<Locale, [string, string]> = {
   ru: ['\u00AB', '\u00BB'],
 };
 
-const HISTORY_MILESTONES = [
-  {
-    year: '1980s',
-    leader: 'Sami Najami',
-    title: 'Structural Steel Origins',
-    body: 'Sami Najami launches a fabrication-led industrial platform built on structural steel, disciplined welding, and accountable field execution for national infrastructure programs.',
-  },
-  {
-    year: '1980s — 1990s',
-    leader: 'Sami Zatout',
-    title: 'Heavy Lift & Logistics Command',
-    body: 'Sami Zatout establishes a complementary execution engine specializing in heavy lifting, engineered transport, and live-plant mechanical works across energy and refining assets.',
-  },
-  {
-    year: '2000s',
-    leader: 'Sami Najami',
-    title: 'Fabrication Scale Expansion',
-    body: 'Expanded in-house manufacturing, ISO-aligned quality systems, and recurring mandates with refineries, railways, and public authorities cement Najami as a national fabrication leader.',
-  },
-  {
-    year: '2010s',
-    leader: 'Sami Zatout',
-    title: 'Modular & EPC Field Integration',
-    body: 'Zatout advances modular assembly logistics, high-pressure piping integration, and complex site coordination for power, aviation, and heavy industrial programs.',
-  },
-  {
-    year: 'Present',
-    leader: 'VOLTIX Alliance',
-    title: 'Unified Industrial Command',
-    body: 'Sami Najami and Sami Zatout unite under VOLTIX — one alliance, one accountability chain, and one execution front for mega-scale EPC and fabrication mandates.',
-  },
-];
-
-const PREMIER_CLIENTS = [
-  { name: 'Intel', sector: 'Semiconductor', logo: '/images/projects/clients/fab38-roof-structural-lift.png' },
-  { name: 'Bazan Group', sector: 'Refining', logo: '/images/projects/clients/bazan-group-ongoing-maintenance.png' },
-  { name: 'Israel Railways', sector: 'Rail Infrastructure', logo: '/images/partners/israel-railways.png' },
-  { name: 'Chevron', sector: 'Energy', logo: '/images/projects/clients/noble-energy-chevron-leviathan-terminal.png' },
-  { name: 'IEC', sector: 'Power Generation', logo: '/images/projects/clients/iec-orot-rabin-fire-protection-upgrade.png' },
-  { name: 'ICL Dead Sea', sector: 'Industrial Processing', logo: '/images/projects/clients/icl-dead-sea-works-industrial.png' },
-  { name: 'H2Pro', sector: 'Clean Energy', logo: '/images/projects/clients/h2pro-hydrogen-production-facility.png' },
-  { name: 'Airports Authority', sector: 'Aviation Logistics', logo: '/images/projects/clients/airport-baggage-conveyor-reinforcement.png' },
-];
-
 function scrollToAboutHash() {
   const hash = window.location.hash.replace('#', '');
   if (!hash) return false;
@@ -150,18 +106,6 @@ export function AboutPage() {
               <p className="mt-8 max-w-3xl text-base leading-relaxed text-white/75 md:text-lg">
                 <TechText text={copy.subtitle} />
               </p>
-              <ul className="mt-10 grid max-w-4xl grid-cols-1 gap-px border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-4">
-                {copy.capabilities.map((capability, index) => (
-                  <li key={capability} className="flex items-start gap-3 bg-slate-950/70 px-4 py-4">
-                    <span className="font-mono text-[11px] tabular-nums text-[#5EEAD4]">
-                      {String(index + 1).padStart(2, '0')}
-                    </span>
-                    <span className="text-[12px] font-semibold uppercase leading-snug tracking-[0.08em] text-white/85 rtl:text-[13px] rtl:tracking-normal">
-                      <TechText text={capability} />
-                    </span>
-                  </li>
-                ))}
-              </ul>
             </div>
           </div>
         </section>
@@ -171,61 +115,6 @@ export function AboutPage() {
         <TrustedPartnersMarquee />
         <Projects />
         <Portfolio />
-
-        <section className="px-6 py-20 md:px-12 md:py-28">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="mb-12 text-center text-2xl font-black uppercase tracking-wide text-[#1a2d4a] md:text-3xl">
-              History Timeline
-            </h2>
-            <div className="relative border-s-2 border-[#1a2d4a] ps-8">
-              {HISTORY_MILESTONES.map((item, index) => (
-                <article key={item.title} className={`relative ${index > 0 ? 'mt-12' : ''}`}>
-                  <span className="absolute -start-[41px] top-1 flex h-5 w-5 items-center justify-center border-2 border-[#1a2d4a] bg-white">
-                    <span className="h-2 w-2 bg-[#1a2d4a]" />
-                  </span>
-                  <p className="text-xl font-bold text-[#1E293B]">{item.year}</p>
-                  <p className="mt-1 font-mono text-[10px] font-semibold uppercase tracking-widest text-voltix-600">
-                    {item.leader}
-                  </p>
-                  <h3 className="mt-2 text-lg font-black uppercase tracking-wide text-[#1a2d4a]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-600 md:text-base">
-                    {item.body}
-                  </p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="border-y border-slate-100 bg-slate-50 px-6 py-20 md:px-12 md:py-28">
-          <div className="mx-auto max-w-7xl">
-            <h2 className="mb-12 text-center text-2xl font-black uppercase tracking-wide text-[#1a2d4a] md:text-3xl">
-              Premier Clients
-            </h2>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {PREMIER_CLIENTS.map((client) => (
-                <div
-                  key={client.name}
-                  className="border border-slate-100 bg-white p-5 shadow-md"
-                >
-                  <div className="flex h-14 items-center justify-center border border-slate-200 bg-white p-2">
-                    <img
-                      src={client.logo}
-                      alt={client.name}
-                      className="max-h-full max-w-full object-contain"
-                    />
-                  </div>
-                  <h3 className="mt-4 text-sm font-black uppercase text-[#1a2d4a]">{client.name}</h3>
-                  <p className="mt-1 font-mono text-[10px] uppercase tracking-widest text-slate-500">
-                    {client.sector}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
 
         <section className="px-6 py-20 md:px-12 md:py-28">
           <div className="mx-auto max-w-4xl">

@@ -88,16 +88,16 @@
     ],
     "pillars": [
       {
-        "title": "Massive Structural Steel Fabrication",
-        "description": "In-house rolling, cutting, welding, and coating under ISO 3834 and EN 1090 frameworks — eliminating dependency risk on critical structural paths."
+        "title": "تصنيع ضخم للهياكل الفولاذية",
+        "description": "درفلة وقطع ولحام وطلاء داخلي وفق أطر ISO 3834 و EN 1090 — لإلغاء مخاطر الاعتماد على الغير في المسارات الإنشائية الحرجة."
       },
       {
-        "title": "Industrial High-Pressure Process Piping",
-        "description": "High-pressure process piping and pipeline networks from 4\" to 56\" diameter — HDD, welded tie-ins, hydrostatic testing, and ASME B31 compliance."
+        "title": "أنابيب العمليات الصناعية عالية الضغط",
+        "description": "أنابيب عمليات وشبكات خطوط بأقطار من 4 إلى 56 بوصة — حفر أفقي موجّه ووصلات ملحومة واختبارات هيدروستاتيكية ومطابقة لمعيار ASME B31."
       },
       {
-        "title": "Power Plant EPC Construction",
-        "description": "Single-contract accountability from FEED through commissioning. Engineering, procurement, and construction unified under one project directorate."
+        "title": "المعدات الثقيلة والتجميع المعياري",
+        "description": "تركيب دقيق للمعدات الثابتة والدوّارة الثقيلة والوحدات المجمّعة والوحدات الإنشائية المعقدة، مع لوجستيات رفع شاملة وتكامل ميكانيكي سريع لقطاعي الكيماويات الثقيلة والتقنية العالية."
       }
     ],
     "fullStoryCta": "اقرأ قصتنا الكاملة"
@@ -240,10 +240,10 @@
   "synergy": {
     "label": "02 — توازن JV",
     "title": "قوة EPC لا مثيل لها",
-    "subtitle": "Sami Najami and C. Zatout — two industrial principals whose combined assets create an EPC platform without parallel in the region.",
+    "subtitle": "سامي نجّامي وسامي زعطوط — قائدان صناعيان تشكّل أصولهما المشتركة منصة EPC لا مثيل لها في المنطقة.",
     "alliance": {
-      "heading": "A Unified Industrial Front",
-      "body": "The strategic alliance between Sami Najami and C. Zatout merges world-class fabrication capabilities with massive EPC infrastructure delivery. By combining two industrial powerhouses into one command structure, we eliminate interface gaps and provide a single point of responsibility for the region's most complex energy and water projects."
+      "heading": "جبهة صناعية موحّدة",
+      "body": "يجمع التحالف الاستراتيجي بين سامي نجّامي وسامي زعطوط قدرات تصنيع عالمية المستوى مع تنفيذ ضخم لمشاريع البنية التحتية بنظام EPC. ومن خلال دمج قوتين صناعيتين في هيكل قيادي واحد، نلغي فجوات التداخل ونوفّر نقطة مسؤولية واحدة لأكثر مشاريع الطاقة والمياه تعقيداً في المنطقة."
     }
   },
   "academy": {
@@ -464,7 +464,7 @@
   "projects": {
     "label": "04 — المشاريع",
     "title": "تنفيذ صناعي مثبت",
-    "subtitle": "Reference projects executed individually or jointly by Sami Najami and Sami Zatout as part of the VOLTIX alliance framework.",
+    "subtitle": "مشاريع مرجعية نفّذها سامي نجّامي وسامي زعطوط منفردين أو مجتمعين ضمن إطار تحالف VOLTIX.",
     "backToProjects": "← العودة إلى المشاريع",
     "detail": {
       "datasheet": "ورقة بيانات المشروع",
@@ -473,12 +473,60 @@
       "timeline": "الجدول الزمني الدقيق",
       "location": "الموقع والمنطقة",
       "scope": "النطاق الهندسي الكامل / الوصف الفني"
+    },
+    "previousMedia": "الوسائط السابقة",
+    "nextMedia": "الوسائط التالية",
+    "since": "منذ {year}",
+    "titles": {
+      "train-station-waiting-shelters": "محطات القطار — 800 طن من الفولاذ لمظلات الانتظار",
+      "bazan-group-ongoing-maintenance": "مجموعة بازان — صيانة وتأهيل مستمر للمصنع",
+      "kiryat-gat-stadium-pedestrian-bridge": "جسر المشاة — ملعب كريات جات",
+      "alon-tavor-power-plant-bop-electrical": "محطة ألون تافور للطاقة — تكامل BOP والكهرباء",
+      "h2pro-hydrogen-production-facility": "H2Pro — منشأة إنتاج الهيدروجين",
+      "osm-bridge-project": "جسر OSM — بنية تحتية متعددة المستويات بطول 2 كم",
+      "fab38-roof-structural-lift": "سقف FAB38 — تجميع سقف معياري بوزن 40,000 طن",
+      "noble-energy-chevron-leviathan-terminal": "نوبل إنرجي / شيفرون — محطة مكثفات ليفياثان",
+      "chemical-factory-fire-protection": "مصنع كيميائي — أنظمة إطفاء حريق رطبة وجافة",
+      "airport-baggage-conveyor-reinforcement": "تدعيم سيور الأمتعة في المطار",
+      "modular-structures-four-story-stairs": "تجميع هيكلي معياري من 4 طوابق",
+      "boiler-relocation-nier-khedira-bazan": "نقل غلاية — من مصنع ورق الخضيرة إلى بازان حيفا",
+      "naoh-storage-tank": "خزان تخزين NaOH — تصنيع صناعي",
+      "icl-dead-sea-works-industrial": "ICL مصانع البحر الميت — تخزين وأنابيب ومناولة مواد",
+      "ipm-beer-tuvia-diesel-pipeline": "IPM بئر طوفيا — خط أنابيب ديزل ووصلة PRMS",
+      "iec-orot-rabin-fire-protection-upgrade": "IEC أوروت رابين — تطوير أنظمة الإطفاء وخزانات التخزين"
+    },
+    "categories": {
+      "HEAVY STRUCTURAL STEEL": "هياكل فولاذية ثقيلة",
+      "INDUSTRIAL MAINTENANCE": "صيانة صناعية",
+      "INFRASTRUCTURE BRIDGES": "جسور وبنية تحتية",
+      "ENERGY INFRASTRUCTURE": "بنية تحتية للطاقة",
+      "CLEAN ENERGY INFRASTRUCTURE": "بنية تحتية للطاقة النظيفة",
+      "HEAVY INFRASTRUCTURE": "بنية تحتية ثقيلة",
+      "FIRE PROTECTION SYSTEMS": "أنظمة الحماية من الحريق",
+      "AVIATION LOGISTICS": "لوجستيات الطيران",
+      "MODULAR FABRICATION": "تصنيع معياري",
+      "HEAVY LIFT ENGINEERING": "هندسة الرفع الثقيل",
+      "INDUSTRIAL STORAGE SYSTEMS": "أنظمة التخزين الصناعية",
+      "HEAVY INDUSTRIAL FABRICATION": "تصنيع صناعي ثقيل",
+      "INDUSTRIAL PIPING": "أنابيب صناعية"
+    },
+    "cities": {
+      "Rishon LeZion": "ريشون لتسيون",
+      "Haifa": "حيفا",
+      "Kiryat Gat": "كريات جات",
+      "Alon Tavor": "ألون تافور",
+      "Israel": "إسرائيل",
+      "Caesarea": "قيسارية",
+      "Tel Aviv": "تل أبيب",
+      "Dead Sea": "البحر الميت",
+      "Beer Tuvia": "بئر طوفيا",
+      "Hadera": "الخضيرة"
     }
   },
   "portfolio": {
-    "label": "05 — المحفوظة",
-    "title": "مندوبات منفذة",
-    "subtitle": "تسليم مثبت عبر الطاقة والفولاذ ومياه البنية التحتية.",
+    "label": "05 — الأعمال",
+    "title": "مشاريع منفّذة",
+    "subtitle": "تنفيذ مثبت في الطاقة والفولاذ والبنية التحتية للمياه.",
     "filters": {
       "energy": "الطاقة",
       "steel": "الفولاذ",
@@ -487,64 +535,65 @@
     "coreExpertise": "الخبرة الأساسية",
     "sectors": {
       "energy": {
-        "summary": "VOLTIX delivers integrated EPC execution across power generation, refining, and petrochemical infrastructure — combining massive in-house fabrication with ASME-compliant process piping and a proven record of on-schedule energization at national scale.",
+        "summary": "تقدّم VOLTIX تنفيذ EPC متكاملاً في توليد الطاقة والتكرير والبنية التحتية البتروكيماوية — بدمج التصنيع الداخلي الضخم مع أنابيب عمليات مطابقة لمعايير ASME وسجل مثبت في التشغيل وفق الجداول الزمنية على المستوى الوطني.",
         "expertise": [
-          "High-pressure steam and process piping systems",
-          "Power plant structural steel and pipe rack networks",
-          "Refinery turnaround mechanical works",
-          "Petrochemical facility EPC integration"
+          "أنظمة أنابيب البخار والعمليات عالية الضغط",
+          "الهياكل الفولاذية لمحطات الطاقة وشبكات حوامل الأنابيب",
+          "الأعمال الميكانيكية لعمليات الصيانة الدورية في المصافي",
+          "تكامل EPC للمنشآت البتروكيماوية"
         ]
       },
       "steel": {
-        "summary": "With massive structural steel throughput and EN 1090-certified fabrication lines, VOLTIX commands end-to-end delivery of heavy steel packages — from rolling and CNC cutting through on-site erection — eliminating interface risk on mission-critical structural paths.",
+        "summary": "بفضل إنتاجية ضخمة من الهياكل الفولاذية وخطوط تصنيع معتمدة وفق EN 1090، تقود VOLTIX تنفيذ حزم الفولاذ الثقيل من البداية إلى النهاية — من الدرفلة والقطع بتقنية CNC حتى التركيب في الموقع — مع إلغاء مخاطر التداخل في المسارات الإنشائية الحرجة.",
         "expertise": [
-          "Structural steel fabrication at industrial scale",
-          "Pressure vessels and heavy plate assemblies",
-          "High-rise and industrial core steel erection",
-          "ISO 3834 / EN 1090 certified welding & coating"
+          "تصنيع الهياكل الفولاذية على نطاق صناعي",
+          "أوعية الضغط وتجميعات الألواح الثقيلة",
+          "تركيب الفولاذ للمباني الشاهقة والمنشآت الصناعية",
+          "لحام وطلاء معتمدان وفق ISO 3834 / EN 1090"
         ]
       },
       "water": {
-        "summary": "Cross-country water transmission, desalination feed systems, and municipal pipeline networks form a core VOLTIX discipline — engineered, procured, and installed under single-contract accountability with full hydrostatic testing and commissioning protocols.",
+        "summary": "تشكّل خطوط نقل المياه الوطنية وأنظمة تغذية محطات التحلية وشبكات الأنابيب البلدية تخصصاً أساسياً لدى VOLTIX — تُصمَّم وتُشترى وتُركَّب بموجب عقد واحد ومسؤولية واحدة، مع اختبارات هيدروستاتيكية وبروتوكولات تشغيل كاملة.",
         "expertise": [
-          "National water carrier transmission pipelines",
-          "Desalination RO plant piping and pump stations",
-          "Large-diameter welded network installation",
-          "HDD, tie-ins, and hydrostatic commissioning"
+          "خطوط نقل الناقل الوطني للمياه",
+          "أنابيب ومحطات ضخ لمحطات التحلية بالتناضح العكسي (RO)",
+          "تركيب شبكات ملحومة بأقطار كبيرة",
+          "الحفر الأفقي الموجّه (HDD) والوصلات والاختبارات الهيدروستاتيكية"
         ]
       }
     }
   },
   "credibility": {
-    "label": "06 — Credibility",
-    "title": "Strategic Partnership & Operational Cooperation",
-    "subtitle": "Two industrial principals — Sami Najami and Sami Zatout — whose proven execution platforms and complementary capabilities form the operational foundation of VOLTIX.",
-    "dunsProfile": "DUNS 100 Profile",
-    "bdiProfile": "BDI CODE Profile",
+    "label": "06 — الشراكة والموثوقية",
+    "title": "شراكة استراتيجية وتعاون تشغيلي",
+    "subtitle": "قائدان صناعيان — سامي نجّامي وسامي زعطوط — تشكّل منصّاتهما التنفيذية المثبتة وقدراتهما المتكاملة الأساس التشغيلي لـ VOLTIX.",
+    "dunsProfile": "ملف DUNS 100",
+    "bdiProfile": "ملف BDI CODE",
     "partners": {
       "najami": {
-        "name": "SAMI NAJAMI",
-        "focus": "Industrial Execution & Structural Engineering",
-        "description": "A proven industrial execution platform built on core engineering capability, large-scale structural steel manufacturing, and disciplined project management across national infrastructure mandates.",
+        "name": "سامي نجّامي",
+        "focus": "التنفيذ الصناعي والهندسة الإنشائية",
+        "description": "منصة تنفيذ صناعية مثبتة تقوم على قدرات هندسية أساسية وتصنيع الهياكل الفولاذية على نطاق واسع وإدارة مشاريع منضبطة في مشاريع البنية التحتية الوطنية.",
         "capabilities": [
-          "Large-scale structural steel fabrication and erection",
-          "Integrated engineering, procurement, and project management",
-          "82,000 sqm manufacturing footprint with 60,000 tons annual capacity",
-          "DUNS 100 and BDi CODE recognized industrial leadership"
+          "تصنيع وتركيب الهياكل الفولاذية على نطاق واسع",
+          "هندسة ومشتريات وإدارة مشاريع متكاملة",
+          "مساحة تصنيع 82,000 م² بطاقة سنوية 60,000 طن",
+          "ريادة صناعية معترف بها في تصنيفات DUNS 100 و BDi CODE"
         ]
       },
       "zatout": {
-        "name": "SAMI ZATOUT",
-        "focus": "Heavy Lifting & Industrial Logistics",
-        "description": "Specialized heavy lifting, engineering logistics, and advanced transport machinery supporting complex industrial infrastructure — delivering the complementary field execution that completes the VOLTIX command structure.",
+        "name": "سامي زعطوط",
+        "focus": "الرفع الثقيل واللوجستيات الصناعية",
+        "description": "رفع ثقيل متخصص ولوجستيات هندسية ومعدات نقل متقدمة تدعم البنية التحتية الصناعية المعقدة — لتوفير التنفيذ الميداني المكمّل لهيكل القيادة في VOLTIX.",
         "capabilities": [
-          "Heavy lifting and engineered transport operations",
-          "Specialized machinery for industrial and infrastructure sites",
-          "Process piping, mechanical works, and field logistics integration",
-          "DUNS 100 and BDi CODE recognized operational excellence"
+          "عمليات الرفع الثقيل والنقل الهندسي",
+          "معدات متخصصة لمواقع الصناعة والبنية التحتية",
+          "أنابيب العمليات والأعمال الميكانيكية وتكامل اللوجستيات الميدانية",
+          "تميّز تشغيلي معترف به في تصنيفات DUNS 100 و BDi CODE"
         ]
       }
-    }
+    },
+    "principalPartner": "شريك رئيسي"
   },
   "cta": {
     "label": "07 — اتصل",
@@ -598,21 +647,20 @@
     },
     "copyright": "© 2026 Voltix Website. جميع الحقوق محفوظة."
   },
+  "partners": {
+    "label": "شركاء موثوقون",
+    "title": "شبكة التنفيذ الصناعي",
+    "subtitle": "مقاولون ومصنّعو معدات وملّاك أصول ننفّذ معهم أكثر مشاريع الطاقة والبنية التحتية تطلباً في إسرائيل."
+  },
   "aboutPage": {
     "documentTitle": "عن VOLTIX",
     "backToHome": "العودة إلى الرئيسية",
     "eyebrow": "عن VOLTIX",
     "headline": [
       "الصلب والأنابيب والرفع الثقيل",
-      "تحت قيادة EPC واحدة"
+      "مسؤولية EPC واحدة"
     ],
-    "subtitle": "VOLTIX مقاول EPC لتسليم المشاريع جاهزة في قطاعات الطاقة ومحطات الكهرباء والصناعات الثقيلة. بقيادة المديرين حمودي نجّامي ورامي زعطوط، نجمع تصنيع الهياكل الفولاذية الثقيلة وأنابيب العمليات عالية الضغط وأعمال الرفع الثقيل والتجهيز ضمن سلسلة مسؤولية واحدة — من رسومات التصنيع حتى التشغيل.",
-    "capabilities": [
-      "تصنيع الهياكل الفولاذية الثقيلة",
-      "أنابيب العمليات عالية الضغط",
-      "الرفع الثقيل وأعمال التجهيز",
-      "تنفيذ EPC متكامل"
-    ],
+    "subtitle": "تنفيذ صناعي متكامل — بقيادة حمودي نجّامي ورامي زعطوط.",
     "testimonials": {
       "title": "شهادات العملاء",
       "previous": "الشهادة السابقة",

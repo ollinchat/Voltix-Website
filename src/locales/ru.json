@@ -88,16 +88,16 @@
     ],
     "pillars": [
       {
-        "title": "Massive Structural Steel Fabrication",
-        "description": "In-house rolling, cutting, welding, and coating under ISO 3834 and EN 1090 frameworks — eliminating dependency risk on critical structural paths."
+        "title": "Krupnomasshtabnoe izgotovlenie stalnykh konstruktsiy",
+        "description": "Sobstvennaya valtsovka, rezka, svarka i pokrytie po ISO 3834 i EN 1090 — bez zavisimosti ot podryadchikov na kriticheskikh uchastkakh."
       },
       {
-        "title": "Industrial High-Pressure Process Piping",
-        "description": "High-pressure process piping and pipeline networks from 4\" to 56\" diameter — HDD, welded tie-ins, hydrostatic testing, and ASME B31 compliance."
+        "title": "Promyshlennye tekhnologicheskie truboprovody vysokogo davleniya",
+        "description": "Tekhnologicheskie truboprovody i seti diametrom ot 4\" do 56\" — GNB, svarnye vrezki, gidravlicheskie ispytaniya i sootvetstvie ASME B31."
       },
       {
-        "title": "Power Plant EPC Construction",
-        "description": "Single-contract accountability from FEED through commissioning. Engineering, procurement, and construction unified under one project directorate."
+        "title": "Tyazheloe oborudovanie i modulnaya sborka",
+        "description": "Tochnyy montazh tyazhelogo staticheskogo i vrashchayushchegosya oborudovaniya, blokov i slozhnykh moduley. Polnaya logistika podema, mnogotonnyy takelazh i uskorennaya mekhanicheskaya integratsiya dlya khimicheskoy i vysokotekhnologichnoy otrasley."
       }
     ],
     "fullStoryCta": "Читать полную историю"
@@ -240,10 +240,10 @@
   "synergy": {
     "label": "02 — Sinergiya JV",
     "title": "Neprevzoydennaya sila EPC",
-    "subtitle": "Sami Najami i C. Zatout — dva promyshlennykh lidera, chyi obedinennye aktivy sozdayut unikalnuyu EPC-platformu v regione.",
+    "subtitle": "Sami Najami i Sami Zatout — dva promyshlennykh lidera, chi obedinennye aktivy sozdayut unikalnuyu EPC-platformu v regione.",
     "alliance": {
-      "heading": "A Unified Industrial Front",
-      "body": "The strategic alliance between Sami Najami and C. Zatout merges world-class fabrication capabilities with massive EPC infrastructure delivery. By combining two industrial powerhouses into one command structure, we eliminate interface gaps and provide a single point of responsibility for the region's most complex energy and water projects."
+      "heading": "Edinyy promyshlennyy front",
+      "body": "Strategicheskiy alyans Sami Najami i Sami Zatout obedinyaet proizvodstvennye vozmozhnosti mirovogo urovnya s krupnomasshtabnoy realizatsiey EPC-infrastruktury. Obediniv dve promyshlennye sily v edinuyu strukturu upravleniya, my ustranyaem razryvy na stykakh i obespechivaem edinuyu tochku otvetstvennosti za slozhneyshie energeticheskie i vodnye proekty regiona."
     }
   },
   "academy": {
@@ -464,7 +464,7 @@
   "projects": {
     "label": "04 — Proekty",
     "title": "Proverennoe promyshlennoe ispolnenie",
-    "subtitle": "Reference projects executed individually or jointly by Sami Najami and Sami Zatout as part of the VOLTIX alliance framework.",
+    "subtitle": "Referentnye proekty, vypolnennye Sami Najami i Sami Zatout samostoyatelno ili sovmestno v ramkakh alyansa VOLTIX.",
     "backToProjects": "← Nazad k proektam",
     "detail": {
       "datasheet": "List dannykh proekta",
@@ -473,10 +473,58 @@
       "timeline": "Tochnye sroki",
       "location": "Mestopolozhenie i region",
       "scope": "Polnyy inzhenernyy obem / tekhnicheskoe opisanie"
+    },
+    "previousMedia": "Predydushchee media",
+    "nextMedia": "Sleduyushchee media",
+    "since": "S {year} goda",
+    "titles": {
+      "train-station-waiting-shelters": "Zheleznodorozhnye stantsii — 800 tonn stali dlya navesov ozhidaniya",
+      "bazan-group-ongoing-maintenance": "Bazan Group — postoyannoe obsluzhivanie i rekonstruktsiya zavoda",
+      "kiryat-gat-stadium-pedestrian-bridge": "Peshekhodnyy most stadiona Kiryat-Gat",
+      "alon-tavor-power-plant-bop-electrical": "Elektrostantsiya Alon-Tavor — integratsiya BOP i elektriki",
+      "h2pro-hydrogen-production-facility": "H2Pro — ustanovka po proizvodstvu vodoroda",
+      "osm-bridge-project": "Most OSM — mnogourovnevaya infrastruktura protyazhennostyu 2 km",
+      "fab38-roof-structural-lift": "Krovlya FAB38 — modulnaya sborka krovli massoy 40 000 tonn",
+      "noble-energy-chevron-leviathan-terminal": "Noble Energy / Chevron — kondensatnyy terminal Leviathan",
+      "chemical-factory-fire-protection": "Khimicheskiy zavod — mokrye i sukhie sistemy pozharotusheniya",
+      "airport-baggage-conveyor-reinforcement": "Usilenie bagazhnykh konveyerov aeroporta",
+      "modular-structures-four-story-stairs": "Chetyrekhetazhnaya modulnaya konstruktsiya",
+      "boiler-relocation-nier-khedira-bazan": "Perenos kotla — s bumazhnoy fabriki Khadery v Bazan Khayfa",
+      "naoh-storage-tank": "Rezervuar NaOH — promyshlennoe izgotovlenie",
+      "icl-dead-sea-works-industrial": "ICL Dead Sea Works — khranenie, truboprovody i transportirovka materialov",
+      "ipm-beer-tuvia-diesel-pipeline": "IPM Beer-Tuviya — dizelnyy truboprovod i podklyuchenie PRMS",
+      "iec-orot-rabin-fire-protection-upgrade": "IEC Orot Rabin — modernizatsiya pozharotusheniya i rezervuarov"
+    },
+    "categories": {
+      "HEAVY STRUCTURAL STEEL": "Tyazhelye stalnye konstruktsii",
+      "INDUSTRIAL MAINTENANCE": "Promyshlennoe obsluzhivanie",
+      "INFRASTRUCTURE BRIDGES": "Mosty i infrastruktura",
+      "ENERGY INFRASTRUCTURE": "Energeticheskaya infrastruktura",
+      "CLEAN ENERGY INFRASTRUCTURE": "Infrastruktura chistoy energetiki",
+      "HEAVY INFRASTRUCTURE": "Tyazhelaya infrastruktura",
+      "FIRE PROTECTION SYSTEMS": "Sistemy pozharotusheniya",
+      "AVIATION LOGISTICS": "Aviatsionnaya logistika",
+      "MODULAR FABRICATION": "Modulnoe izgotovlenie",
+      "HEAVY LIFT ENGINEERING": "Tyazhelyy podem",
+      "INDUSTRIAL STORAGE SYSTEMS": "Promyshlennye sistemy khraneniya",
+      "HEAVY INDUSTRIAL FABRICATION": "Tyazheloe promyshlennoe izgotovlenie",
+      "INDUSTRIAL PIPING": "Promyshlennye truboprovody"
+    },
+    "cities": {
+      "Rishon LeZion": "Rishon-le-Tsion",
+      "Haifa": "Khayfa",
+      "Kiryat Gat": "Kiryat-Gat",
+      "Alon Tavor": "Alon-Tavor",
+      "Israel": "Izrail",
+      "Caesarea": "Kesariya",
+      "Tel Aviv": "Tel-Aviv",
+      "Dead Sea": "Mertvoe more",
+      "Beer Tuvia": "Beer-Tuviya",
+      "Hadera": "Khadera"
     }
   },
   "portfolio": {
-    "label": "05 — Portfolio",
+    "label": "05 — Portfel",
     "title": "Vypolnennye mandaty",
     "subtitle": "Dokazannaya postavka v energetike, stale i vodnoy infrastrukture.",
     "filters": {
@@ -487,64 +535,65 @@
     "coreExpertise": "Klyuchevaya ekspertiza",
     "sectors": {
       "energy": {
-        "summary": "VOLTIX delivers integrated EPC execution across power generation, refining, and petrochemical infrastructure with massive in-house fabrication and ASME-compliant process piping.",
+        "summary": "VOLTIX vypolnyaet integrirovannye EPC-proekty v elektrogeneratsii, neftepererabotke i neftekhimii — sochetaya moshchnoe sobstvennoe proizvodstvo s tekhnologicheskimi truboprovodami po ASME i podtverzhdennym opytom puska v srok v natsionalnom masshtabe.",
         "expertise": [
-          "High-pressure steam and process piping systems",
-          "Power plant structural steel and pipe rack networks",
-          "Refinery turnaround mechanical works",
-          "Petrochemical facility EPC integration"
+          "Sistemy parovykh i tekhnologicheskikh truboprovodov vysokogo davleniya",
+          "Stalnye konstruktsii i estakady dlya elektrostantsiy",
+          "Mekhanicheskie raboty pri planovykh ostanovkakh NPZ",
+          "EPC-integratsiya neftekhimicheskikh obektov"
         ]
       },
       "steel": {
-        "summary": "15 000 tonn stalnykh konstruktsiy v god i sertifitsirovannye linii EN 1090 — polnaya postavka tyazhelykh stalnykh paketov ot prokatki do montazha.",
+        "summary": "Blagodarya bolshim obemam proizvodstva stalnykh konstruktsiy i liniyam, sertifitsirovannym po EN 1090, VOLTIX obespechivaet polnyy tsikl postavki tyazhelykh stalnykh paketov — ot valtsovki i rezki CNC do montazha na ploshchadke — ustranyaya riski na kriticheskikh uchastkakh.",
         "expertise": [
-          "Structural steel fabrication at industrial scale",
-          "Pressure vessels and heavy plate assemblies",
-          "High-rise and industrial core steel erection",
-          "ISO 3834 / EN 1090 certified welding & coating"
+          "Izgotovlenie stalnykh konstruktsiy v promyshlennom masshtabe",
+          "Sosudy pod davleniem i sborki iz tolstogo lista",
+          "Montazh stali dlya vysotnykh zdaniy i promyshlennykh obektov",
+          "Svarka i pokrytie po ISO 3834 / EN 1090"
         ]
       },
       "water": {
-        "summary": "Magistralnaya podacha vody, sistemy opresneniya i munitsipalnye seti — proektirovanie, zakupki i montazh pod yedinoy kontraktnoy otvetstvennostyu.",
+        "summary": "Magistralnye vodovody, sistemy podachi dlya opresnitelnykh ustanovok i gorodskie truboprovodnye seti — klyuchevoe napravlenie VOLTIX: proektirovanie, zakupki i montazh po edinomu kontraktu s polnymi gidravlicheskimi ispytaniyami i puskonaladkoy.",
         "expertise": [
-          "National water carrier transmission pipelines",
-          "Desalination RO plant piping and pump stations",
-          "Large-diameter welded network installation",
-          "HDD, tie-ins, and hydrostatic commissioning"
+          "Magistralnye truboprovody natsionalnogo vodovoda",
+          "Truboprovody i nasosnye stantsii opresnitelnykh ustanovok (RO)",
+          "Montazh svarnykh setey bolshogo diametra",
+          "GNB (HDD), vrezki i gidravlicheskie ispytaniya"
         ]
       }
     }
   },
   "credibility": {
-    "label": "06 — Credibility",
-    "title": "Strategic Partnership & Operational Cooperation",
-    "subtitle": "Two industrial principals — Sami Najami and Sami Zatout — whose proven execution platforms and complementary capabilities form the operational foundation of VOLTIX.",
-    "dunsProfile": "DUNS 100 Profile",
-    "bdiProfile": "BDI CODE Profile",
+    "label": "06 — Nadezhnost",
+    "title": "Strategicheskoe partnerstvo i operatsionnoe sotrudnichestvo",
+    "subtitle": "Dva promyshlennykh lidera — Sami Najami i Sami Zatout — chi proverennye platformy ispolneniya i vzaimodopolnyayushchie kompetentsii sostavlyayut operatsionnuyu osnovu VOLTIX.",
+    "dunsProfile": "Profil DUNS 100",
+    "bdiProfile": "Profil BDI CODE",
     "partners": {
       "najami": {
         "name": "SAMI NAJAMI",
-        "focus": "Industrial Execution & Structural Engineering",
-        "description": "A proven industrial execution platform built on core engineering capability, large-scale structural steel manufacturing, and disciplined project management across national infrastructure mandates.",
+        "focus": "Promyshlennoe ispolnenie i stroitelnoe proektirovanie",
+        "description": "Proverennaya platforma promyshlennogo ispolneniya, osnovannaya na inzhenernykh kompetentsiyakh, krupnomasshtabnom proizvodstve stalnykh konstruktsiy i distsiplinirovannom upravlenii proektami natsionalnoy infrastruktury.",
         "capabilities": [
-          "Large-scale structural steel fabrication and erection",
-          "Integrated engineering, procurement, and project management",
-          "82,000 sqm manufacturing footprint with 60,000 tons annual capacity",
-          "DUNS 100 and BDi CODE recognized industrial leadership"
+          "Krupnomasshtabnoe izgotovlenie i montazh stalnykh konstruktsiy",
+          "Integrirovannyy inzhiniring, zakupki i upravlenie proektami",
+          "Proizvodstvennaya ploshchadka 82 000 kv. m s godovoy moshchnostyu 60 000 tonn",
+          "Promyshlennoe liderstvo, priznannoe reytingami DUNS 100 i BDi CODE"
         ]
       },
       "zatout": {
         "name": "SAMI ZATOUT",
-        "focus": "Heavy Lifting & Industrial Logistics",
-        "description": "Specialized heavy lifting, engineering logistics, and advanced transport machinery supporting complex industrial infrastructure — delivering the complementary field execution that completes the VOLTIX command structure.",
+        "focus": "Tyazhelyy podem i promyshlennaya logistika",
+        "description": "Spetsializirovannyy tyazhelyy podem, inzhenernaya logistika i sovremennaya transportnaya tekhnika dlya slozhnoy promyshlennoy infrastruktury — polevoe ispolnenie, dopolnyayushchee strukturu upravleniya VOLTIX.",
         "capabilities": [
-          "Heavy lifting and engineered transport operations",
-          "Specialized machinery for industrial and infrastructure sites",
-          "Process piping, mechanical works, and field logistics integration",
-          "DUNS 100 and BDi CODE recognized operational excellence"
+          "Tyazhelyy podem i inzhenernye perevozki",
+          "Spetsializirovannaya tekhnika dlya promyshlennykh i infrastrukturnykh obektov",
+          "Tekhnologicheskie truboprovody, mekhanicheskie raboty i integratsiya polevoy logistiki",
+          "Operatsionnoe prevoskhodstvo, priznannoe reytingami DUNS 100 i BDi CODE"
         ]
       }
-    }
+    },
+    "principalPartner": "Osnovnoy partner"
   },
   "cta": {
     "label": "07 — Контакт",
@@ -598,21 +647,20 @@
     },
     "copyright": "© 2026 Voltix Website. Vse prava zashchishcheny."
   },
+  "partners": {
+    "label": "Nadezhnye partnery",
+    "title": "Promyshlennaya set ispolneniya",
+    "subtitle": "Podryadchiki, proizvoditeli oborudovaniya i vladeltsy aktivov, s kotorymi my realizuem samye slozhnye proekty energetiki i infrastruktury v Izraile."
+  },
   "aboutPage": {
     "documentTitle": "O VOLTIX",
     "backToHome": "Na glavnuyu",
     "eyebrow": "O VOLTIX",
     "headline": [
       "Stal, truboprovody i tyazhelyy podem",
-      "Pod edinym EPC-upravleniem"
+      "Edinaya EPC-otvetstvennost"
     ],
-    "subtitle": "VOLTIX — EPC-podryadchik «pod klyuch» dlya energetiki, elektrostantsiy i tyazheloy promyshlennosti. Pod rukovodstvom direktorov Hamudi Najami i Rami Zatout my obedinyaem izgotovlenie tyazhelykh stalnykh konstruktsiy, tekhnologicheskie truboprovody vysokogo davleniya, tyazhelyy podem i takelazh v edinuyu tsep otvetstvennosti — ot rabochikh chertezhey do puska.",
-    "capabilities": [
-      "Izgotovlenie tyazhelykh stalnykh konstruktsiy",
-      "Tekhnologicheskie truboprovody vysokogo davleniya",
-      "Tyazhelyy podem i takelazh",
-      "EPC pod klyuch"
-    ],
+    "subtitle": "Promyshlennoe ispolnenie pod klyuch — pod rukovodstvom Hamudi Najami i Rami Zatout.",
     "testimonials": {
       "title": "Otzyvy",
       "previous": "Predydushchiy otzyv",

@@ -4,8 +4,6 @@ export interface PartnerLogo {
   image: string;
 }
 
-export const PARTNER_LOGO_CAPACITY = 30;
-
 // First batch mapped from uploaded assets (1-10).
 export const PARTNER_LOGOS: PartnerLogo[] = [
   { id: 'opc', name: 'OPC', image: '/images/partners/opc.png' },

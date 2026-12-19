@@ -240,10 +240,10 @@
   "synergy": {
     "label": "02 — JV Synergy",
     "title": "Unmatched EPC Force",
-    "subtitle": "Sami Najami and C. Zatout — two industrial principals whose combined assets create an EPC platform without parallel in the region.",
+    "subtitle": "Sami Najami and Sami Zatout — two industrial principals whose combined assets create an EPC platform without parallel in the region.",
     "alliance": {
       "heading": "A Unified Industrial Front",
-      "body": "The strategic alliance between Sami Najami and C. Zatout merges world-class fabrication capabilities with massive EPC infrastructure delivery. By combining two industrial powerhouses into one command structure, we eliminate interface gaps and provide a single point of responsibility for the region's most complex energy and water projects."
+      "body": "The strategic alliance between Sami Najami and Sami Zatout merges world-class fabrication capabilities with massive EPC infrastructure delivery. By combining two industrial powerhouses into one command structure, we eliminate interface gaps and provide a single point of responsibility for the region's most complex energy and water projects."
     }
   },
   "academy": {
@@ -473,7 +473,13 @@
       "timeline": "Exact Timeline",
       "location": "Location & Region",
       "scope": "Full Engineering Scope / Technical Description"
-    }
+    },
+    "previousMedia": "Previous media",
+    "nextMedia": "Next media",
+    "since": "Since {year}",
+    "titles": {},
+    "categories": {},
+    "cities": {}
   },
   "portfolio": {
     "label": "05 — Portfolio",
@@ -544,7 +550,8 @@
           "DUNS 100 and BDi CODE recognized operational excellence"
         ]
       }
-    }
+    },
+    "principalPartner": "Principal Partner"
   },
   "cta": {
     "label": "07 — Contact",
@@ -598,21 +605,20 @@
     },
     "copyright": "© 2026 Voltix Website. All Rights Reserved."
   },
+  "partners": {
+    "label": "Trusted Partners",
+    "title": "Industrial Delivery Network",
+    "subtitle": "Contractors, OEMs and asset owners we deliver alongside on Israel's most demanding energy and infrastructure programs."
+  },
   "aboutPage": {
     "documentTitle": "About VOLTIX",
     "backToHome": "Back to Home",
     "eyebrow": "About VOLTIX",
     "headline": [
       "Steel, Piping & Heavy Lift",
-      "Under One EPC Command"
+      "One EPC Accountability"
     ],
-    "subtitle": "VOLTIX is a turnkey EPC contractor for power, energy and heavy industry. Led by directors Hamudi Najami and Rami Zatout, we unite heavy structural steel fabrication, high-pressure process piping and heavy lifting & rigging under one accountable chain — from shop drawings to commissioning.",
-    "capabilities": [
-      "Heavy Structural Steel Fabrication",
-      "High-Pressure Process Piping",
-      "Heavy Lifting & Rigging",
-      "Turnkey EPC Execution"
-    ],
+    "subtitle": "End-to-end industrial execution — led by Hamudi Najami and Rami Zatout.",
     "testimonials": {
       "title": "Testimonials",
       "previous": "Previous testimonial",

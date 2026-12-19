@@ -76,8 +76,8 @@ export function Credibility() {
                         className="h-16 w-auto max-w-full object-contain object-left"
                       />
                     </div>
-                    <p className="font-mono text-[10px] uppercase tracking-widest text-voltix-600">
-                      {String(i + 1).padStart(2, '0')} — Principal Partner
+                    <p className="font-mono text-[10px] uppercase tracking-widest text-voltix-600 rtl:font-sans rtl:text-xs rtl:tracking-normal">
+                      {String(i + 1).padStart(2, '0')} — {t.credibility.principalPartner}
                     </p>
                     <h3 className="mt-3 text-2xl font-black uppercase tracking-wide text-[#1a2d4a] md:text-3xl">
                       {partner.name}

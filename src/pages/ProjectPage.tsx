@@ -4,6 +4,7 @@ import { ProjectHeader } from '../components/layout/ProjectHeader';
 import { getProjectById, getProjectMediaItems, type ProjectMedia } from '../data/projects';
 import { useI18n } from '../i18n';
 import { navigateToProjects } from '../lib/navigation';
+import { localizeProject } from '../lib/projectCopy';
 
 interface ProjectPageProps {
   id: string;
@@ -28,18 +29,22 @@ function ProjectDetailMedia({ media, alt, className }: { media: ProjectMedia; al
 export function ProjectPage({ id }: ProjectPageProps) {
   const { t } = useI18n();
   const project = getProjectById(id);
+  const copy = project ? localizeProject(project, t.projects) : null;
 
   useEffect(() => {
-    if (project) {
-      window.document.title = `${project.title} — VOLTIX`;
+    if (copy) {
+      window.document.title = `${copy.title} — VOLTIX`;
     }
+  }, [copy?.title]);
+
+  useEffect(() => {
     window.scrollTo(0, 0);
     return () => {
       window.document.title = 'VOLTIX — Industrial EPC Joint Venture';
     };
   }, [project]);
 
-  if (!project) {
+  if (!project || !copy) {
     return (
       <>
         <ProjectHeader />
@@ -65,9 +70,9 @@ export function ProjectPage({ id }: ProjectPageProps) {
   const [hero, ...gallery] = mediaItems;
 
   const rows = [
-    { label: t.projects.detail.projectName, value: project.title },
+    { label: t.projects.detail.projectName, value: copy.title },
     { label: t.projects.detail.client, value: project.clientName },
-    { label: t.projects.detail.timeline, value: project.year },
+    { label: t.projects.detail.timeline, value: copy.year },
     { label: t.projects.detail.location, value: project.location },
     ...(project.fullDetails
       ? [{ label: t.projects.detail.scope, value: project.fullDetails }]
@@ -98,10 +103,10 @@ export function ProjectPage({ id }: ProjectPageProps) {
 
             <span className="industrial-label mb-4 block">{t.projects.label}</span>
             <p className="mb-3 font-mono text-[10px] font-semibold uppercase tracking-widest text-[#1a2d4a]">
-              {project.category}
+              {copy.category}
             </p>
-            <h1 className="text-3xl font-black uppercase leading-tight tracking-wide text-[#1a2d4a] md:text-4xl lg:text-5xl">
-              {project.title}
+            <h1 className="text-3xl font-black uppercase leading-tight tracking-wide text-[#1a2d4a] md:text-4xl lg:text-5xl rtl:tracking-normal">
+              {copy.title}
             </h1>
             <div className="mt-6 flex max-w-md items-start gap-3 border border-slate-100 bg-slate-50 p-4">
               <img
@@ -129,7 +134,7 @@ export function ProjectPage({ id }: ProjectPageProps) {
               <div className="overflow-hidden border border-slate-100 bg-slate-100 shadow-md">
                 <ProjectDetailMedia
                   media={hero}
-                  alt={project.title}
+                  alt={copy.title}
                   className="aspect-[21/9] w-full object-cover"
                 />
               </div>
@@ -142,7 +147,7 @@ export function ProjectPage({ id }: ProjectPageProps) {
                     >
                       <ProjectDetailMedia
                         media={media}
-                        alt={project.title}
+                        alt={copy.title}
                         className="aspect-[4/3] w-full object-cover"
                       />
                     </div>

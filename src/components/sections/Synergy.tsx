@@ -1,5 +1,4 @@
 import { useI18n } from '../../i18n';
-import { navigate } from '../../lib/navigation';
 import { synergyVideo, synergyVideoPoster } from '../../data/videos';
 import { AnimateOnScroll } from '../ui/AnimateOnScroll';
 import { GlassPanel } from '../ui/GlassPanel';
@@ -21,13 +20,6 @@ export function Synergy() {
             <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg">
               {t.synergy.subtitle}
             </p>
-            <button
-              type="button"
-              onClick={() => navigate('/about')}
-              className="mt-6 px-5 py-2.5 bg-[#1E293B] text-white text-sm font-semibold rounded hover:bg-[#0f172a] transition duration-200"
-            >
-              Learn More About Our Legacy
-            </button>
           </header>
         </AnimateOnScroll>
 
