@@ -8,8 +8,18 @@ import { Projects } from '../components/sections/Projects';
 import { Synergy } from '../components/sections/Synergy';
 import { TrustedPartnersMarquee } from '../components/sections/TrustedPartnersMarquee';
 import { heroPosters, heroVideos } from '../data/videos';
+import { useI18n } from '../i18n';
+import type { Locale } from '../i18n/types';
 import { navigate, subscribeToPath } from '../lib/navigation';
+import { TechText } from '../components/home/TechText';
 import { HeroVideoBackground } from '../components/ui/HeroVideoBackground';
+
+const QUOTE_MARKS: Record<Locale, [string, string]> = {
+  en: ['\u201C', '\u201D'],
+  he: ['"', '"'],
+  ar: ['"', '"'],
+  ru: ['\u00AB', '\u00BB'],
+};
 
 const HISTORY_MILESTONES = [
   {
@@ -55,37 +65,6 @@ const PREMIER_CLIENTS = [
   { name: 'Airports Authority', sector: 'Aviation Logistics', logo: '/images/projects/clients/airport-baggage-conveyor-reinforcement.png' },
 ];
 
-const TESTIMONIALS = [
-  {
-    id: 't1',
-    quote:
-      'VOLTIX delivered modular roof assembly with weld traceability and site discipline that exceeded every structural verification gate on a live mega-fab program.',
-    author: 'Senior Technical Inspector',
-    role: 'Lead Structural Verification Authority',
-  },
-  {
-    id: 't2',
-    quote:
-      'Single-point accountability eliminated interface risk across a complex refinery maintenance scope. Reporting was transparent and safety performance was flawless.',
-    author: 'Lead Infrastructure Project Manager',
-    role: 'Operations & Maintenance Directorate',
-  },
-  {
-    id: 't3',
-    quote:
-      'From boiler relocation to live-plant piping tie-ins, execution was methodical, precise, and fully aligned with our operational safety envelope.',
-    author: 'Chief Mechanical Engineer',
-    role: 'Energy Assets Division',
-  },
-  {
-    id: 't4',
-    quote:
-      'Modular fabrication reduced on-site assembly risk dramatically. Engineering, logistics, and field teams operated as one integrated command unit.',
-    author: 'Director of Capital Projects',
-    role: 'National Transport Infrastructure',
-  },
-];
-
 function scrollToAboutHash() {
   const hash = window.location.hash.replace('#', '');
   if (!hash) return false;
@@ -96,11 +75,17 @@ function scrollToAboutHash() {
 }
 
 export function AboutPage() {
+  const { t, locale, isRtl } = useI18n();
+  const copy = t.aboutPage;
+  const testimonials = copy.testimonials.items;
+  const [openQuote, closeQuote] = QUOTE_MARKS[locale];
   const [slide, setSlide] = useState(0);
 
   useEffect(() => {
-    window.document.title = 'About VOLTIX';
+    window.document.title = copy.documentTitle;
+  }, [copy.documentTitle]);
 
+  useEffect(() => {
     const timer = window.setTimeout(() => {
       if (!scrollToAboutHash()) {
         window.scrollTo(0, 0);
@@ -120,12 +105,12 @@ export function AboutPage() {
 
   useEffect(() => {
     const timer = window.setInterval(() => {
-      setSlide((prev) => (prev + 1) % TESTIMONIALS.length);
+      setSlide((prev) => (prev + 1) % testimonials.length);
     }, 7000);
     return () => window.clearInterval(timer);
-  }, []);
+  }, [testimonials.length]);
 
-  const activeTestimonial = TESTIMONIALS[slide];
+  const activeTestimonial = testimonials[slide % testimonials.length];
 
   return (
     <>
@@ -140,29 +125,43 @@ export function AboutPage() {
               active
               loop
             />
-            <div className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/85 via-slate-900/65 to-transparent" />
+            <div className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/85 via-slate-900/65 to-transparent rtl:bg-gradient-to-l" />
           </div>
 
-          <div className="relative z-20 section-padding pb-16 pt-32">
+          <div className="relative z-20 section-padding pb-16 pt-32" dir={isRtl ? 'rtl' : 'ltr'} lang={locale}>
             <div className="mx-auto max-w-5xl">
               <button
                 type="button"
                 onClick={() => navigate('/')}
-                className="mb-10 font-mono text-[10px] uppercase tracking-widest text-white/60 transition-colors hover:text-white"
+                className="mb-10 font-mono text-[10px] uppercase tracking-widest text-white/60 transition-colors hover:text-white rtl:font-sans rtl:text-xs rtl:tracking-normal"
               >
-                Back to Home
+                {copy.backToHome}
               </button>
-              <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-white/60">
-                About VOLTIX
+              <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-white/60 rtl:font-sans rtl:text-xs rtl:tracking-normal">
+                <TechText text={copy.eyebrow} />
               </p>
-              <h1 className="whitespace-pre-line text-4xl font-black uppercase leading-[0.95] tracking-wide text-white md:text-5xl lg:text-6xl">
-                ENGINEERING THE FUTURE,{'\n'}PRESERVING THE LEGACY
+              <h1 className="text-4xl font-black uppercase leading-[0.95] tracking-wide text-white md:text-5xl lg:text-6xl rtl:leading-[1.1] rtl:tracking-normal">
+                {copy.headline.map((line) => (
+                  <span key={line} className="block">
+                    <TechText text={line} />
+                  </span>
+                ))}
               </h1>
               <p className="mt-8 max-w-3xl text-base leading-relaxed text-white/75 md:text-lg">
-                The VOLTIX alliance unites Sami Najami fabrication mastery with Sami Zatout heavy-lift
-                and EPC execution power — delivering one accountable command for national-scale energy,
-                infrastructure, and industrial mandates.
+                <TechText text={copy.subtitle} />
               </p>
+              <ul className="mt-10 grid max-w-4xl grid-cols-1 gap-px border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-4">
+                {copy.capabilities.map((capability, index) => (
+                  <li key={capability} className="flex items-start gap-3 bg-slate-950/70 px-4 py-4">
+                    <span className="font-mono text-[11px] tabular-nums text-[#5EEAD4]">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <span className="text-[12px] font-semibold uppercase leading-snug tracking-[0.08em] text-white/85 rtl:text-[13px] rtl:tracking-normal">
+                      <TechText text={capability} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </section>
@@ -231,7 +230,7 @@ export function AboutPage() {
         <section className="px-6 py-20 md:px-12 md:py-28">
           <div className="mx-auto max-w-4xl">
             <h2 className="mb-10 text-center text-2xl font-black uppercase tracking-wide text-[#1a2d4a] md:text-3xl">
-              Testimonials
+              {copy.testimonials.title}
             </h2>
 
             <div className="relative min-h-[16rem] overflow-hidden border border-slate-200 bg-white p-8 shadow-lg md:min-h-[14rem] md:p-10">
@@ -245,7 +244,9 @@ export function AboutPage() {
                   className="absolute inset-0 flex flex-col justify-between p-8 md:p-10"
                 >
                   <p className="text-base leading-relaxed text-slate-700 md:text-lg">
-                    &ldquo;{activeTestimonial.quote}&rdquo;
+                    {openQuote}
+                    <TechText text={activeTestimonial.quote} />
+                    {closeQuote}
                   </p>
                   <footer className="mt-6 border-t border-slate-100 pt-4">
                     <p className="text-sm font-bold uppercase text-[#1a2d4a]">
@@ -262,13 +263,13 @@ export function AboutPage() {
             <div className="mt-6 flex items-center justify-center gap-3">
               <button
                 type="button"
-                onClick={() => setSlide((prev) => (prev - 1 + TESTIMONIALS.length) % TESTIMONIALS.length)}
+                onClick={() => setSlide((prev) => (prev - 1 + testimonials.length) % testimonials.length)}
                 className="h-9 w-9 border border-slate-200 bg-white text-[#1a2d4a] hover:bg-slate-50"
-                aria-label="Previous testimonial"
+                aria-label={copy.testimonials.previous}
               >
                 ‹
               </button>
-              {TESTIMONIALS.map((item, index) => (
+              {testimonials.map((item, index) => (
                 <button
                   key={item.id}
                   type="button"
@@ -276,14 +277,14 @@ export function AboutPage() {
                   className={`h-2 transition-all ${
                     index === slide ? 'w-8 bg-[#1a2d4a]' : 'w-2 bg-slate-300'
                   }`}
-                  aria-label={`Testimonial ${index + 1}`}
+                  aria-label={copy.testimonials.item.replace('{n}', String(index + 1))}
                 />
               ))}
               <button
                 type="button"
-                onClick={() => setSlide((prev) => (prev + 1) % TESTIMONIALS.length)}
+                onClick={() => setSlide((prev) => (prev + 1) % testimonials.length)}
                 className="h-9 w-9 border border-slate-200 bg-white text-[#1a2d4a] hover:bg-slate-50"
-                aria-label="Next testimonial"
+                aria-label={copy.testimonials.next}
               >
                 ›
               </button>

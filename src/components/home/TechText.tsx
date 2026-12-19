@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from 'react';
 
 const TECH_TOKEN =
-  /(Zero-Harm|ISO\s?\d{4,5}(?:-\d)?(?::\d{4})?|EN\s?1090(?:\s?EXC\d)?|LOD\s?\d{3}|PPMOF|OEM|QA\/QC|NDT|HRSG|BIM|BOP|MV\/LV|ASME(?:\s?B\d+)?|630\+|VOLTIX)/g;
+  /(Zero-Harm|ISO\s?\d{4,5}(?:-\d)?(?::\d{4})?|EN\s?1090(?:\s?EXC\d)?|LOD\s?\d{3}|PPMOF|OEM|QA\/QC|NDT|HRSG|BIM|BOP|MV\/LV|ASME(?:\s?B\d+)?|630\+|VOLTIX|EPC(?![A-Za-z]))/g;
 
 /** Hebrew one-letter prefix glued with a hyphen, e.g. "ו-" in "ו-LOD 400". */
 const HEBREW_PREFIX = /[\u05D0-\u05EA]-$/;

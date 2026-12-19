@@ -598,6 +598,54 @@
     },
     "copyright": "© 2026 Voltix Website. All Rights Reserved."
   },
+  "aboutPage": {
+    "documentTitle": "About VOLTIX",
+    "backToHome": "Back to Home",
+    "eyebrow": "About VOLTIX",
+    "headline": [
+      "Steel, Piping & Heavy Lift",
+      "Under One EPC Command"
+    ],
+    "subtitle": "VOLTIX is a turnkey EPC contractor for power, energy and heavy industry. Led by directors Hamudi Najami and Rami Zatout, we unite heavy structural steel fabrication, high-pressure process piping and heavy lifting & rigging under one accountable chain — from shop drawings to commissioning.",
+    "capabilities": [
+      "Heavy Structural Steel Fabrication",
+      "High-Pressure Process Piping",
+      "Heavy Lifting & Rigging",
+      "Turnkey EPC Execution"
+    ],
+    "testimonials": {
+      "title": "Testimonials",
+      "previous": "Previous testimonial",
+      "next": "Next testimonial",
+      "item": "Testimonial {n}",
+      "items": [
+        {
+          "id": "t1",
+          "quote": "VOLTIX delivered modular roof assembly with weld traceability and site discipline that exceeded every structural verification gate on a live mega-fab program.",
+          "author": "Senior Technical Inspector",
+          "role": "Lead Structural Verification Authority"
+        },
+        {
+          "id": "t2",
+          "quote": "Single-point accountability eliminated interface risk across a complex refinery maintenance scope. Reporting was transparent and safety performance was flawless.",
+          "author": "Lead Infrastructure Project Manager",
+          "role": "Operations & Maintenance Directorate"
+        },
+        {
+          "id": "t3",
+          "quote": "From boiler relocation to live-plant piping tie-ins, execution was methodical, precise, and fully aligned with our operational safety envelope.",
+          "author": "Chief Mechanical Engineer",
+          "role": "Energy Assets Division"
+        },
+        {
+          "id": "t4",
+          "quote": "Modular fabrication reduced on-site assembly risk dramatically. Engineering, logistics, and field teams operated as one integrated command unit.",
+          "author": "Director of Capital Projects",
+          "role": "National Transport Infrastructure"
+        }
+      ]
+    }
+  },
   "forms": {
     "sending": "Sending…",
     "errors": {

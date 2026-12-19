@@ -598,6 +598,54 @@
     },
     "copyright": "© 2026 Voltix Website. Vse prava zashchishcheny."
   },
+  "aboutPage": {
+    "documentTitle": "O VOLTIX",
+    "backToHome": "Na glavnuyu",
+    "eyebrow": "O VOLTIX",
+    "headline": [
+      "Stal, truboprovody i tyazhelyy podem",
+      "Pod edinym EPC-upravleniem"
+    ],
+    "subtitle": "VOLTIX — EPC-podryadchik «pod klyuch» dlya energetiki, elektrostantsiy i tyazheloy promyshlennosti. Pod rukovodstvom direktorov Hamudi Najami i Rami Zatout my obedinyaem izgotovlenie tyazhelykh stalnykh konstruktsiy, tekhnologicheskie truboprovody vysokogo davleniya, tyazhelyy podem i takelazh v edinuyu tsep otvetstvennosti — ot rabochikh chertezhey do puska.",
+    "capabilities": [
+      "Izgotovlenie tyazhelykh stalnykh konstruktsiy",
+      "Tekhnologicheskie truboprovody vysokogo davleniya",
+      "Tyazhelyy podem i takelazh",
+      "EPC pod klyuch"
+    ],
+    "testimonials": {
+      "title": "Otzyvy",
+      "previous": "Predydushchiy otzyv",
+      "next": "Sleduyushchiy otzyv",
+      "item": "Otzyv {n}",
+      "items": [
+        {
+          "id": "t1",
+          "quote": "VOLTIX vypolnila modulnuyu sborku krovli s proslezhivaemostyu svarki i distsiplinoy na ploshchadke, prevzoshedshimi vse etapy strukturnoy proverki na deystvuyushchem mega-zavode.",
+          "author": "Starshiy tekhnicheskiy inspektor",
+          "role": "Glavnyy organ strukturnoy verifikatsii"
+        },
+        {
+          "id": "t2",
+          "quote": "Edinaya tochka otvetstvennosti ustranila riski interfeysov v slozhnom obeme remonta NPZ. Otchetnost byla prozrachnoy, a pokazateli bezopasnosti — bezuprechnymi.",
+          "author": "Vedushchiy rukovoditel infrastrukturnykh proektov",
+          "role": "Direktsiya ekspluatatsii i remonta"
+        },
+        {
+          "id": "t3",
+          "quote": "Ot perenosa kotla do vrezok truboprovodov na deystvuyushchem obekte — rabota byla metodichnoy, tochnoy i polnostyu sootvetstvovala nashim trebovaniyam bezopasnosti.",
+          "author": "Glavnyy inzhener-mekhanik",
+          "role": "Departament energeticheskikh aktivov"
+        },
+        {
+          "id": "t4",
+          "quote": "Modulnoe izgotovlenie rezko snizilo riski montazha na ploshchadke. Inzhenernye, logisticheskie i polevye komandy rabotali kak edinoe tseloe.",
+          "author": "Direktor kapitalnykh proektov",
+          "role": "Natsionalnaya transportnaya infrastruktura"
+        }
+      ]
+    }
+  },
   "forms": {
     "sending": "Otpravka…",
     "errors": {

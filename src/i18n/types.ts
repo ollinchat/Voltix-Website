@@ -297,6 +297,21 @@ export interface Translation {
     };
     copyright: string;
   };
+  aboutPage: {
+    documentTitle: string;
+    backToHome: string;
+    eyebrow: string;
+    headline: string[];
+    subtitle: string;
+    capabilities: string[];
+    testimonials: {
+      title: string;
+      previous: string;
+      next: string;
+      item: string;
+      items: Array<{ id: string; quote: string; author: string; role: string }>;
+    };
+  };
   forms: {
     sending: string;
     errors: {
