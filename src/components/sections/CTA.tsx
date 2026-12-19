@@ -1,5 +1,6 @@
 import { DragEvent, FormEvent, useRef, useState } from 'react';
 import { useI18n } from '../../i18n';
+import { submitForm, validateAttachment, type SubmitError } from '../../lib/submitForm';
 import { HomeReveal } from '../home/HomeReveal';
 import { MagneticButton } from '../home/MagneticButton';
 import { Toast } from '../ui/Toast';
@@ -11,6 +12,7 @@ const WAZE_DESTINATION = 'Industrial Zone 4, Haifa Bay, Israel';
 const WAZE_NAVIGATION_URL = `https://waze.com/ul?q=${encodeURIComponent(WAZE_DESTINATION)}&navigate=yes`;
 
 const ACCEPTED_FILE_TYPES = '.pdf,.dwg,.zip,application/pdf,application/zip';
+const ACCEPTED_EXTENSIONS = ['pdf', 'dwg', 'zip'];
 
 interface ContactFormState {
   name: string;
@@ -51,9 +53,14 @@ export function CTA() {
   const [toastVisible, setToastVisible] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
   const [form, setForm] = useState<ContactFormState>(emptyForm);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState<SubmitError | null>(null);
 
   const setFile = (file: File | null) => {
-    setForm((prev) => ({ ...prev, attachment: file }));
+    const fileError = validateAttachment(file, ACCEPTED_EXTENSIONS);
+    setError(fileError);
+    if (fileError && fileInputRef.current) fileInputRef.current.value = '';
+    setForm((prev) => ({ ...prev, attachment: fileError ? null : file }));
   };
 
   const handleFileInput = (files: FileList | null) => {
@@ -77,8 +84,29 @@ export function CTA() {
     handleFileInput(e.dataTransfer.files);
   };
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (sending) return;
+
+    const data = new FormData();
+    data.set('website', new FormData(e.currentTarget).get('website') ?? '');
+    data.set('name', form.name);
+    data.set('email', form.email);
+    data.set('mobilePhone', form.mobilePhone);
+    data.set('company', form.company);
+    data.set('meetingTime', form.meetingTime);
+    data.set('message', form.message);
+    if (form.attachment) data.set('attachment', form.attachment);
+
+    setSending(true);
+    setError(null);
+    const submitError = await submitForm('contact', data);
+    setSending(false);
+    if (submitError) {
+      setError(submitError);
+      return;
+    }
+
     setForm(emptyForm());
     if (fileInputRef.current) fileInputRef.current.value = '';
     setToastVisible(true);
@@ -143,6 +171,7 @@ export function CTA() {
                   </h3>
 
                   <form onSubmit={handleSubmit} className="space-y-5">
+                    <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
                     <div className="grid gap-5 sm:grid-cols-2">
                       <label className="block">
                         <span className={labelClass}>{t.footer.form.name}</span>
@@ -252,12 +281,20 @@ export function CTA() {
                       </div>
                     </div>
 
+                    {error ? (
+                      <p role="alert" className="text-sm text-red-700">
+                        {t.forms.errors[error]}
+                      </p>
+                    ) : null}
+
                     <MagneticButton
                       type="submit"
-                      className="group relative w-full overflow-hidden rounded-xl bg-[#1a2d4a] px-6 py-4 text-xs font-semibold uppercase tracking-[0.14em] text-white"
+                      disabled={sending}
+                      aria-busy={sending}
+                      className="group relative w-full overflow-hidden rounded-xl bg-[#1a2d4a] px-6 py-4 text-xs font-semibold uppercase tracking-[0.14em] text-white disabled:cursor-wait disabled:opacity-70"
                     >
                       <span className="absolute inset-0 origin-left scale-x-0 bg-[#00A8E8] transition-transform duration-500 group-hover:scale-x-100" />
-                      <span className="relative z-10">{t.footer.form.submit}</span>
+                      <span className="relative z-10">{sending ? t.forms.sending : t.footer.form.submit}</span>
                     </MagneticButton>
                   </form>
                 </div>

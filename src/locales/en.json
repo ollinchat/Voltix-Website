@@ -378,7 +378,7 @@
       "email": "Email Address",
       "phone": "Phone Number",
       "resume": "Resume / CV Upload",
-      "resumeHint": "Accepted formats: PDF, DOC, DOCX",
+      "resumeHint": "Accepted formats: PDF, DOC, DOCX — max 4MB",
       "resumePlaceholder": "Select a file to upload",
       "submit": "Submit Application"
     },
@@ -431,7 +431,7 @@
         "specializedServices": "Specialized Services"
       },
       "attachment": "Company Profile & Certifications",
-      "attachmentHint": "PDF company profiles and ISO certifications — max 10MB",
+      "attachmentHint": "PDF company profiles and ISO certifications — max 4MB",
       "attachmentPlaceholder": "Drag and drop files here, or click to browse",
       "attachmentSelected": "File attached",
       "message": "Technical Message / Capability Overview",
@@ -564,7 +564,7 @@
       "company": "Organization",
       "message": "Project Brief / Inquiry",
       "attachment": "Attach Project Brief / Specifications (PDF, DWG, ZIP)",
-      "attachmentDrop": "Drag and drop files here, or click to browse",
+      "attachmentDrop": "Drag and drop files here, or click to browse (max 4MB)",
       "attachmentSelected": "File attached",
       "preferredTime": "Preferred Time for Call / Meeting",
       "meetingPlaceholder": "Select a time window",
@@ -597,5 +597,14 @@
       "terms": "Terms of Execution"
     },
     "copyright": "© 2026 Voltix Website. All Rights Reserved."
+  },
+  "forms": {
+    "sending": "Sending…",
+    "errors": {
+      "invalid": "Please check the required fields and try again.",
+      "fileTooLarge": "The file is larger than 4MB. Please attach a smaller file.",
+      "fileType": "This file type is not supported.",
+      "unavailable": "We couldn't send your submission. Please try again or email info@voltix-global.com."
+    }
   }
 }

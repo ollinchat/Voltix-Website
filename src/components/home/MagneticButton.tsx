@@ -7,6 +7,8 @@ interface MagneticButtonProps {
   type?: 'button' | 'submit';
   className?: string;
   strength?: number;
+  disabled?: boolean;
+  'aria-busy'?: boolean;
 }
 
 /** Tactile magnetic hover for Home primary CTAs. */
@@ -16,6 +18,8 @@ export function MagneticButton({
   type = 'button',
   className = '',
   strength = 0.22,
+  disabled,
+  'aria-busy': ariaBusy,
 }: MagneticButtonProps) {
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -37,6 +41,8 @@ export function MagneticButton({
     <motion.button
       type={type}
       onClick={onClick}
+      disabled={disabled}
+      aria-busy={ariaBusy}
       onMouseMove={onMove}
       onMouseLeave={onLeave}
       style={{ x: springX, y: springY }}

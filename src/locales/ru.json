@@ -378,7 +378,7 @@
       "email": "Email Address",
       "phone": "Phone Number",
       "resume": "Resume / CV Upload",
-      "resumeHint": "Accepted formats: PDF, DOC, DOCX",
+      "resumeHint": "Accepted formats: PDF, DOC, DOCX — maks. 4MB",
       "resumePlaceholder": "Select a file to upload",
       "submit": "Submit Application"
     },
@@ -431,7 +431,7 @@
         "specializedServices": "Specialized Services"
       },
       "attachment": "Company Profile & Certifications",
-      "attachmentHint": "PDF company profiles and ISO certifications — max 10MB",
+      "attachmentHint": "PDF company profiles and ISO certifications — max 4MB",
       "attachmentPlaceholder": "Drag and drop files here, or click to browse",
       "attachmentSelected": "File attached",
       "message": "Technical Message / Capability Overview",
@@ -564,7 +564,7 @@
       "company": "Organizatsiya",
       "message": "Brif proekta / zapros",
       "attachment": "Prikrepit brif proekta / spetsifikatsii (PDF, DWG, ZIP)",
-      "attachmentDrop": "Peretashchite fayly syuda ili nazhmite dlya vybora",
+      "attachmentDrop": "Peretashchite fayly syuda ili nazhmite dlya vybora (maks. 4MB)",
       "attachmentSelected": "Fayl prikreplen",
       "preferredTime": "Predpochtitelnoe vremya zvonka / vstrechi",
       "meetingPlaceholder": "Vyberite vremennoe okno",
@@ -597,5 +597,14 @@
       "terms": "Usloviya ispolneniya"
     },
     "copyright": "© 2026 Voltix Website. Vse prava zashchishcheny."
+  },
+  "forms": {
+    "sending": "Otpravka…",
+    "errors": {
+      "invalid": "Proverte obyazatelnye polya i poprobuyte snova.",
+      "fileTooLarge": "Fayl bolshe 4MB. Prikrepite fayl menshego razmera.",
+      "fileType": "Etot tip fayla ne podderzhivaetsya.",
+      "unavailable": "Ne udalos otpravit zayavku. Poprobuyte snova ili napishite na info@voltix-global.com."
+    }
   }
 }

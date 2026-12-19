@@ -297,4 +297,13 @@ export interface Translation {
     };
     copyright: string;
   };
+  forms: {
+    sending: string;
+    errors: {
+      invalid: string;
+      fileTooLarge: string;
+      fileType: string;
+      unavailable: string;
+    };
+  };
 }

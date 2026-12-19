@@ -378,7 +378,7 @@
       "email": "כתובת דוא\"ל",
       "phone": "מספר טלפון",
       "resume": "העלאת קורות חיים / CV",
-      "resumeHint": "פורמטים נתמכים: PDF, DOC, DOCX",
+      "resumeHint": "פורמטים נתמכים: PDF, DOC, DOCX — עד 4MB",
       "resumePlaceholder": "בחר קובץ להעלאה",
       "submit": "הגש מועמדות"
     },
@@ -431,7 +431,7 @@
         "specializedServices": "שירותים מתמחים"
       },
       "attachment": "פרופיל חברה ותעודות הסמכה",
-      "attachmentHint": "פרופילי חברה ב-PDF ותעודות ISO — עד 10MB",
+      "attachmentHint": "פרופילי חברה ב-PDF ותעודות ISO — עד 4MB",
       "attachmentPlaceholder": "גרור ושחרר קבצים כאן, או לחץ לבחירה",
       "attachmentSelected": "הקובץ צורף בהצלחה",
       "message": "הודעה טכנית / סקירת יכולות",
@@ -564,7 +564,7 @@
       "company": "חברה / ארגון",
       "message": "תקציר פרויקט / מהות הפנייה",
       "attachment": "צרף תקציר פרויקט / מפרטים (PDF, DWG, ZIP)",
-      "attachmentDrop": "גרור ושחרר קבצים כאן, או לחץ לבחירה",
+      "attachmentDrop": "גרור ושחרר קבצים כאן, או לחץ לבחירה (עד 4MB)",
       "attachmentSelected": "הקובץ צורף בהצלחה",
       "preferredTime": "חלון זמן מועדף לשיחה / פגישה",
       "meetingPlaceholder": "בחר חלון זמן",
@@ -597,5 +597,14 @@
       "terms": "תנאי ביצוע"
     },
     "copyright": "© 2026 Voltix. כל הזכויות שמורות."
+  },
+  "forms": {
+    "sending": "שולח…",
+    "errors": {
+      "invalid": "נא לבדוק את שדות החובה ולנסות שוב.",
+      "fileTooLarge": "הקובץ גדול מ-4MB. נא לצרף קובץ קטן יותר.",
+      "fileType": "סוג הקובץ אינו נתמך.",
+      "unavailable": "לא הצלחנו לשלוח את הפנייה. נסו שוב או כתבו לנו ל-info@voltix-global.com."
+    }
   }
 }

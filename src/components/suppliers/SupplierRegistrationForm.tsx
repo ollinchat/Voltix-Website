@@ -1,6 +1,9 @@
-import { useState, type DragEvent, type FormEvent } from 'react';
-import { SUPPLIER_CATEGORY_KEYS, MAX_SUPPLIER_ATTACHMENT_BYTES } from '../../data/suppliers';
+import { useRef, useState, type DragEvent, type FormEvent } from 'react';
+import { SUPPLIER_CATEGORY_KEYS, type SupplierCategoryKey } from '../../data/suppliers';
 import { useI18n } from '../../i18n';
+import { submitForm, validateAttachment, type SubmitError } from '../../lib/submitForm';
+
+const ATTACHMENT_EXTENSIONS = ['pdf'];
 
 interface SupplierRegistrationFormProps {
   onSubmitted: () => void;
@@ -8,24 +11,17 @@ interface SupplierRegistrationFormProps {
 
 export function SupplierRegistrationForm({ onSubmitted }: SupplierRegistrationFormProps) {
   const { t } = useI18n();
+  const attachmentRef = useRef<File | null>(null);
   const [attachmentName, setAttachmentName] = useState('');
-  const [attachmentError, setAttachmentError] = useState('');
+  const [attachmentError, setAttachmentError] = useState<SubmitError | null>(null);
+  const [sending, setSending] = useState(false);
+  const [submitError, setSubmitError] = useState<SubmitError | null>(null);
 
   const handleFile = (file: File | undefined) => {
-    if (!file) {
-      setAttachmentName('');
-      setAttachmentError('');
-      return;
-    }
-
-    if (file.size > MAX_SUPPLIER_ATTACHMENT_BYTES) {
-      setAttachmentName('');
-      setAttachmentError(t.suppliers.form.attachmentHint);
-      return;
-    }
-
-    setAttachmentError('');
-    setAttachmentName(file.name);
+    const fileError = validateAttachment(file, ATTACHMENT_EXTENSIONS);
+    attachmentRef.current = file && !fileError ? file : null;
+    setAttachmentError(fileError);
+    setAttachmentName(attachmentRef.current?.name ?? '');
   };
 
   const handleDrop = (event: DragEvent<HTMLLabelElement>) => {
@@ -33,13 +29,31 @@ export function SupplierRegistrationForm({ onSubmitted }: SupplierRegistrationFo
     handleFile(event.dataTransfer.files?.[0]);
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (attachmentError) return;
+    if (attachmentError || sending) return;
+
+    const formElement = event.currentTarget;
+    const data = new FormData(formElement);
+    data.delete('attachment');
+    if (attachmentRef.current) data.set('attachment', attachmentRef.current);
+    const categoryKey = data.get('category') as SupplierCategoryKey | null;
+    if (categoryKey) data.set('category', t.suppliers.form.categories[categoryKey] ?? categoryKey);
+
+    setSending(true);
+    setSubmitError(null);
+    const error = await submitForm('supplier', data);
+    setSending(false);
+    if (error) {
+      setSubmitError(error);
+      return;
+    }
+
     onSubmitted();
-    event.currentTarget.reset();
+    formElement.reset();
+    attachmentRef.current = null;
     setAttachmentName('');
-    setAttachmentError('');
+    setAttachmentError(null);
   };
 
   return (
@@ -47,6 +61,7 @@ export function SupplierRegistrationForm({ onSubmitted }: SupplierRegistrationFo
       onSubmit={handleSubmit}
       className="border border-slate-100 bg-white p-6 shadow-md md:p-10"
     >
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
       <h2 className="mb-1 font-mono text-[10px] font-semibold uppercase tracking-widest text-voltix-600">
         {t.suppliers.form.title}
       </h2>
@@ -154,7 +169,7 @@ export function SupplierRegistrationForm({ onSubmitted }: SupplierRegistrationFo
             </span>
             <span className="mt-3 text-sm font-medium text-[#1a2d4a]">
               {attachmentName ||
-                (attachmentError ? attachmentError : t.suppliers.form.attachmentPlaceholder)}
+                (attachmentError ? t.forms.errors[attachmentError] : t.suppliers.form.attachmentPlaceholder)}
             </span>
             <input
               type="file"
@@ -184,11 +199,19 @@ export function SupplierRegistrationForm({ onSubmitted }: SupplierRegistrationFo
         </label>
       </div>
 
+      {submitError ? (
+        <p role="alert" className="mt-6 text-sm text-red-700">
+          {t.forms.errors[submitError]}
+        </p>
+      ) : null}
+
       <button
         type="submit"
-        className="focus-ring mt-6 w-full border border-voltix-600 bg-voltix-600 px-6 py-3.5 font-mono text-[10px] font-bold uppercase tracking-widest text-white transition-colors hover:border-voltix-hover hover:bg-voltix-hover sm:w-auto"
+        disabled={sending}
+        aria-busy={sending}
+        className="focus-ring mt-6 w-full border border-voltix-600 bg-voltix-600 px-6 py-3.5 font-mono text-[10px] font-bold uppercase tracking-widest text-white transition-colors hover:border-voltix-hover hover:bg-voltix-hover disabled:cursor-wait disabled:opacity-70 sm:w-auto"
       >
-        {t.suppliers.form.submit}
+        {sending ? t.forms.sending : t.suppliers.form.submit}
       </button>
     </form>
   );
