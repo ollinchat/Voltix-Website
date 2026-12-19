@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "VOLTIX",
-    "tagline": "VOLTIX — Massive Structural Steel Fabrication • High-Pressure Process Piping • Power Plant EPC Construction • Heavy Industrial Factory Infrastructure"
+    "tagline": "VOLTIX — تصنيع هياكل فولاذية ضخمة • أنابيب عمليات عالية الضغط • إنشاء محطات الطاقة بنظام EPC • بنية تحتية للمصانع الصناعية الثقيلة"
   },
   "nav": {
     "home": "الرئيسية",
@@ -37,7 +37,7 @@
   },
   "about": {
     "label": "01 — عن الشركة والحجم",
-    "title": "مبني من الصلب.\nمدفوع بالدقة.",
+    "title": "مبنيّ من الفولاذ.\nمحكوم بالدقة.",
     "description": "VOLTIX مقاول هندسي موحّد واسع النطاق للمشاريع التي تتطلب يقينًا هيكليًا على مستوى صناعي. نقدّم تصنيع الهياكل الفولاذية، وأنابيب العمليات عالية الضغط، وإنشاء محطات الطاقة بنموذج EPC، والبنى التحتية الصناعية المعقدة تحت قيادة واحدة مسؤولة بالكامل.",
     "stats": [
       {
@@ -63,7 +63,7 @@
         "value": "40,000",
         "target": 40000,
         "suffix": " طن/سنة",
-        "label": "قدرة تركيب الصلب الإنشائي (18,000 طن/سنة تصنيع داخلي)"
+        "label": "قدرة تركيب الفولاذ الإنشائي (18,000 طن/سنة تصنيع داخلي)"
       },
       {
         "value": "Tier 5",
@@ -104,13 +104,13 @@
   },
   "lifecycle": {
     "label": "02 — دورة الحياة والمجالات",
-    "title": "مساءلة صناعية من طرف إلى طرف",
+    "title": "مسؤولية صناعية متكاملة من التصميم حتى التشغيل",
     "subtitle": "سلسلة قيادة واحدة من VOLTIX من التصميم الرقمي إلى الأصول المشغّلة — بلا فجوات بين التصنيع والرفع والتشغيل.",
     "steps": [
       {
         "id": "design",
         "title": "التصميم (LOD 400)",
-        "detail": "يقينين قائم على النموذج قبل قطع الصلب."
+        "detail": "دقة هندسية قائمة على النموذج قبل بدء التصنيع."
       },
       {
         "id": "engineering",
@@ -213,7 +213,7 @@
         },
         {
           "title": "تعبئة وطنية سريعة",
-          "description": "نشر سريع لأكثر من 630 مهندساً عضوياً وملحّمين معتمدين وقادة ميدان في أنحاء البلاد."
+          "description": "نشر سريع لأكثر من 630 مهندساً وكادراً داخلياً وملحّمين معتمدين وقادة ميدان في أنحاء البلاد."
         }
       ]
     },
@@ -238,11 +238,11 @@
     }
   },
   "synergy": {
-    "label": "02 — توازن JV",
+    "label": "02 — التكامل التشغيلي",
     "title": "قوة EPC لا مثيل لها",
     "subtitle": "سامي نجّامي وسامي زعطوط — قائدان صناعيان تشكّل أصولهما المشتركة منصة EPC لا مثيل لها في المنطقة.",
     "alliance": {
-      "heading": "جبهة صناعية موحّدة",
+      "heading": "منصة صناعية موحّدة",
       "body": "يجمع التحالف الاستراتيجي بين سامي نجّامي وسامي زعطوط قدرات تصنيع عالمية المستوى مع تنفيذ ضخم لمشاريع البنية التحتية بنظام EPC. ومن خلال دمج قوتين صناعيتين في هيكل قيادي واحد، نلغي فجوات التداخل ونوفّر نقطة مسؤولية واحدة لأكثر مشاريع الطاقة والمياه تعقيداً في المنطقة."
     }
   },
@@ -312,18 +312,18 @@
     }
   },
   "careers": {
-    "documentTitle": "VOLTIX Careers — Industrial Job Board",
-    "cleanupTitle": "VOLTIX — Industrial EPC Joint Venture",
-    "backToHome": "Back to Home",
-    "label": "Careers",
-    "title": "Industrial Careers at Voltix",
-    "subtitle": "Join a mega-scale EPC platform executing structural steel, high-pressure piping, and heavy industrial infrastructure across Israel and the region.",
-    "openPositions": "Open Positions",
-    "positionsAvailable": "Roles Available",
+    "documentTitle": "الوظائف في VOLTIX — لوحة الوظائف الصناعية",
+    "cleanupTitle": "VOLTIX — تحالف EPC صناعي",
+    "backToHome": "العودة إلى الرئيسية",
+    "label": "الوظائف",
+    "title": "وظائف صناعية في VOLTIX",
+    "subtitle": "انضم إلى منصة EPC واسعة النطاق تنفّذ الهياكل الفولاذية وأنابيب الضغط العالي والبنية التحتية الصناعية الثقيلة في إسرائيل والمنطقة.",
+    "openPositions": "الوظائف الشاغرة",
+    "positionsAvailable": "وظائف متاحة",
     "generalApplication": {
-      "title": "General CV Submission",
-      "description": "No matching role listed? Submit your resume for consideration across project management, engineering, fabrication, site execution, and corporate support functions.",
-      "cta": "Submit General Application"
+      "title": "تقديم سيرة ذاتية عامة",
+      "description": "لم تجد وظيفة مناسبة؟ أرسل سيرتك الذاتية لنأخذها بالاعتبار في مجالات إدارة المشاريع والهندسة والتصنيع والتنفيذ الميداني والوظائف المساندة.",
+      "cta": "إرسال طلب عام"
     },
     "applyNow": "عرض الوظيفة والتقديم",
     "close": "إغلاق",
@@ -371,81 +371,81 @@
       }
     ],
     "form": {
-      "title": "Application Form",
-      "applyingFor": "Applying for",
-      "fullName": "Full Name",
-      "city": "City of Residence",
-      "email": "Email Address",
-      "phone": "Phone Number",
-      "resume": "Resume / CV Upload",
-      "resumeHint": "Accepted formats: PDF, DOC, DOCX — max 4MB",
-      "resumePlaceholder": "Select a file to upload",
-      "submit": "Submit Application"
+      "title": "نموذج التقديم",
+      "applyingFor": "التقديم على وظيفة",
+      "fullName": "الاسم الكامل",
+      "city": "مدينة الإقامة",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "resume": "رفع السيرة الذاتية",
+      "resumeHint": "الصيغ المقبولة: PDF وDOC وDOCX — بحد أقصى 4MB",
+      "resumePlaceholder": "اختر ملفاً لرفعه",
+      "submit": "إرسال الطلب"
     },
     "toast": {
-      "title": "Application Received",
-      "message": "Your application has been logged. Our HR team will review your profile and respond if your experience matches an active mandate."
+      "title": "تم استلام طلبك",
+      "message": "تم تسجيل طلبك. سيراجع فريق الموارد البشرية ملفك ويتواصل معك إذا كانت خبرتك تتوافق مع مشروع قائم."
     }
   },
   "suppliers": {
-    "documentTitle": "VOLTIX Suppliers — Supply Chain Onboarding",
-    "cleanupTitle": "VOLTIX — Industrial EPC Joint Venture",
-    "backToHome": "Back to Home",
-    "label": "Suppliers",
-    "title": "Industrial Supply Chain Onboarding",
-    "subtitle": "VOLTIX partners with qualified vendors who strengthen our mega-scale execution platform — from raw materials and heavy logistics to precision machining and technical component fabrication.",
+    "documentTitle": "موردو VOLTIX — تأهيل سلسلة التوريد",
+    "cleanupTitle": "VOLTIX — تحالف EPC صناعي",
+    "backToHome": "العودة إلى الرئيسية",
+    "label": "الموردون",
+    "title": "تأهيل موردي سلسلة التوريد الصناعية",
+    "subtitle": "تتعاون VOLTIX مع موردين مؤهلين يعزّزون منصة التنفيذ واسعة النطاق لدينا — من المواد الخام واللوجستيات الثقيلة إلى التشغيل الآلي الدقيق وتصنيع المكونات الفنية.",
     "partnerTypes": {
-      "title": "Partners We Source",
+      "title": "فئات الموردين",
       "items": [
         {
-          "title": "Raw Materials",
-          "description": "Structural steel feedstock, plate, sections, and certified alloys aligned to project specifications and EN / ASME frameworks."
+          "title": "المواد الخام",
+          "description": "مواد الفولاذ الإنشائي والألواح والمقاطع والسبائك المعتمدة وفق مواصفات المشروع ومعايير EN وASME."
         },
         {
-          "title": "Heavy Logistics",
-          "description": "Engineered transport, heavy-lift coordination, and site logistics partners for multi-ton modules and critical path deliveries."
+          "title": "اللوجستيات الثقيلة",
+          "description": "نقل هندسي وتنسيق عمليات الرفع الثقيل وشركاء لوجستيات ميدانية للوحدات متعددة الأطنان والتوريدات على المسار الحرج."
         },
         {
-          "title": "Machining & Tools",
-          "description": "Precision machining, tooling, and fabrication support for mechanical packages, skids, and field-ready assemblies."
+          "title": "التشغيل الآلي والعِدد",
+          "description": "تشغيل آلي دقيق وعِدد ودعم تصنيعي للحزم الميكانيكية ووحدات SKID والتجميعات الجاهزة للتركيب في الموقع."
         },
         {
-          "title": "Technical Component Fabricators",
-          "description": "Specialized fabricators delivering piping fittings, pressure parts, and engineered components for industrial EPC mandates."
+          "title": "مصنّعو المكونات الفنية",
+          "description": "مصنّعون متخصصون في توريد تجهيزات الأنابيب وأجزاء الضغط والمكونات الهندسية لمشاريع EPC الصناعية."
         }
       ]
     },
     "form": {
-      "title": "Supplier Registration Request",
-      "companyName": "Company Full Registered Name",
-      "taxId": "Corporate Tax ID / Business Number",
-      "contactName": "Contact Person Name",
-      "contactEmail": "Contact Email",
-      "contactPhone": "Direct Mobile Phone",
-      "category": "Supply Category",
-      "categoryPlaceholder": "Select supply category",
+      "title": "طلب تسجيل مورد",
+      "companyName": "الاسم الكامل المسجّل للشركة",
+      "taxId": "الرقم الضريبي / رقم السجل التجاري",
+      "contactName": "اسم مسؤول التواصل",
+      "contactEmail": "البريد الإلكتروني للتواصل",
+      "contactPhone": "رقم الهاتف المحمول المباشر",
+      "category": "فئة التوريد",
+      "categoryPlaceholder": "اختر فئة التوريد",
       "categories": {
-        "steelProcurement": "Steel Procurement",
-        "pipingFittings": "Piping Fittings",
-        "machiningTools": "Machining & Tools",
-        "specializedServices": "Specialized Services"
+        "steelProcurement": "توريد الفولاذ",
+        "pipingFittings": "تجهيزات الأنابيب",
+        "machiningTools": "التشغيل الآلي والعِدد",
+        "specializedServices": "خدمات متخصصة"
       },
-      "attachment": "Company Profile & Certifications",
-      "attachmentHint": "PDF company profiles and ISO certifications — max 4MB",
-      "attachmentPlaceholder": "Drag and drop files here, or click to browse",
-      "attachmentSelected": "File attached",
-      "message": "Technical Message / Capability Overview",
-      "submit": "Submit Supplier Request"
+      "attachment": "ملف الشركة والشهادات",
+      "attachmentHint": "ملف تعريف الشركة وشهادات ISO بصيغة PDF — بحد أقصى 4MB",
+      "attachmentPlaceholder": "اسحب الملفات وأفلتها هنا، أو انقر للتصفح",
+      "attachmentSelected": "تم إرفاق الملف",
+      "message": "رسالة فنية / نبذة عن القدرات",
+      "submit": "إرسال طلب التسجيل"
     },
     "toast": {
-      "title": "Request Received",
-      "message": "Your supplier onboarding request has been logged. Our procurement team will review your profile and respond within one business week."
+      "title": "تم استلام الطلب",
+      "message": "تم تسجيل طلب تأهيلك كمورد. سيراجع فريق المشتريات ملفك ويتواصل معك خلال أسبوع عمل واحد."
     }
   },
   "team": {
     "label": "06 — القيادة التنفيذية",
-    "title": "Executive Command",
-    "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
+    "title": "القيادة التنفيذية",
+    "subtitle": "يقود مديرو VOLTIX كل مشروع بمسؤولية تنفيذ موحّدة ومباشرة من مركز القيادة.",
     "members": [
       {
         "id": "hamudi-najami",
@@ -465,7 +465,7 @@
     "label": "04 — المشاريع",
     "title": "تنفيذ صناعي مثبت",
     "subtitle": "مشاريع مرجعية نفّذها سامي نجّامي وسامي زعطوط منفردين أو مجتمعين ضمن إطار تحالف VOLTIX.",
-    "backToProjects": "← العودة إلى المشاريع",
+    "backToProjects": "→ العودة إلى المشاريع",
     "detail": {
       "datasheet": "ورقة بيانات المشروع",
       "projectName": "اسم المشروع",
@@ -560,12 +560,12 @@
     },
     "fullDetails": {
       "train-station-waiting-shelters": "تصنيع وتركيب 800 طن من الهياكل الفولاذية لمظلات انتظار الركاب في محطتي القطار مفسيرت-زخرون وريشون لتسيون، وفق المعايير التنظيمية لـ NPTA.",
-      "bazan-group-ongoing-maintenance": "تعمل VOLTIX كأكبر مقاول ميداني في منشأة بازان بنحو 100 عنصر عبر أقسام منطقة الوقود وحظيرة الخزانات وكارمل أوليفينز (CAOL) وجاديف. يشمل النطاق تأهيل خطوط الأنابيب وبناء خزانات التخزين وأعمال بنية تحتية متنوعة لدعم الصيانة المستمرة والتطوير في بازان.",
-      "kiryat-gat-stadium-pedestrian-bridge": "تنفيذ كامل بنظام التصميم والبناء لجسر مشاة من الفولاذ الثقيل لدعم البنية التحتية للوصول إلى الملعب — من التحديد الهندسي حتى التصنيع والتركيب النهائي.",
+      "bazan-group-ongoing-maintenance": "تعمل VOLTIX كأكبر مقاول ميداني في منشأة بازان بنحو 100 عامل وفني عبر أقسام منطقة الوقود ومنطقة الخزانات وكارمل أوليفينز (CAOL) وجاديف. يشمل النطاق تأهيل خطوط الأنابيب وبناء خزانات التخزين وأعمال بنية تحتية متنوعة لدعم الصيانة المستمرة والتطوير في بازان.",
+      "kiryat-gat-stadium-pedestrian-bridge": "تنفيذ كامل بنظام التصميم والبناء لجسر مشاة من الفولاذ الثقيل لدعم البنية التحتية للوصول إلى الملعب — من التصميم الهندسي حتى التصنيع والتركيب النهائي.",
       "alon-tavor-power-plant-bop-electrical": "تنفيذ كامل للأعمال الميكانيكية وأعمال الأنابيب بما يشمل أربع توربينات غاز FT4000 وخزان مياه منزوعة المعادن وخزان وقود سائل كبير. شمل النطاق جميع أنظمة توازن المحطة (BOP) — خطوط الوقود والمياه والأنظمة المساعدة والدعامات الإنشائية — إضافة إلى تركيب مجاري التوزيع الكهربائية (Bus Duct) والتكامل الكهربائي الكامل بين التوربينات وبنية المحطة.",
       "h2pro-hydrogen-production-facility": "بناء متكامل لمنشأة مبتكرة لإنتاج الهيدروجين تعتمد على تقنية مطوّرة في إسرائيل. شمل النطاق أنظمة أنابيب معقدة ومعدات صناعية لإنتاج الهيدروجين وأعمال فولاذ إنشائي ودعماً هندسياً مستمراً في الموقع ووحدة SKID كهربائية مخصصة مع تكامل المعدات والتمديدات وتجهيزات التوصيل.",
       "osm-bridge-project": "جسر بطول كيلومترين ومن خمسة مستويات نُفّذ عبر التصنيع خارج الموقع (OSM)، وشمل 70 نظام أنابيب و120,000 متر من الأنابيب و10,000 طن من الفولاذ و20,000 متر مكعب من الخرسانة و500 ركيزة حفر و800,000 متر من أعمال البناء و271 وحدة معيارية وعمليات النقل والرفع.",
-      "fab38-roof-structural-lift": "بناء سقف مصنع ضخم لأشباه الموصلات باستخدام مكونات مسبقة التصنيع تُجمَّع في الموقع وتُرفع بمعدل وحدة واحدة يومياً. أتاح التسلسل التحضيري إنجاز عمل ثلاثة أسابيع في يوم واحد، وشمل البرنامج رفع وحدات بوزن 250 طناً بأحد أكبر الرافعات في العالم وتجميع 40,000 طن و72 عملية رفع ثقيل دقيقة (200,000 كغم لكل وحدة).",
+      "fab38-roof-structural-lift": "بناء سقف مصنع ضخم لأشباه الموصلات باستخدام مكونات مسبقة التصنيع تُجمَّع في الموقع وتُرفع بمعدل وحدة واحدة يومياً. أتاح التسلسل التحضيري إنجاز عمل ثلاثة أسابيع في يوم واحد، وشمل البرنامج رفع وحدات بوزن 250 طناً بإحدى أكبر الرافعات في العالم وتجميع 40,000 طن و72 عملية رفع ثقيل دقيقة (200,000 كغم لكل وحدة).",
       "noble-energy-chevron-leviathan-terminal": "إنشاء محطة استقبال مكثفات ضمن مشروع تطوير ليفياثان لتخزين وتفريغ المكثفات عبر نظام تحميل صهاريج وخزان تخزين مخصص. شمل النطاق أنابيب العمليات ومكافحة الحريق وتركيب الوحدات والمعدات وحوامل الأنابيب والتصنيع الإنشائي وخزان إطفاء الحريق والمشتريات وخدمات الاعتماد.",
       "chemical-factory-fire-protection": "تركيب أنظمة إطفاء حريق رطبة وجافة في مبنى تصنيع كيميائي بمساحة 47,000 م² وفق أعلى المعايير التنظيمية ومعايير السلامة التشغيلية.",
       "airport-baggage-conveyor-reinforcement": "تنفيذ إنشائي معقّد لخطوط لوجستيات الأمتعة الآلية للقادمين والمغادرين، بما يشمل هياكل الدعم والسلالم الفنية ودرابزينات السلامة ومجموعات امتصاص الصدمات الثقيلة.",
@@ -622,7 +622,7 @@
     "title": "شراكة استراتيجية وتعاون تشغيلي",
     "subtitle": "قائدان صناعيان — سامي نجّامي وسامي زعطوط — تشكّل منصّاتهما التنفيذية المثبتة وقدراتهما المتكاملة الأساس التشغيلي لـ VOLTIX.",
     "dunsProfile": "ملف DUNS 100",
-    "bdiProfile": "ملف BDI CODE",
+    "bdiProfile": "ملف BDi CODE",
     "partners": {
       "najami": {
         "name": "سامي نجّامي",
@@ -652,13 +652,13 @@
   "cta": {
     "label": "07 — اتصل",
     "title": "اطلب تنفيذاً\nصناعياً",
-    "subtitle": "Steel structures, process piping networks, or full EPC mandates — transmit your project brief and our command team will respond within one business day.",
+    "subtitle": "هياكل فولاذية أو شبكات أنابيب عمليات أو مشاريع EPC متكاملة — أرسل ملخص مشروعك وسيرد فريق القيادة لدينا خلال يوم عمل واحد.",
     "primary": "إرسال ملخص المشروع",
     "secondary": "تنزيل ملف قدرات VOLTIX",
-    "wazeNavigate": "Navigate via Waze"
+    "wazeNavigate": "التوجّه عبر Waze"
   },
   "footer": {
-    "brandDescription": "Mega-scale engineering contractor delivering massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure.",
+    "brandDescription": "مقاول هندسي واسع النطاق متخصص في تصنيع الهياكل الفولاذية الضخمة وأنابيب العمليات الصناعية عالية الضغط وإنشاء محطات الطاقة بنظام EPC والبنية التحتية المعقدة للمصانع الصناعية الثقيلة.",
     "form": {
       "title": "اتصل بالقيادة",
       "name": "الاسم الكامل",
@@ -686,13 +686,13 @@
     },
     "columns": {
       "headquarters": "مقر المشروع الرئيسي",
-      "addressLine1": "Industrial Zone 4, Plot 17-A",
-      "addressLine2": "Haifa Bay, Israel 3109001",
-      "address": "Industrial Zone 4, Plot 17-A\nHaifa Bay, Israel 3109001",
-      "commercial": "Commercial Inquiries",
-      "telLabel": "Tel",
-      "emailLabel": "Email",
-      "phoneLabel": "Phone",
+      "addressLine1": "المنطقة الصناعية 4، قطعة 17-A",
+      "addressLine2": "خليج حيفا، إسرائيل 3109001",
+      "address": "المنطقة الصناعية 4، قطعة 17-A\nخليج حيفا، إسرائيل 3109001",
+      "commercial": "الاستفسارات التجارية",
+      "telLabel": "هاتف",
+      "emailLabel": "البريد الإلكتروني",
+      "phoneLabel": "هاتف",
       "email": "info@voltix-global.com",
       "navigation": "التنقل",
       "legal": "قانوني",
@@ -711,7 +711,7 @@
     "backToHome": "العودة إلى الرئيسية",
     "eyebrow": "عن VOLTIX",
     "headline": [
-      "الصلب والأنابيب والرفع الثقيل",
+      "الفولاذ والأنابيب والرفع الثقيل",
       "مسؤولية EPC واحدة"
     ],
     "subtitle": "تنفيذ صناعي متكامل — بقيادة حمودي نجّامي ورامي زعطوط.",
