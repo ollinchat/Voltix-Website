@@ -288,7 +288,6 @@ export interface Translation {
       commercial: string;
       telLabel: string;
       emailLabel: string;
-      phone: string;
       phoneLabel: string;
       email: string;
       navigation: string;

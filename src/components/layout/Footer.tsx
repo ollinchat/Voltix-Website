@@ -48,22 +48,12 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-slate-600">
               <li>
                 <span className="text-xs font-medium uppercase tracking-wide text-slate-500">
-                  {t.footer.columns.telLabel}:{' '}
-                </span>
-                <a
-                  href={`tel:${t.footer.columns.phone.replace(/\s/g, '')}`}
-                  className="transition-colors hover:text-[#1a2d4a]"
-                >
-                  {t.footer.columns.phone}
-                </a>
-              </li>
-              <li>
-                <span className="text-xs font-medium uppercase tracking-wide text-slate-500">
                   {t.footer.columns.emailLabel}:{' '}
                 </span>
                 <a
                   href={`mailto:${t.footer.columns.email}`}
-                  className="transition-colors hover:text-[#1a2d4a]"
+                  dir="ltr"
+                  className="inline-block transition-colors hover:text-[#1a2d4a]"
                 >
                   {t.footer.columns.email}
                 </a>

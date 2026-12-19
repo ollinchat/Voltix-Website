@@ -172,7 +172,7 @@ export const legalEn: LegalDocument = {
         },
         {
           label: '5.6 Contact for Legal Notices',
-          text: 'Formal legal notices shall be delivered in writing to: Najami · Zatout Joint Venture, Legal Directorate, Industrial Zone 4, Plot 17-A, Haifa Bay, Israel 3109001, or by certified email to legal@najami-zatout.com, with copy to command@najami-zatout.com.',
+          text: 'Formal legal notices shall be delivered in writing to: Najami · Zatout Joint Venture, Legal Directorate, Industrial Zone 4, Plot 17-A, Haifa Bay, Israel 3109001, or by certified email to info@voltix-global.com.',
         },
       ],
     },
