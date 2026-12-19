@@ -4,6 +4,7 @@ import { useI18n } from '../../i18n';
 import { navigate } from '../../lib/navigation';
 import { HomeReveal } from '../home/HomeReveal';
 import { MagneticButton } from '../home/MagneticButton';
+import { TechText } from '../home/TechText';
 
 const GALLERY = [
   '/images/portfolio-energy.jpg',
@@ -40,12 +41,14 @@ export function FlagshipSpotlight() {
               </span>
               <p className="text-sm font-medium text-white/55">{t.flagship.eyebrow}</p>
               <h2 className="mt-3 max-w-xl text-3xl font-extrabold uppercase leading-[1.12] tracking-tight sm:text-4xl lg:text-[2.75rem]">
-                {t.flagship.title}
+                <TechText text={t.flagship.title} />
               </h2>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-white/70 md:text-lg">
-                {t.flagship.subtitle}
+                <TechText text={t.flagship.subtitle} />
               </p>
-              <p className="mt-4 text-sm font-medium text-cyan-100/80">{t.flagship.packages}</p>
+              <p className="mt-4 text-sm font-medium text-cyan-100/80">
+                <TechText text={t.flagship.packages} />
+              </p>
 
               <div className="mt-9 grid gap-3 sm:grid-cols-2">
                 {specs.map((item, index) => (
@@ -60,7 +63,9 @@ export function FlagshipSpotlight() {
                     <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/45">
                       {item.label}
                     </p>
-                    <p className="mt-1.5 text-lg font-bold tracking-tight text-white">{item.value}</p>
+                    <p className="mt-1.5 text-lg font-bold tracking-tight text-white">
+                      <TechText text={item.value} />
+                    </p>
                   </motion.div>
                 ))}
               </div>

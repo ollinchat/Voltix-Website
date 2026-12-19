@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { heroPosters, heroVideos } from '../../data/videos';
 import { useI18n } from '../../i18n';
 import { MagneticButton } from '../home/MagneticButton';
+import { TechText } from '../home/TechText';
 import {
   HeroVideoBackground,
   HeroVideoSlide,
@@ -154,11 +155,11 @@ export function HeroSlider() {
                 transition={{ duration: 0.55, ease: [0.25, 0.1, 0.25, 1] }}
               >
                 <p className="mb-5 text-xs font-semibold uppercase tracking-[0.18em] text-slate-100 drop-shadow-[0_1px_8px_rgba(0,0,0,0.55)]">
-                  {slides[current].tag}
+                  <TechText text={slides[current].tag} />
                 </p>
                 <KineticHeadline text={slides[current].title} />
                 <p className="max-w-xl text-base leading-relaxed text-white/90 md:text-lg">
-                  {slides[current].subtitle}
+                  <TechText text={slides[current].subtitle} />
                 </p>
                 <MagneticButton
                   onClick={() => scrollTo(current === 2 ? 'flagship' : 'about')}
