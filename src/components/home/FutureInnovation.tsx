@@ -23,17 +23,17 @@ export function FutureInnovation() {
   return (
     <section
       id="future"
-      className="relative bg-[#0B0F14] py-20 text-white md:py-28"
+      className="relative border-t border-[#E2E8F0] bg-white py-20 text-[#0B1B33] md:py-28"
       aria-label={section.label}
     >
       <div className="relative mx-auto max-w-7xl px-6 md:px-12">
         <HomeReveal>
           <header className="mb-12 max-w-3xl md:mb-16">
-            <SectionEyebrow label={section.label} tone="dark" />
-            <h2 className="text-[1.75rem] font-extrabold leading-tight text-white md:text-4xl lg:text-[2.6rem]">
+            <SectionEyebrow label={section.label} />
+            <h2 className="text-[1.75rem] font-extrabold leading-tight text-[#0B1B33] md:text-4xl lg:text-[2.6rem]">
               <TechText text={section.title} />
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-slate-300 md:text-lg">
+            <p className="mt-5 text-base leading-relaxed text-slate-600 md:text-lg">
               <TechText text={section.subtitle} />
             </p>
           </header>
@@ -42,10 +42,10 @@ export function FutureInnovation() {
         <HomeReveal delay={0.05}>
           <div className="relative">
             <span aria-hidden className="vx-steel-rule absolute inset-x-0 top-0 z-10 h-px" />
-            <div className="grid grid-cols-1 gap-px border border-[#1F2937] bg-[#1F2937] md:grid-cols-3">
+            <div className="grid grid-cols-1 gap-px border border-[#E2E8F0] bg-[#E2E8F0] md:grid-cols-3">
               {section.cards.map((card, index) => (
-                <article key={card.title} className="flex flex-col bg-[#0B0F14] p-7 md:p-9">
-                  <span className="font-mono text-[12px] font-medium tabular-nums text-slate-500">
+                <article key={card.title} className="flex flex-col bg-[#F8FAFC] p-7 md:p-9">
+                  <span className="font-mono text-[12px] font-medium tabular-nums text-slate-400">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <svg
@@ -55,15 +55,15 @@ export function FutureInnovation() {
                     strokeWidth="1.5"
                     strokeLinecap="square"
                     strokeLinejoin="miter"
-                    className="mt-8 h-6 w-6 text-slate-200"
+                    className="mt-8 h-6 w-6 text-[#0F766E]"
                     aria-hidden
                   >
                     {ICONS[index]}
                   </svg>
-                  <h3 className="mt-5 text-lg font-bold leading-snug text-white md:text-xl">
+                  <h3 className="mt-5 text-lg font-bold leading-snug text-[#0B1B33] md:text-xl">
                     <TechText text={card.title} />
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-400 md:text-[15px]">
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600 md:text-[15px]">
                     <TechText text={card.description} />
                   </p>
                 </article>

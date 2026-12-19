@@ -27,8 +27,8 @@
         "cta": "View Energy Domains"
       },
       {
-        "tag": "KESEM 800 MW",
-        "title": "800 MW\nCOMBINED-CYCLE\nEXECUTION",
+        "tag": "KESEM 780 MW",
+        "title": "780 MW\nCOMBINED-CYCLE\nEXECUTION",
         "subtitle": "Seventeen integrated EPC packages spanning civil works through commissioning — national-scale power delivery engineered and erected by VOLTIX.",
         "cta": "See Flagship Plant"
       }
@@ -167,13 +167,13 @@
   "flagship": {
     "label": "02 — Flagship Execution",
     "eyebrow": "Utility-Scale Power Plant Construction",
-    "title": "Kesem 800 MW Combined-Cycle Power Plant",
+    "title": "Kesem 780 MW Combined-Cycle Power Plant",
     "subtitle": "VOLTIX builds and erects utility-scale power generation assets — gas & steam turbines, HRSG, air-cooled condensers, BOP, and high-pressure piping — with single-point EPC accountability from civil works through commissioning.",
     "packages": "National-scale combined-cycle execution · Mechanical spine to energization",
     "specs": [
       {
         "label": "Plant Capacity",
-        "value": "800 MW Combined-Cycle"
+        "value": "780 MW Combined-Cycle"
       },
       {
         "label": "Turbine Class",
@@ -193,7 +193,7 @@
   "homeKinetic": {
     "lifecycleTab": "Lifecycle Phases",
     "domainsTab": "Core Domains",
-    "featuredMetric": "800 MW Power Plant EPC",
+    "featuredMetric": "780 MW Power Plant EPC",
     "network": {
       "label": "03 — EXECUTION NETWORK",
       "title": "A Unified Industrial Ecosystem",

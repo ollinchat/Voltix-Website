@@ -33,7 +33,7 @@ function KesemVideo({ label }: { label: string }) {
   return (
     <div
       ref={frameRef}
-      className="relative aspect-video overflow-hidden border border-[#1F2937] bg-[#04152b]"
+      className="relative aspect-video overflow-hidden border border-[#E2E8F0] bg-[#F8FAFC]"
     >
       <div
         className={`absolute inset-0 flex items-center justify-center transition-opacity duration-700 ${
@@ -41,7 +41,7 @@ function KesemVideo({ label }: { label: string }) {
         }`}
         aria-hidden
       >
-        <div className="bg-white px-5 py-3">
+        <div className="border border-[#E2E8F0] bg-white px-5 py-3">
           <img src={KESEM_LOGO} alt="" className="h-10 w-auto md:h-12" />
         </div>
       </div>
@@ -73,39 +73,39 @@ export function KesemShowcase() {
   return (
     <section
       id="kesem"
-      className="relative bg-[#0B0F14] py-20 text-white md:py-28"
+      className="relative border-t border-[#E2E8F0] bg-white py-20 text-[#0B1B33] md:py-28"
       aria-label={section.title}
     >
       <div className="relative mx-auto max-w-7xl px-6 md:px-12">
         <HomeReveal>
           <header className="mb-12 flex flex-col gap-8 md:mb-16 md:flex-row md:items-end md:justify-between">
             <div className="max-w-3xl">
-              <SectionEyebrow label={section.label} tone="dark" />
-              <h2 className="text-[1.75rem] font-extrabold leading-tight text-white md:text-4xl lg:text-[2.6rem]">
+              <SectionEyebrow label={section.label} />
+              <h2 className="text-[1.75rem] font-extrabold leading-tight text-[#0B1B33] md:text-4xl lg:text-[2.6rem]">
                 <TechText text={section.title} />
               </h2>
-              <p className="mt-5 text-base leading-relaxed text-slate-300 md:text-lg">
+              <p className="mt-5 text-base leading-relaxed text-slate-600 md:text-lg">
                 <TechText text={section.subtitle} />
               </p>
             </div>
-            <div className="shrink-0 self-start bg-white px-5 py-3 md:self-end">
+            <div className="shrink-0 self-start border border-[#E2E8F0] bg-white px-5 py-3 md:self-end">
               <img src={KESEM_LOGO} alt={section.logoAlt} className="h-10 w-auto md:h-12" />
             </div>
           </header>
         </HomeReveal>
 
         <HomeReveal delay={0.05}>
-          <div className="grid gap-px border border-[#1F2937] bg-[#1F2937] lg:grid-cols-[1.35fr_1fr]">
-            <div className="bg-[#0B0F14] p-4 md:p-6">
+          <div className="grid gap-px border border-[#E2E8F0] bg-[#E2E8F0] lg:grid-cols-[1.35fr_1fr]">
+            <div className="bg-white p-4 md:p-6">
               <KesemVideo label={section.videoLabel} />
             </div>
-            <dl className="grid grid-cols-1 gap-px bg-[#1F2937] sm:grid-cols-2 lg:grid-cols-1">
+            <dl className="grid grid-cols-1 gap-px bg-[#E2E8F0] sm:grid-cols-2 lg:grid-cols-1">
               {section.facts.map((fact) => (
-                <div key={fact.label} className="bg-[#0B0F14] px-6 py-5">
+                <div key={fact.label} className="bg-[#F8FAFC] px-6 py-5">
                   <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">
                     {fact.label}
                   </dt>
-                  <dd className="mt-1.5 text-lg font-bold leading-snug text-white">
+                  <dd className="mt-1.5 text-lg font-bold leading-snug text-[#0B1B33]">
                     <TechText text={fact.value} />
                   </dd>
                 </div>
@@ -116,16 +116,16 @@ export function KesemShowcase() {
 
         <HomeReveal delay={0.08}>
           <div className="mt-14">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-500">
               {section.systemsTitle}
             </h3>
-            <ul className="mt-5 grid grid-cols-1 gap-px border border-[#1F2937] bg-[#1F2937] sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-5 grid grid-cols-1 gap-px border border-[#E2E8F0] bg-[#E2E8F0] sm:grid-cols-2 lg:grid-cols-3">
               {section.systems.map((system, index) => (
-                <li key={system} className="flex items-baseline gap-4 bg-[#0B0F14] px-6 py-4">
-                  <span className="font-mono text-[12px] tabular-nums text-slate-500">
+                <li key={system} className="flex items-baseline gap-4 bg-white px-6 py-4">
+                  <span className="font-mono text-[12px] tabular-nums text-[#0F766E]">
                     {String(index + 1).padStart(2, '0')}
                   </span>
-                  <span className="text-[15px] leading-snug text-slate-200">
+                  <span className="text-[15px] leading-snug text-slate-700">
                     <TechText text={system} />
                   </span>
                 </li>
@@ -136,39 +136,36 @@ export function KesemShowcase() {
 
         <HomeReveal delay={0.1}>
           <div className="mt-14">
-            <h3 className="text-xl font-bold text-white md:text-2xl">{section.progressTitle}</h3>
-            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-400 md:text-[15px]">
+            <h3 className="text-xl font-bold text-[#0B1B33] md:text-2xl">{section.progressTitle}</h3>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 md:text-[15px]">
               {section.progressSubtitle}
             </p>
             <div className="relative mt-8">
               <span aria-hidden className="vx-steel-rule absolute inset-x-0 top-0 z-10 h-px" />
-              <ol className="grid grid-cols-1 gap-px border border-[#1F2937] bg-[#1F2937] sm:grid-cols-2 lg:grid-cols-4">
+              <ol className="grid grid-cols-1 gap-px border border-[#E2E8F0] bg-[#E2E8F0] sm:grid-cols-2 lg:grid-cols-4">
                 {section.tracks.map((track, index) => (
-                  <li key={track.title} className="flex flex-col bg-[#0B0F14] p-6 md:p-7">
-                    <span className="font-mono text-[12px] tabular-nums text-slate-500">
+                  <li key={track.title} className="flex flex-col bg-[#F8FAFC] p-6 md:p-7">
+                    <span className="font-mono text-[12px] tabular-nums text-slate-400">
                       {String(index + 1).padStart(2, '0')}
                     </span>
-                    <h4 className="mt-5 text-lg font-bold leading-snug text-white">
+                    <h4 className="mt-5 text-lg font-bold leading-snug text-[#0B1B33]">
                       <TechText text={track.title} />
                     </h4>
-                    <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-400">
+                    <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600">
                       <TechText text={track.description} />
                     </p>
                     <div className="mt-6">
-                      <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#10B981]">
-                        <span className="relative flex h-2 w-2" aria-hidden>
-                          <span className="absolute inline-flex h-full w-full animate-ping bg-[#10B981] opacity-60 motion-reduce:animate-none" />
-                          <span className="relative inline-flex h-2 w-2 bg-[#10B981]" />
-                        </span>
+                      <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0F766E]">
+                        <span className="inline-flex h-1.5 w-1.5 bg-[#0F766E]" aria-hidden />
                         {section.statusLabel}
                       </div>
-                      <div className="relative mt-3 h-px overflow-hidden bg-[#1F2937]" aria-hidden>
+                      <div className="relative mt-3 h-px overflow-hidden bg-[#E2E8F0]" aria-hidden>
                         <motion.span
-                          className="absolute inset-y-0 w-1/3 bg-[#10B981]"
+                          className="absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-[#0EA5E9] to-[#0F766E]"
                           initial={{ left: '-33%' }}
                           animate={{ left: '100%' }}
                           transition={{
-                            duration: 2.8,
+                            duration: 3.2,
                             ease: 'linear',
                             repeat: Infinity,
                             delay: index * 0.35,
