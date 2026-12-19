@@ -7,5 +7,8 @@ export function localizeProject(project: Project, copy: Translation['projects'])
     category: copy.categories[project.category] ?? project.category,
     city: copy.cities[project.city] ?? project.city,
     year: project.year.replace(/^Since (\d{4})$/, (_, year: string) => copy.since.replace('{year}', year)),
+    clientName: copy.clients?.[project.id] ?? project.clientName,
+    location: copy.locations?.[project.id] ?? project.location,
+    fullDetails: copy.fullDetails?.[project.id] ?? project.fullDetails,
   };
 }

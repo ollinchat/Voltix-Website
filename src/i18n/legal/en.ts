@@ -14,7 +14,7 @@ export const legalEn: LegalDocument = {
   preamble: {
     title: 'Preamble',
     paragraphs: [
-      'These Terms of Engagement ("Terms") are issued by the Najami · Zatout Industrial EPC Joint Venture ("the JV," "we," "us," or "our"), a strategic alliance between Sami Najami (steel fabrication and heavy industrial manufacturing) and C. Zatout (pipeline engineering, civil works, and EPC project management), operating collectively for the provision of Engineering, Procurement, and Construction services, structural iron and steel works, and pipeline installation.',
+      'These Terms of Engagement ("Terms") are issued by the Najami · Zatout Industrial EPC Joint Venture ("the JV," "we," "us," or "our"), a strategic alliance between Sami Najami (steel fabrication and heavy industrial manufacturing) and Sami Zatout (pipeline engineering, civil works, and EPC project management), operating collectively for the provision of Engineering, Procurement, and Construction services, structural iron and steel works, and pipeline installation.',
       'By accessing this website, submitting an inquiry, downloading technical materials, or engaging in preliminary discussions with the JV, you ("the User," "Client," or "Counterparty") acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree, you must discontinue use of this website and refrain from transmitting project data or proprietary information.',
       'The JV operates fabrication facilities totaling 82,000 square meters and maintains an annual structural steel production capacity of 15,000 metric tons. Services are delivered under applicable Israeli construction law, international engineering standards, and project-specific contractual instruments that supersede these Terms where executed.',
     ],
@@ -58,7 +58,7 @@ export const legalEn: LegalDocument = {
       clauses: [
         {
           label: '2.1 Cap on Liability',
-          text: 'To the maximum extent permitted by law, the aggregate liability of the JV, its principals (Sami Najami and C. Zatout), officers, engineers, and subcontractors for any claim arising from preliminary engagement, website use, or services performed under a executed contract shall not exceed the total fees paid or payable under the specific project contract giving rise to the claim, or the insurance policy limit designated in that contract, whichever is lower.',
+          text: 'To the maximum extent permitted by law, the aggregate liability of the JV, its principals (Sami Najami and Sami Zatout), officers, engineers, and subcontractors for any claim arising from preliminary engagement, website use, or services performed under a executed contract shall not exceed the total fees paid or payable under the specific project contract giving rise to the claim, or the insurance policy limit designated in that contract, whichever is lower.',
         },
         {
           label: '2.2 Exclusion of Consequential Damages',
@@ -95,8 +95,8 @@ export const legalEn: LegalDocument = {
           text: 'Sami Najami is responsible for steel and iron construction operations, including management of the 82,000 square meter fabrication complex, structural steel production (up to 15,000 metric tons per annum), pressure vessel manufacturing, shop coating, material traceability, and factory QA/QC under EN 1090 and ISO 3834 frameworks.',
         },
         {
-          label: '3.2 Principal Responsibilities — C. Zatout',
-          text: 'C. Zatout is responsible for pipeline engineering and installation, cross-country and intra-plant pipeline networks, HDD and trenchless crossings, pump and valve stations, civil and earthworks, EPC project management, procurement governance, and commissioning coordination for pipeline and industrial systems.',
+          label: '3.2 Principal Responsibilities — Sami Zatout',
+          text: 'Sami Zatout is responsible for pipeline engineering and installation, cross-country and intra-plant pipeline networks, HDD and trenchless crossings, pump and valve stations, civil and earthworks, EPC project management, procurement governance, and commissioning coordination for pipeline and industrial systems.',
         },
         {
           label: '3.3 Unified EPC Delivery',

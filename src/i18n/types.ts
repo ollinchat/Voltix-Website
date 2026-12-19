@@ -218,6 +218,9 @@ export interface Translation {
     since: string;
     /** Keyed by project id; missing entries fall back to the English data. */
     titles: Record<string, string>;
+    clients?: Record<string, string>;
+    locations?: Record<string, string>;
+    fullDetails?: Record<string, string>;
     /** Keyed by the English category in `src/data/projects.ts`. */
     categories: Record<string, string>;
     /** Keyed by the English city in `src/data/projects.ts`. */

@@ -71,11 +71,11 @@ export function ProjectPage({ id }: ProjectPageProps) {
 
   const rows = [
     { label: t.projects.detail.projectName, value: copy.title },
-    { label: t.projects.detail.client, value: project.clientName },
+    { label: t.projects.detail.client, value: copy.clientName },
     { label: t.projects.detail.timeline, value: copy.year },
-    { label: t.projects.detail.location, value: project.location },
-    ...(project.fullDetails
-      ? [{ label: t.projects.detail.scope, value: project.fullDetails }]
+    { label: t.projects.detail.location, value: copy.location },
+    ...(copy.fullDetails
+      ? [{ label: t.projects.detail.scope, value: copy.fullDetails }]
       : []),
   ];
 
