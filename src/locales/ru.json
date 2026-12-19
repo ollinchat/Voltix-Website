@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "VOLTIX",
-    "tagline": "VOLTIX — Massive Structural Steel Fabrication • High-Pressure Process Piping • Power Plant EPC Construction • Heavy Industrial Factory Infrastructure"
+    "tagline": "VOLTIX — Изготовление крупных металлоконструкций • Технологические трубопроводы высокого давления • EPC-строительство электростанций • Инфраструктура тяжёлой промышленности"
   },
   "nav": {
     "home": "Главная",
@@ -17,19 +17,19 @@
       {
         "tag": "EPC ЭЛЕКТРОСТАНЦИЙ НАЦИОНАЛЬНОГО МАСШТАБА",
         "title": "СТРОИМ\nЭЛЕКТРОСТАНЦИИ\nБУДУЩЕГО",
-        "subtitle": "VOLTIX возводит ПГУ и тяжелую энергетическую инфраструктуру — турбины, HRSG, BOP и системы высокого давления под единым EPC-командованием.",
+        "subtitle": "VOLTIX возводит ПГУ и тяжёлую энергетическую инфраструктуру — турбины, HRSG, BOP и системы высокого давления под единым EPC-управлением.",
         "cta": "Смотреть энерговозможности"
       },
       {
         "tag": "МАСТЕРСТВО ПГУ",
         "title": "ГАЗ. ПАР.\nПОЛНЫЙ\nПУСК.",
-        "subtitle": "От монтажа турбин Siemens H-Class до воздухоохлаждаемых конденсаторов и трубопроводов ВД — VOLTIX исполняет механический каркас современной генерации.",
-        "cta": "Энергетические домены"
+        "subtitle": "От монтажа турбин Siemens H-Class до воздухоохлаждаемых конденсаторов и трубопроводов ВД — VOLTIX выполняет механическую основу современной генерации.",
+        "cta": "Энергетические направления"
       },
       {
         "tag": "KESEM 800 МВт",
         "title": "800 МВт\nПГУ\nИСПОЛНЕНИЕ",
-        "subtitle": "Семнадцать интегрированных EPC-пакетов от гражданских работ до пуска — национальная генерация под инженерией VOLTIX.",
+        "subtitle": "Семнадцать интегрированных EPC-пакетов от общестроительных работ до пуска — национальная генерация под инженерным руководством VOLTIX.",
         "cta": "Флагманская станция"
       }
     ],
@@ -38,7 +38,7 @@
   "about": {
     "label": "01 — О компании и масштаб",
     "title": "Построено из стали.\nДвижимо точностью.",
-    "description": "VOLTIX — единый подрядчик мега-масштабной инженерии для проектов, требующих структурной надежности. Мы выполняем изготовление металлоконструкций, трубопроводы высокого давления, EPC электростанций и сложную промышленную инфраструктуру под одной ответственностью.",
+    "description": "VOLTIX — единый генеральный подрядчик крупномасштабных инженерных проектов, требующих конструктивной надёжности промышленного уровня. Мы выполняем изготовление металлоконструкций, технологические трубопроводы высокого давления, EPC-строительство электростанций и сложную промышленную инфраструктуру под единой ответственностью.",
     "stats": [
       {
         "value": "₪600M",
@@ -88,29 +88,29 @@
     ],
     "pillars": [
       {
-        "title": "Krupnomasshtabnoe izgotovlenie stalnykh konstruktsiy",
-        "description": "Sobstvennaya valtsovka, rezka, svarka i pokrytie po ISO 3834 i EN 1090 — bez zavisimosti ot podryadchikov na kriticheskikh uchastkakh."
+        "title": "Крупномасштабное изготовление металлоконструкций",
+        "description": "Собственная вальцовка, резка, сварка и нанесение покрытий по ISO 3834 и EN 1090 — без зависимости от сторонних подрядчиков на критических участках."
       },
       {
-        "title": "Promyshlennye tekhnologicheskie truboprovody vysokogo davleniya",
-        "description": "Tekhnologicheskie truboprovody i seti diametrom ot 4\" do 56\" — GNB, svarnye vrezki, gidravlicheskie ispytaniya i sootvetstvie ASME B31."
+        "title": "Технологические трубопроводы высокого давления",
+        "description": "Технологические трубопроводы и сети диаметром от 4 до 56 дюймов — ГНБ, сварные врезки, гидравлические испытания и соответствие ASME B31."
       },
       {
-        "title": "Tyazheloe oborudovanie i modulnaya sborka",
-        "description": "Tochnyy montazh tyazhelogo staticheskogo i vrashchayushchegosya oborudovaniya, blokov i slozhnykh moduley. Polnaya logistika podema, mnogotonnyy takelazh i uskorennaya mekhanicheskaya integratsiya dlya khimicheskoy i vysokotekhnologichnoy otrasley."
+        "title": "Тяжёлое оборудование и модульная сборка",
+        "description": "Точный монтаж тяжёлого статического и вращающегося оборудования, блоков и сложных модулей. Полная логистика подъёма, многотонный такелаж и ускоренная механическая интеграция для химической и высокотехнологичной отраслей."
       }
     ],
     "fullStoryCta": "Читать полную историю"
   },
   "lifecycle": {
-    "label": "02 — Жизненный цикл и домены",
+    "label": "02 — Жизненный цикл и направления",
     "title": "Сквозная промышленная ответственность",
-    "subtitle": "Единая командная цепочка VOLTIX от цифрового проектирования до введенных активов — без разрывов на стыках.",
+    "subtitle": "Единая цепочка управления VOLTIX от цифрового проектирования до введённых в эксплуатацию объектов — без разрывов на стыках.",
     "steps": [
       {
         "id": "design",
         "title": "Проектирование (LOD 400)",
-        "detail": "Модельная определенность до резки стали."
+        "detail": "Точность цифровой модели до начала изготовления."
       },
       {
         "id": "engineering",
@@ -125,19 +125,19 @@
       {
         "id": "lift",
         "title": "Подъем и строительство",
-        "detail": "Собственный флот и точный монтаж."
+        "detail": "Собственный парк техники и точный монтаж."
       },
       {
         "id": "commissioning",
         "title": "Пуск",
-        "detail": "Готовность к энергопуску с трассируемостью."
+        "detail": "Готовность к энергопуску с полной прослеживаемостью."
       }
     ],
-    "domainsLabel": "Ключевые домены",
+    "domainsLabel": "Ключевые направления",
     "domains": [
       {
         "title": "Энергетика гигаваттного класса",
-        "summary": "ПГУ-исполнение: турбины, HRSG, охлаждение и механические пакеты BOP.",
+        "summary": "Строительство ПГУ: турбины, HRSG, системы охлаждения и механические пакеты BOP.",
         "highlights": [
           "ПГУ-турбины и HRSG",
           "ACC и BOP",
@@ -146,20 +146,20 @@
       },
       {
         "title": "Полупроводниковые фабрики",
-        "summary": "Интеграция sub-fab и системы сверхвысокой чистоты для advanced manufacturing.",
+        "summary": "Интеграция sub-fab и системы сверхвысокой чистоты для передовых производств.",
         "highlights": [
           "Механическая интеграция sub-fab",
-          "Орбитальная UHP-трубная обвязка",
-          "38,806 т мега-ферм · ноль critical NCR"
+          "Орбитальная сварка трубопроводов UHP",
+          "38,806 т мега-ферм · ноль критических NCR"
         ]
       },
       {
         "title": "Тяжелые процессы и нефтепереработка",
-        "summary": "Терминалы, опреснение и сложные сплавные остановы на действующих объектах.",
+        "summary": "Терминалы, опреснение и сложные остановочные ремонты на действующих объектах.",
         "highlights": [
           "Нефтегазовые терминалы",
           "Опреснение и подъем резервуаров",
-          "Сложные сплавные turnaround"
+          "Сложные остановочные ремонты"
         ]
       }
     ]
@@ -168,7 +168,7 @@
     "label": "02 — Флагманское исполнение",
     "eyebrow": "Строительство электростанций национального масштаба",
     "title": "Kesem 800 МВт — ПГУ",
-    "subtitle": "VOLTIX строит и монтирует объекты генерации — газовые и паровые турбины, HRSG, воздухоохлаждаемые конденсаторы, BOP и трубопроводы высокого давления — с единой EPC-ответственностью от гражданских работ до пуска.",
+    "subtitle": "VOLTIX строит и монтирует объекты генерации — газовые и паровые турбины, HRSG, воздухоохлаждаемые конденсаторы, BOP и трубопроводы высокого давления — с единой EPC-ответственностью от общестроительных работ до пуска.",
     "packages": "ПГУ национального масштаба · от механики до энергопуска",
     "specs": [
       {
@@ -192,16 +192,16 @@
   },
   "homeKinetic": {
     "lifecycleTab": "Фазы жизненного цикла",
-    "domainsTab": "Ключевые домены",
+    "domainsTab": "Ключевые направления",
     "featuredMetric": "EPC электростанции 800 МВт",
     "network": {
       "label": "03 — СЕТЬ ИСПОЛНЕНИЯ",
       "title": "Единая промышленная экосистема",
-      "subtitle": "Опирается на устойчивые отраслевые связи, сертифицированные цепочки поставок и многопрофильную инженерную досягаемость на самых сложных энергетических и инфраструктурных проектах Израиля.",
+      "subtitle": "Опирается на устойчивые отраслевые связи, сертифицированные цепочки поставок и многопрофильные инженерные ресурсы на самых сложных энергетических и инфраструктурных проектах Израиля.",
       "cards": [
         {
           "title": "Энергетика и OEM-согласование",
-          "description": "Прямая техническая координация с мировыми производителями турбин, HRSG и энергоостровов utility-класса."
+          "description": "Прямая техническая координация с мировыми производителями турбин, HRSG и энергоблоков промышленного масштаба."
         },
         {
           "title": "Тяжелая цепочка поставок",
@@ -213,7 +213,7 @@
         },
         {
           "title": "Национальная мобилизация",
-          "description": "Быстрое развертывание 630+ органических инженеров, сертифицированных сварщиков и полевых командиров по всей стране."
+          "description": "Быстрое развертывание 630+ штатных инженеров, сертифицированных сварщиков и руководителей работ на площадке по всей стране."
         }
       ]
     },
@@ -224,33 +224,33 @@
       "cards": [
         {
           "title": "Готовность к энергетике следующего поколения",
-          "description": "Инфраструктура utility-класса для комбинированного цикла и высокоэффективной генерации, рассчитанная на эволюцию сети и низкоэмиссионные энергетические пути."
+          "description": "Инфраструктура промышленного масштаба для высокоэффективной генерации с комбинированным циклом, рассчитанная на развитие энергосистемы и низкоэмиссионные сценарии."
         },
         {
           "title": "Модульная заводская сборка (PPMOF)",
-          "description": "Заводская модульная сборка на промышленных площадках — сжатие графиков на объекте, снижение полевых рисков и повторяемая точность."
+          "description": "Заводская модульная сборка на промышленных площадках — сокращение сроков на объекте, снижение рисков и стабильная точность."
         },
         {
           "title": "Цифровой двойник и LOD 400",
-          "description": "Полное 3D-обнаружение коллизий, проверка конструктабельности и инженерная прослеживаемость до начала изготовления стали и тяжёлых подъёмов."
+          "description": "Полное 3D-обнаружение коллизий, проверка технологичности монтажа и инженерная прослеживаемость до начала изготовления стали и тяжёлых подъёмов."
         }
       ]
     }
   },
   "synergy": {
-    "label": "02 — Sinergiya JV",
-    "title": "Neprevzoydennaya sila EPC",
-    "subtitle": "Sami Najami i Sami Zatout — dva promyshlennykh lidera, chi obedinennye aktivy sozdayut unikalnuyu EPC-platformu v regione.",
+    "label": "02 — Синергия СП",
+    "title": "Непревзойдённая EPC-мощь",
+    "subtitle": "Сами Наджами и Сами Затут — два промышленных лидера, чьи объединённые активы создают уникальную EPC-платформу в регионе.",
     "alliance": {
-      "heading": "Edinyy promyshlennyy front",
-      "body": "Strategicheskiy alyans Sami Najami i Sami Zatout obedinyaet proizvodstvennye vozmozhnosti mirovogo urovnya s krupnomasshtabnoy realizatsiey EPC-infrastruktury. Obediniv dve promyshlennye sily v edinuyu strukturu upravleniya, my ustranyaem razryvy na stykakh i obespechivaem edinuyu tochku otvetstvennosti za slozhneyshie energeticheskie i vodnye proekty regiona."
+      "heading": "Единая промышленная платформа",
+      "body": "Стратегический альянс Сами Наджами и Сами Затута объединяет производственные возможности мирового уровня с крупномасштабной реализацией EPC-инфраструктуры. Объединив две промышленные силы в единую структуру управления, мы устраняем разрывы на стыках и обеспечиваем единую точку ответственности за сложнейшие энергетические и водные проекты региона."
     }
   },
   "academy": {
     "preview": {
       "label": "05 — СТАНДАРТ VOLTIX",
       "title": "СТАНДАРТ VOLTIX",
-      "subtitle": "Отбор персонала, протокол площадки Zero-Harm и бескомпромиссный QA/QC — система управления за каждым энергетическим и промышленным мандатом VOLTIX.",
+      "subtitle": "Отбор персонала, протокол площадки Zero-Harm и бескомпромиссный QA/QC — система управления каждым энергетическим и промышленным проектом VOLTIX.",
       "pillars": [
         {
           "title": "Предварительно отобранные специалисты",
@@ -258,33 +258,33 @@
         },
         {
           "title": "Протокол площадки Zero-Harm",
-          "description": "Обязательные ежедневные инструктажи по безопасности, контроль опасностей и полевая дисциплина ISO 45001 на каждом активном объекте."
+          "description": "Обязательные ежедневные инструктажи по безопасности, контроль опасностей и производственная дисциплина по ISO 45001 на каждом действующем объекте."
         },
         {
           "title": "Бескомпромиссный QA/QC",
-          "description": "Исполнение по ISO 9001, ISO 14001, сварочным стандартам ISO 3834-2 и проверкам конструктабельности LOD 400."
+          "description": "Исполнение по ISO 9001, ISO 14001, сварочным стандартам ISO 3834-2 и проверкам технологичности монтажа LOD 400."
         }
       ],
       "cta": "Изучить стандарты исполнения →",
-      "supportTitle": "Исполнительное превосходство без компромиссов",
-      "supportBody": "Стандарт VOLTIX — это не внешняя школа, а наш внутренний устав отбора специалистов, управления площадками и доказанного качества до передачи объекта."
+      "supportTitle": "Исполнительское превосходство без компромиссов",
+      "supportBody": "Стандарт VOLTIX — это не внешняя школа, а наш внутренний устав отбора специалистов, управления площадками и подтверждённого качества до передачи объекта."
     },
     "page": {
-      "documentTitle": "Стандарт VOLTIX — Отбор персонала, безопасность и исполнительное превосходство",
-      "cleanupTitle": "VOLTIX — Industrial EPC",
+      "documentTitle": "Стандарт VOLTIX — Отбор персонала, безопасность и исполнительское превосходство",
+      "cleanupTitle": "VOLTIX — промышленный EPC",
       "backToHome": "На главную",
       "label": "СТАНДАРТ VOLTIX",
-      "title": "Отбор персонала, безопасность и исполнительное превосходство",
-      "subtitle": "Корпоративный промышленный устав, определяющий, как VOLTIX отбирает специалистов, управляет безопасностью на живых площадках и обеспечивает прослеживаемое качество энергетической и тяжелой процессной инфраструктуры — без внешней учебной академии.",
-      "pillarLabel": "Столп",
+      "title": "Отбор персонала, безопасность и исполнительское превосходство",
+      "subtitle": "Корпоративный промышленный устав, определяющий, как VOLTIX отбирает специалистов, управляет безопасностью на действующих промышленных объектах и обеспечивает прослеживаемое качество энергетической и тяжёлой технологической инфраструктуры — без внешней учебной академии.",
+      "pillarLabel": "Принцип",
       "pillars": [
         {
-          "title": "Селективный отбор торговли и инженерии",
+          "title": "Селективный отбор рабочих специальностей и инженеров",
           "description": "Проверка квалификаций, аттестаций сварки высокого давления (ISO 3834-2) и сертификатов тяжелого подъема до мобилизации."
         },
         {
           "title": "Управление HSE Zero-Harm (ISO 45001)",
-          "description": "Ежедневное предзадачное выравнивание по безопасности (TBT), строгий контроль разрешений на работы и проактивная профилактика рисков на живых энерго- и промплощадках."
+          "description": "Ежедневные предсменные инструктажи по безопасности (TBT), строгий контроль нарядов-допусков и проактивная профилактика рисков на действующих промышленных объектах."
         },
         {
           "title": "Обеспечение качества и прослеживаемость (ISO 9001 и EN 1090 EXC3)",
@@ -292,12 +292,12 @@
         },
         {
           "title": "Специализированные дисциплины персонала",
-          "description": "Инженеры силового острова и турбин, монтажники высокочистых и легированных трубопроводов, монтажники конструкционной стали и команды пусконаладки E&I."
+          "description": "Инженеры энергоблоков и турбин, монтажники высокочистых и легированных трубопроводов, монтажники металлоконструкций и команды пусконаладки E&I."
         }
       ],
       "recognitionLabel": "Люди и признание на площадке",
       "recognitionTitle": "Признание специалистов, поддерживающих стандарт",
-      "recognitionBody": "VOLTIX отмечает лучших полевых исполнителей, чемпионов безопасности и вновь интегрированных специалистов, чья дисциплина на живых энерго- и промплощадках ежедневно укрепляет Стандарт VOLTIX.",
+      "recognitionBody": "VOLTIX отмечает лучших специалистов на площадке, лидеров в области безопасности и новых сотрудников, чья дисциплина на действующих промышленных объектах ежедневно укрепляет Стандарт VOLTIX.",
       "recognitionAlt": "Признание полевой команды VOLTIX — новый сотрудник и сотрудник месяца",
       "certificationsLabel": "Сертификации и стандарты",
       "certifications": [
@@ -312,18 +312,18 @@
     }
   },
   "careers": {
-    "documentTitle": "VOLTIX Careers — Industrial Job Board",
-    "cleanupTitle": "VOLTIX — Industrial EPC Joint Venture",
-    "backToHome": "Back to Home",
-    "label": "Careers",
-    "title": "Industrial Careers at Voltix",
-    "subtitle": "Join a mega-scale EPC platform executing structural steel, high-pressure piping, and heavy industrial infrastructure across Israel and the region.",
-    "openPositions": "Open Positions",
-    "positionsAvailable": "Roles Available",
+    "documentTitle": "Карьера в VOLTIX — промышленные вакансии",
+    "cleanupTitle": "VOLTIX — промышленное EPC-партнёрство",
+    "backToHome": "На главную",
+    "label": "Карьера",
+    "title": "Промышленная карьера в VOLTIX",
+    "subtitle": "Присоединяйтесь к крупномасштабной EPC-платформе, выполняющей металлоконструкции, трубопроводы высокого давления и инфраструктуру тяжёлой промышленности в Израиле и регионе.",
+    "openPositions": "Открытые вакансии",
+    "positionsAvailable": "Доступно вакансий",
     "generalApplication": {
-      "title": "General CV Submission",
-      "description": "No matching role listed? Submit your resume for consideration across project management, engineering, fabrication, site execution, and corporate support functions.",
-      "cta": "Submit General Application"
+      "title": "Общая подача резюме",
+      "description": "Не нашли подходящую вакансию? Отправьте резюме — мы рассмотрим его для направлений управления проектами, инжиниринга, производства, работ на площадке и корпоративной поддержки.",
+      "cta": "Отправить общую заявку"
     },
     "applyNow": "Смотреть вакансию и подать заявку",
     "close": "Закрыть",
@@ -339,20 +339,20 @@
           "Сертификация CSWIP, AWS CWI или эквивалентная квалификация инспектора сварки",
           "5+ лет опыта QA/QC в конструкционной стали или технологических трубопроводах",
           "Практическое знание методов NDT и классификации дефектов сварки",
-          "Умение проверять ITP, hold-points и отчёты о несоответствиях",
-          "Готовность к полевой работе с допусками по безопасности и мобильностью между объектами"
+          "Умение проверять ITP, точки контроля (hold points) и отчёты о несоответствиях",
+          "Готовность к работе на площадке с допусками по безопасности и мобильностью между объектами"
         ]
       },
       {
         "id": "electrical-project-manager",
         "title": "Менеджер проектов — электрика",
         "department": "Управление проектами",
-        "description": "Полное ведение электрических пакетов на EPC-мандатах электростанций utility-класса и тяжёлой промышленности — электрика BOP, распределение MV/LV, кабельные системы и интерфейсы пусконаладки — под единой ответственностью VOLTIX.",
+        "description": "Полное ведение электрических пакетов в EPC-проектах электростанций и тяжёлой промышленности — электрика BOP, распределение СН/НН, кабельные системы и интерфейсы пусконаладки — под единой ответственностью VOLTIX.",
         "requirements": [
           "Высшее образование по электротехнике или эквивалентная практическая квалификация",
           "7+ лет управления электрическими объёмами на электростанциях или тяжёлых промышленных объектах",
           "Подтверждённое владение графиком, стоимостью, субподрядчиками и отчётностью по электрическим пакетам",
-          "Уверенное знание систем MV/LV, прокладки кабелей и протоколов готовности к энергоснабжению",
+          "Уверенное знание систем СН/НН, прокладки кабелей и протоколов готовности к энергоснабжению",
           "Свободный иврит и английский; мобильность по активным строительным площадкам"
         ]
       },
@@ -360,7 +360,7 @@
         "id": "mechanical-project-manager",
         "title": "Менеджер проектов — механика",
         "department": "Управление проектами",
-        "description": "Ведение механических пакетов исполнения на объектах генерации и тяжёлой процессной инфраструктуры — вращающееся оборудование, механические системы HRSG и BOP, трубопроводы высокого давления и тяжёлые подъёмы — от инженерного интерфейса до сдачи на площадке.",
+        "description": "Ведение механических пакетов на объектах генерации и тяжёлой технологической инфраструктуры — вращающееся оборудование, механические системы HRSG и BOP, трубопроводы высокого давления и тяжёлые подъёмы — от инженерного интерфейса до сдачи на площадке.",
         "requirements": [
           "Высшее образование по машиностроению или эквивалентная практическая квалификация",
           "7+ лет управления механическими объёмами на электростанциях или тяжёлых промышленных EPC-проектах",
@@ -371,306 +371,306 @@
       }
     ],
     "form": {
-      "title": "Application Form",
-      "applyingFor": "Applying for",
-      "fullName": "Full Name",
-      "city": "City of Residence",
-      "email": "Email Address",
-      "phone": "Phone Number",
-      "resume": "Resume / CV Upload",
-      "resumeHint": "Accepted formats: PDF, DOC, DOCX — maks. 4MB",
-      "resumePlaceholder": "Select a file to upload",
-      "submit": "Submit Application"
+      "title": "Анкета соискателя",
+      "applyingFor": "Вакансия",
+      "fullName": "ФИО",
+      "city": "Город проживания",
+      "email": "Электронная почта",
+      "phone": "Номер телефона",
+      "resume": "Загрузка резюме",
+      "resumeHint": "Допустимые форматы: PDF, DOC, DOCX — не более 4 МБ",
+      "resumePlaceholder": "Выберите файл для загрузки",
+      "submit": "Отправить заявку"
     },
     "toast": {
-      "title": "Application Received",
-      "message": "Your application has been logged. Our HR team will review your profile and respond if your experience matches an active mandate."
+      "title": "Заявка получена",
+      "message": "Ваша заявка зарегистрирована. Отдел кадров рассмотрит ваш профиль и свяжется с вами, если ваш опыт соответствует текущему проекту."
     }
   },
   "suppliers": {
-    "documentTitle": "VOLTIX Suppliers — Supply Chain Onboarding",
-    "cleanupTitle": "VOLTIX — Industrial EPC Joint Venture",
-    "backToHome": "Back to Home",
-    "label": "Suppliers",
-    "title": "Industrial Supply Chain Onboarding",
-    "subtitle": "VOLTIX partners with qualified vendors who strengthen our mega-scale execution platform — from raw materials and heavy logistics to precision machining and technical component fabrication.",
+    "documentTitle": "Поставщики VOLTIX — аккредитация в цепочке поставок",
+    "cleanupTitle": "VOLTIX — промышленное EPC-партнёрство",
+    "backToHome": "На главную",
+    "label": "Поставщики",
+    "title": "Аккредитация поставщиков промышленной цепочки поставок",
+    "subtitle": "VOLTIX сотрудничает с квалифицированными поставщиками, усиливающими нашу крупномасштабную платформу исполнения, — от сырья и тяжёлой логистики до прецизионной механообработки и изготовления технических компонентов.",
     "partnerTypes": {
-      "title": "Partners We Source",
+      "title": "Категории поставщиков",
       "items": [
         {
-          "title": "Raw Materials",
-          "description": "Structural steel feedstock, plate, sections, and certified alloys aligned to project specifications and EN / ASME frameworks."
+          "title": "Сырьё и материалы",
+          "description": "Конструкционная сталь, лист, профильный прокат и сертифицированные сплавы в соответствии с проектными спецификациями и нормами EN / ASME."
         },
         {
-          "title": "Heavy Logistics",
-          "description": "Engineered transport, heavy-lift coordination, and site logistics partners for multi-ton modules and critical path deliveries."
+          "title": "Тяжёлая логистика",
+          "description": "Инженерные перевозки, координация тяжёлых подъёмов и логистика площадки для многотонных модулей и поставок критического пути."
         },
         {
-          "title": "Machining & Tools",
-          "description": "Precision machining, tooling, and fabrication support for mechanical packages, skids, and field-ready assemblies."
+          "title": "Механообработка и инструмент",
+          "description": "Прецизионная механообработка, оснастка и производственная поддержка механических пакетов, блочных модулей (skid) и узлов, готовых к монтажу."
         },
         {
-          "title": "Technical Component Fabricators",
-          "description": "Specialized fabricators delivering piping fittings, pressure parts, and engineered components for industrial EPC mandates."
+          "title": "Изготовители технических компонентов",
+          "description": "Специализированные производители трубопроводной арматуры и фитингов, деталей, работающих под давлением, и инженерных компонентов для промышленных EPC-проектов."
         }
       ]
     },
     "form": {
-      "title": "Supplier Registration Request",
-      "companyName": "Company Full Registered Name",
-      "taxId": "Corporate Tax ID / Business Number",
-      "contactName": "Contact Person Name",
-      "contactEmail": "Contact Email",
-      "contactPhone": "Direct Mobile Phone",
-      "category": "Supply Category",
-      "categoryPlaceholder": "Select supply category",
+      "title": "Заявка на регистрацию поставщика",
+      "companyName": "Полное зарегистрированное наименование компании",
+      "taxId": "ИНН / регистрационный номер компании",
+      "contactName": "Контактное лицо",
+      "contactEmail": "Контактный e-mail",
+      "contactPhone": "Прямой мобильный телефон",
+      "category": "Категория поставок",
+      "categoryPlaceholder": "Выберите категорию поставок",
       "categories": {
-        "steelProcurement": "Steel Procurement",
-        "pipingFittings": "Piping Fittings",
-        "machiningTools": "Machining & Tools",
-        "specializedServices": "Specialized Services"
+        "steelProcurement": "Поставка стали",
+        "pipingFittings": "Трубопроводная арматура и фитинги",
+        "machiningTools": "Механообработка и инструмент",
+        "specializedServices": "Специализированные услуги"
       },
-      "attachment": "Company Profile & Certifications",
-      "attachmentHint": "PDF company profiles and ISO certifications — max 4MB",
-      "attachmentPlaceholder": "Drag and drop files here, or click to browse",
-      "attachmentSelected": "File attached",
-      "message": "Technical Message / Capability Overview",
-      "submit": "Submit Supplier Request"
+      "attachment": "Профиль компании и сертификаты",
+      "attachmentHint": "Профиль компании и сертификаты ISO в формате PDF — не более 4 МБ",
+      "attachmentPlaceholder": "Перетащите файлы сюда или нажмите для выбора",
+      "attachmentSelected": "Файл прикреплён",
+      "message": "Техническое сообщение / обзор возможностей",
+      "submit": "Отправить заявку поставщика"
     },
     "toast": {
-      "title": "Request Received",
-      "message": "Your supplier onboarding request has been logged. Our procurement team will review your profile and respond within one business week."
+      "title": "Заявка получена",
+      "message": "Ваша заявка на аккредитацию зарегистрирована. Отдел закупок рассмотрит ваш профиль и ответит в течение одной рабочей недели."
     }
   },
   "team": {
-    "label": "06 — Executive Command",
-    "title": "Executive Command",
-    "subtitle": "Voltix principals direct every mandate with single-point execution accountability from the command floor.",
+    "label": "06 — Руководство",
+    "title": "Исполнительное руководство",
+    "subtitle": "Руководители VOLTIX ведут каждый проект с единой ответственностью за исполнение — напрямую из центра управления.",
     "members": [
       {
         "id": "hamudi-najami",
-        "name": "Hamudi Najami",
+        "name": "Хамуди Наджами",
         "role": "Директор",
         "image": "/images/team/hamudi_najami.JPG"
       },
       {
         "id": "rami-zatout",
-        "name": "Rami Zatout",
+        "name": "Рами Затут",
         "role": "Директор",
         "image": "/images/team/rami_zatout.PNG"
       }
     ]
   },
   "projects": {
-    "label": "04 — Proekty",
-    "title": "Proverennoe promyshlennoe ispolnenie",
-    "subtitle": "Referentnye proekty, vypolnennye Sami Najami i Sami Zatout samostoyatelno ili sovmestno v ramkakh alyansa VOLTIX.",
-    "backToProjects": "← Nazad k proektam",
+    "label": "04 — Проекты",
+    "title": "Подтверждённое промышленное исполнение",
+    "subtitle": "Референтные проекты, выполненные Сами Наджами и Сами Затутом самостоятельно или совместно в рамках альянса VOLTIX.",
+    "backToProjects": "← Назад к проектам",
     "detail": {
-      "datasheet": "List dannykh proekta",
-      "projectName": "Nazvanie proekta",
-      "client": "Zakazchik",
-      "timeline": "Tochnye sroki",
-      "location": "Mestopolozhenie i region",
-      "scope": "Polnyy inzhenernyy obem / tekhnicheskoe opisanie"
+      "datasheet": "Паспорт проекта",
+      "projectName": "Название проекта",
+      "client": "Заказчик",
+      "timeline": "Сроки реализации",
+      "location": "Местоположение и регион",
+      "scope": "Полный инженерный объём / техническое описание"
     },
-    "previousMedia": "Predydushchee media",
-    "nextMedia": "Sleduyushchee media",
-    "since": "S {year} goda",
+    "previousMedia": "Предыдущее изображение",
+    "nextMedia": "Следующее изображение",
+    "since": "С {year} года",
     "titles": {
-      "train-station-waiting-shelters": "Zheleznodorozhnye stantsii — 800 tonn stali dlya navesov ozhidaniya",
-      "bazan-group-ongoing-maintenance": "Bazan Group — postoyannoe obsluzhivanie i rekonstruktsiya zavoda",
-      "kiryat-gat-stadium-pedestrian-bridge": "Peshekhodnyy most stadiona Kiryat-Gat",
-      "alon-tavor-power-plant-bop-electrical": "Elektrostantsiya Alon-Tavor — integratsiya BOP i elektriki",
-      "h2pro-hydrogen-production-facility": "H2Pro — ustanovka po proizvodstvu vodoroda",
-      "osm-bridge-project": "Most OSM — mnogourovnevaya infrastruktura protyazhennostyu 2 km",
-      "fab38-roof-structural-lift": "Krovlya FAB38 — modulnaya sborka krovli massoy 40 000 tonn",
-      "noble-energy-chevron-leviathan-terminal": "Noble Energy / Chevron — kondensatnyy terminal Leviathan",
-      "chemical-factory-fire-protection": "Khimicheskiy zavod — mokrye i sukhie sistemy pozharotusheniya",
-      "airport-baggage-conveyor-reinforcement": "Usilenie bagazhnykh konveyerov aeroporta",
-      "modular-structures-four-story-stairs": "Chetyrekhetazhnaya modulnaya konstruktsiya",
-      "boiler-relocation-nier-khedira-bazan": "Perenos kotla — s bumazhnoy fabriki Khadery v Bazan Khayfa",
-      "naoh-storage-tank": "Rezervuar NaOH — promyshlennoe izgotovlenie",
-      "icl-dead-sea-works-industrial": "ICL Dead Sea Works — khranenie, truboprovody i transportirovka materialov",
-      "ipm-beer-tuvia-diesel-pipeline": "IPM Beer-Tuviya — dizelnyy truboprovod i podklyuchenie PRMS",
-      "iec-orot-rabin-fire-protection-upgrade": "IEC Orot Rabin — modernizatsiya pozharotusheniya i rezervuarov"
+      "train-station-waiting-shelters": "Железнодорожные станции — 800 тонн стали для навесов ожидания",
+      "bazan-group-ongoing-maintenance": "Bazan Group — постоянное обслуживание и реконструкция завода",
+      "kiryat-gat-stadium-pedestrian-bridge": "Пешеходный мост стадиона в Кирьят-Гате",
+      "alon-tavor-power-plant-bop-electrical": "Электростанция Алон-Тавор — интеграция BOP и электрики",
+      "h2pro-hydrogen-production-facility": "H2Pro — установка по производству водорода",
+      "osm-bridge-project": "Мост OSM — многоуровневая инфраструктура протяжённостью 2 км",
+      "fab38-roof-structural-lift": "Кровля FAB38 — модульная сборка кровли массой 40 000 тонн",
+      "noble-energy-chevron-leviathan-terminal": "Noble Energy / Chevron — конденсатный терминал «Левиафан»",
+      "chemical-factory-fire-protection": "Химический завод — системы водяного и сухого пожаротушения",
+      "airport-baggage-conveyor-reinforcement": "Усиление багажных конвейеров аэропорта",
+      "modular-structures-four-story-stairs": "Четырёхэтажная модульная конструкция",
+      "boiler-relocation-nier-khedira-bazan": "Перенос котла — с бумажной фабрики в Хадере на Bazan в Хайфе",
+      "naoh-storage-tank": "Резервуар NaOH — промышленное изготовление",
+      "icl-dead-sea-works-industrial": "ICL Dead Sea Works — хранение, трубопроводы и транспортировка материалов",
+      "ipm-beer-tuvia-diesel-pipeline": "IPM Беэр-Тувия — дизельный трубопровод и подключение PRMS",
+      "iec-orot-rabin-fire-protection-upgrade": "IEC «Орот Рабин» — модернизация пожаротушения и резервуаров"
     },
     "categories": {
-      "HEAVY STRUCTURAL STEEL": "Tyazhelye stalnye konstruktsii",
-      "INDUSTRIAL MAINTENANCE": "Promyshlennoe obsluzhivanie",
-      "INFRASTRUCTURE BRIDGES": "Mosty i infrastruktura",
-      "ENERGY INFRASTRUCTURE": "Energeticheskaya infrastruktura",
-      "CLEAN ENERGY INFRASTRUCTURE": "Infrastruktura chistoy energetiki",
-      "HEAVY INFRASTRUCTURE": "Tyazhelaya infrastruktura",
-      "FIRE PROTECTION SYSTEMS": "Sistemy pozharotusheniya",
-      "AVIATION LOGISTICS": "Aviatsionnaya logistika",
-      "MODULAR FABRICATION": "Modulnoe izgotovlenie",
-      "HEAVY LIFT ENGINEERING": "Tyazhelyy podem",
-      "INDUSTRIAL STORAGE SYSTEMS": "Promyshlennye sistemy khraneniya",
-      "HEAVY INDUSTRIAL FABRICATION": "Tyazheloe promyshlennoe izgotovlenie",
-      "INDUSTRIAL PIPING": "Promyshlennye truboprovody"
+      "HEAVY STRUCTURAL STEEL": "Тяжёлые металлоконструкции",
+      "INDUSTRIAL MAINTENANCE": "Промышленное обслуживание",
+      "INFRASTRUCTURE BRIDGES": "Мосты и инфраструктура",
+      "ENERGY INFRASTRUCTURE": "Энергетическая инфраструктура",
+      "CLEAN ENERGY INFRASTRUCTURE": "Инфраструктура чистой энергетики",
+      "HEAVY INFRASTRUCTURE": "Тяжёлая инфраструктура",
+      "FIRE PROTECTION SYSTEMS": "Системы пожаротушения",
+      "AVIATION LOGISTICS": "Авиационная логистика",
+      "MODULAR FABRICATION": "Модульное изготовление",
+      "HEAVY LIFT ENGINEERING": "Тяжёлые подъёмы",
+      "INDUSTRIAL STORAGE SYSTEMS": "Промышленные системы хранения",
+      "HEAVY INDUSTRIAL FABRICATION": "Тяжёлое промышленное изготовление",
+      "INDUSTRIAL PIPING": "Промышленные трубопроводы"
     },
     "cities": {
-      "Rishon LeZion": "Rishon-le-Tsion",
-      "Haifa": "Khayfa",
-      "Kiryat Gat": "Kiryat-Gat",
-      "Alon Tavor": "Alon-Tavor",
-      "Israel": "Izrail",
-      "Caesarea": "Kesariya",
-      "Tel Aviv": "Tel-Aviv",
-      "Dead Sea": "Mertvoe more",
-      "Beer Tuvia": "Beer-Tuviya",
-      "Hadera": "Khadera"
+      "Rishon LeZion": "Ришон-ле-Цион",
+      "Haifa": "Хайфа",
+      "Kiryat Gat": "Кирьят-Гат",
+      "Alon Tavor": "Алон-Тавор",
+      "Israel": "Израиль",
+      "Caesarea": "Кесария",
+      "Tel Aviv": "Тель-Авив",
+      "Dead Sea": "Мёртвое море",
+      "Beer Tuvia": "Беэр-Тувия",
+      "Hadera": "Хадера"
     },
     "clients": {
-      "train-station-waiting-shelters": "NPTA / Izrailskie zheleznye dorogi",
+      "train-station-waiting-shelters": "NPTA / Израильские железные дороги",
       "bazan-group-ongoing-maintenance": "Bazan Group",
-      "kiryat-gat-stadium-pedestrian-bridge": "Munitsipalnyy inzhenernyy sektor",
-      "alon-tavor-power-plant-bop-electrical": "Elektrostantsiya Alon-Tavor",
+      "kiryat-gat-stadium-pedestrian-bridge": "Муниципальный инженерный департамент",
+      "alon-tavor-power-plant-bop-electrical": "Электростанция Алон-Тавор",
       "h2pro-hydrogen-production-facility": "H2Pro",
-      "osm-bridge-project": "Natsionalnoe upravlenie infrastruktury",
+      "osm-bridge-project": "Национальное управление инфраструктуры",
       "fab38-roof-structural-lift": "Intel",
       "noble-energy-chevron-leviathan-terminal": "Noble Energy / Chevron",
-      "chemical-factory-fire-protection": "Zakazchik khimicheskoy promyshlennosti",
-      "airport-baggage-conveyor-reinforcement": "Upravlenie aeroportov Izrailya",
+      "chemical-factory-fire-protection": "Заказчик из химической промышленности",
+      "airport-baggage-conveyor-reinforcement": "Управление аэропортов Израиля",
       "modular-structures-four-story-stairs": "Shikun & Binui",
       "boiler-relocation-nier-khedira-bazan": "Bazan Group",
-      "naoh-storage-tank": "Promyshlennyy zakazchik",
+      "naoh-storage-tank": "Промышленный заказчик",
       "icl-dead-sea-works-industrial": "ICL Dead Sea Works",
       "ipm-beer-tuvia-diesel-pipeline": "I.P.M. Beer Tuvia Ltd.",
-      "iec-orot-rabin-fire-protection-upgrade": "Izrailskaya elektricheskaya kompaniya (IEC)"
+      "iec-orot-rabin-fire-protection-upgrade": "Израильская электрическая компания (IEC)"
     },
     "locations": {
-      "train-station-waiting-shelters": "Mevasseret-Zikhron i Rishon-le-Tsion, Izrail",
-      "bazan-group-ongoing-maintenance": "Kompleks NPZ Bazan, Khayfa, Izrail",
-      "kiryat-gat-stadium-pedestrian-bridge": "Kiryat-Gat, Izrail",
-      "alon-tavor-power-plant-bop-electrical": "Alon-Tavor, Izrail",
-      "h2pro-hydrogen-production-facility": "Izrail",
-      "osm-bridge-project": "Izrail",
-      "fab38-roof-structural-lift": "Kiryat-Gat, Izrail",
-      "noble-energy-chevron-leviathan-terminal": "Proekt Leviathan, Izrail",
-      "chemical-factory-fire-protection": "Izrail",
-      "airport-baggage-conveyor-reinforcement": "Obekty Upravleniya aeroportov, Izrail",
-      "modular-structures-four-story-stairs": "Izrail",
-      "boiler-relocation-nier-khedira-bazan": "NPZ Khayfa, Izrail",
-      "naoh-storage-tank": "Izrail",
-      "icl-dead-sea-works-industrial": "Promyshlennyy kompleks Dead Sea Works, Izrail",
-      "ipm-beer-tuvia-diesel-pipeline": "Beer-Tuviya, Izrail",
-      "iec-orot-rabin-fire-protection-upgrade": "Elektrostantsiya Orot Rabin, Izrail"
+      "train-station-waiting-shelters": "Мевасерет-Цион и Ришон-ле-Цион, Израиль",
+      "bazan-group-ongoing-maintenance": "Комплекс НПЗ Bazan, Хайфа, Израиль",
+      "kiryat-gat-stadium-pedestrian-bridge": "Кирьят-Гат, Израиль",
+      "alon-tavor-power-plant-bop-electrical": "Алон-Тавор, Израиль",
+      "h2pro-hydrogen-production-facility": "Израиль",
+      "osm-bridge-project": "Израиль",
+      "fab38-roof-structural-lift": "Кирьят-Гат, Израиль",
+      "noble-energy-chevron-leviathan-terminal": "Проект освоения «Левиафан», Израиль",
+      "chemical-factory-fire-protection": "Израиль",
+      "airport-baggage-conveyor-reinforcement": "Объекты Управления аэропортов Израиля",
+      "modular-structures-four-story-stairs": "Израиль",
+      "boiler-relocation-nier-khedira-bazan": "НПЗ Хайфы, Израиль",
+      "naoh-storage-tank": "Израиль",
+      "icl-dead-sea-works-industrial": "Промышленный комплекс Dead Sea Works, Израиль",
+      "ipm-beer-tuvia-diesel-pipeline": "Беэр-Тувия, Израиль",
+      "iec-orot-rabin-fire-protection-upgrade": "Электростанция «Орот Рабин», Израиль"
     },
     "fullDetails": {
-      "train-station-waiting-shelters": "Izgotovlenie i montazh 800 tonn stalnykh konstruktsiy dlya passazhirskikh navesov na zheleznodorozhnykh stantsiyakh Mevasseret-Zikhron i Rishon-le-Tsion v sootvetstvii s trebovaniyami NPTA.",
-      "bazan-group-ongoing-maintenance": "VOLTIX yavlyaetsya krupneyshim podryadchikom na ploshchadke Bazan (okolo 100 spetsialistov v podrazdeleniyakh toplivnoy zony, rezervuarnogo parka, Carmel Olefins i Gadiv). Obem rabot vklyuchaet rekonstruktsiyu truboprovodov, stroitelstvo rezervuarov i infrastrukturnye raboty dlya tekushchego obsluzhivaniya i razvitiya NPZ.",
-      "kiryat-gat-stadium-pedestrian-bridge": "Polnyy tsikl proektirovaniya i stroitelstva tyazhelogo stalnogo peshekhodnogo mosta dlya infrastruktury stadiona — ot inzhenernoy razrabotki do izgotovleniya i finalnogo montazha.",
-      "alon-tavor-power-plant-bop-electrical": "Polnyy kompleks mekhanicheskikh i truboprovodnykh rabot, vklyuchaya chetyre gazovye turbiny FT4000, rezervuar demineralizovannoy vody i krupnyy rezervuar zhidkogo topliva. V obem voshli vse sistemy BOP — toplivnye i vodnye magistrali, vspomogatelnye sistemy i opory — a takzhe montazh tokoprovodov (Bus Duct) i elektricheskaya integratsiya.",
-      "h2pro-hydrogen-production-facility": "Stroitelstvo pod klyuch innovatsionnoy ustanovki proizvodstva vodoroda na baze izrailskoy tekhnologii. Obem vklyuchal slozhnye truboprovodnye sistemy, promyshlennoe oborudovanie, metallokonstruktsii, postoyannuyu inzhenernuyu podderzhku na ploshchadke i izgotovlenie elektricheskogo bloka SKID.",
-      "osm-bridge-project": "Pyatiurovnevyy most protyazhennostyu 2 km, realizovannyy po tekhnologii vneploshchadochnogo proizvodstva (OSM): 70 truboprovodnykh sistem, 120 000 m trub, 10 000 tonn stali, 20 000 kub. m betona, 500 burovykh svay, 271 modulnyy blok, perevozki i tyazhelye podemy.",
-      "fab38-roof-structural-lift": "Stroitelstvo krovli poluprovodnikovogo mega-zavoda iz zavodskikh modulnykh elementov so sborkoy na ploshchadke i podemom po odnomu bloku v den. Programma vklyuchala podemy blokov massoy 250 tonn odnim iz krupneyshikh kranov mira, sborku 40 000 tonn i 72 tochnykh tyazhelykh podema (po 200 000 kg).",
-      "noble-energy-chevron-leviathan-terminal": "Sozdanie terminala priema kondensata v ramkakh proekta Leviathan s sistemoy naliva avtotsistern i spetsializirovannym rezervuarom. Obem vklyuchal tekhnologicheskie i pozharnye truboprovody, montazh skidov i oborudovaniya, estakady, pozharnyy rezervuar i zakupki s sertifikatsiey.",
-      "chemical-factory-fire-protection": "Montazh mokrykh i sukhikh sistem pozharotusheniya v proizvodstvennom zdanii khimicheskogo zavoda ploshchadyu 47 000 kv. m v polnom sootvetstvii s normami bezopasnosti.",
-      "airport-baggage-conveyor-reinforcement": "Slozhnye stroitelnye raboty dlya avtomatizirovannykh liniy bagazha, vklyuchaya nesushchie ramy, tekhnicheskie lestnitsy, ograzhdeniya bezopasnosti i usilennye amortiziruyushchie uzly.",
-      "modular-structures-four-story-stairs": "Tochnoe vneploshchadochnoe izgotovlenie i dostavka 80-tonnogo modulnogo kompleksa chetyrekhetazhnykh stalnykh lestnits dlya bystrogo montazha na obekte s minimalnym riskom.",
-      "boiler-relocation-nier-khedira-bazan": "Perenos 80-tonnogo promyshlennogo kotla s bumazhnoy fabriki Khadery na elektrostantsiyu Bazan v Khayfe: bezopasnyy demontazh, spetsializirovannaya perevozka i tochnyy povtornyy montazh na deystvuyushchem NPZ bez edinoi oshibki ili intsidenta.",
-      "naoh-storage-tank": "Izgotovlenie i montazh rezervuara khraneniya NaOH vysotoy 8,5 m, shirinoy 3 m i massoy okolo 12,5 tonn.",
-      "icl-dead-sea-works-industrial": "Izgotovlenie i montazh rezervuara sody diametrom 17 m, proektirovanie i montazh truboprovodnogo mosta dlya linii 25-tonnogo rezervuara, a takzhe polnyy tsikl sozdaniya sistemy transportirovki materialov s 70-metrovym lentochnym konveyerom.",
-      "ipm-beer-tuvia-diesel-pipeline": "Podklyuchenie sushchestvuyushchego rezervuara dizelnogo topliva k natsionalnoy magistrali cherez novuyu stantsiyu reduktsii i ucheta davleniya (PRMS) s prokladkoy dvukh nadzemnykh truboprovodov vzamen dostavki avtotsisternami.",
-      "iec-orot-rabin-fire-protection-upgrade": "Polnyy EPC-obem po modernizatsii sistemy pozharotusheniya vsego rezervuarnogo parka elektrostantsii Orot Rabin: proektirovanie, zakupki, montazh, puskonaladka i adaptatsiya rezervuarov pod obnovlennye trebovaniya bezopasnosti."
+      "train-station-waiting-shelters": "Изготовление и монтаж 800 тонн металлоконструкций для пассажирских навесов на железнодорожных станциях Мевасерет-Цион и Ришон-ле-Цион в соответствии с нормативными требованиями NPTA.",
+      "bazan-group-ongoing-maintenance": "VOLTIX — крупнейший подрядчик на площадке Bazan: около 100 специалистов работают в подразделениях топливной зоны, резервуарного парка, Carmel Olefins (CAOL) и Gadiv. Объём работ включает реконструкцию трубопроводов, строительство резервуаров и инфраструктурные работы для текущего обслуживания и развития НПЗ.",
+      "kiryat-gat-stadium-pedestrian-bridge": "Полный цикл проектирования и строительства тяжёлого стального пешеходного моста для инфраструктуры доступа к стадиону — от инженерного проектирования до изготовления и финального монтажа.",
+      "alon-tavor-power-plant-bop-electrical": "Полный комплекс механических и трубопроводных работ, включая четыре газовые турбины FT4000, резервуар обессоленной воды и крупный резервуар жидкого топлива. В объём вошли все системы BOP — топливные и водяные линии, вспомогательные системы и опорные конструкции, — а также монтаж токопроводов (Bus Duct) и полная электрическая интеграция турбин с инфраструктурой станции.",
+      "h2pro-hydrogen-production-facility": "Строительство «под ключ» инновационной установки производства водорода на основе израильской технологии. Объём включал сложные трубопроводные системы, промышленное оборудование для производства водорода, металлоконструкции, постоянную инженерную поддержку на площадке и изготовление электрического блочного модуля (SKID) с интеграцией оборудования, кабельной разводкой и подключением.",
+      "osm-bridge-project": "Пятиуровневый мост протяжённостью 2 км, реализованный по технологии внеплощадочного производства (OSM): 70 трубопроводных систем, 120 000 м труб, 10 000 тонн стали, 20 000 м³ бетона, 500 буровых свай, 800 000 м строительно-монтажных работ, 271 модульный блок, перевозки и тяжёлые подъёмы.",
+      "fab38-roof-structural-lift": "Строительство кровли полупроводникового мегазавода из заводских модульных элементов со сборкой на площадке и подъёмом по одному блоку в день. Подготовительная последовательность позволила выполнять за один день объём трёх недель; программа включала подъём блоков массой 250 тонн одним из крупнейших кранов мира, сборку 40 000 тонн и 72 точных тяжёлых подъёма (по 200 000 кг каждый).",
+      "noble-energy-chevron-leviathan-terminal": "Строительство терминала приёма конденсата в рамках проекта освоения «Левиафан» для хранения и отгрузки конденсата через систему налива автоцистерн и специализированный резервуар. Объём включал технологические трубопроводы, противопожарные системы, монтаж блочных модулей и оборудования, трубные эстакады, изготовление металлоконструкций, противопожарный резервуар, закупки и сертификацию.",
+      "chemical-factory-fire-protection": "Монтаж систем водяного и сухого пожаротушения в производственном здании химического завода площадью 47 000 м² в соответствии с самыми строгими нормативными требованиями и стандартами промышленной безопасности.",
+      "airport-baggage-conveyor-reinforcement": "Сложные строительно-монтажные работы для автоматизированных линий обработки багажа прилёта и вылета, включая несущие конструкции, технические лестницы, защитные ограждения и усиленные амортизирующие узлы.",
+      "modular-structures-four-story-stairs": "Точное внеплощадочное изготовление и доставка модульного комплекса четырёхэтажных стальных лестниц массой 80 тонн (четыре лестничных марша с высокими потолками), рассчитанного на быстрый монтаж на объекте с минимальными рисками.",
+      "boiler-relocation-nier-khedira-bazan": "Перенос промышленного котла массой около 80 тонн с бумажной фабрики в Хадере на электростанцию Bazan в Хайфе: безопасный демонтаж, специализированная перевозка и точный повторный монтаж на действующем НПЗ — без единой ошибки или инцидента.",
+      "naoh-storage-tank": "Изготовление и монтаж резервуара хранения NaOH высотой 8,5 м, шириной 3 м и массой около 12,5 тонн.",
+      "icl-dead-sea-works-industrial": "Изготовление и монтаж содового резервуара диаметром 17 м, проектирование и сборка трубной эстакады для линий 25-тонного резервуара, а также полный цикл проектирования, изготовления и монтажа системы транспортировки материалов с ленточным конвейером шириной 24 дюйма и длиной 70 м.",
+      "ipm-beer-tuvia-diesel-pipeline": "Подключение существующего резервуара дизельного топлива к национальной сети транспортировки дизеля через новую станцию редуцирования и учёта (PRMS) рядом с электростанцией с прокладкой двух надземных трубопроводов до точки подключения в резервуарном парке — взамен доставки автоцистернами.",
+      "iec-orot-rabin-fire-protection-upgrade": "Полный EPC-объём по модернизации системы пожаротушения всего резервуарного парка электростанции «Орот Рабин»: проектирование, закупки, монтаж и пусконаладка обновлённой противопожарной инфраструктуры с доработкой резервуаров под актуальные эксплуатационные требования и требования безопасности."
     }
   },
   "portfolio": {
-    "label": "05 — Portfel",
-    "title": "Vypolnennye mandaty",
-    "subtitle": "Dokazannaya postavka v energetike, stale i vodnoy infrastrukture.",
+    "label": "05 — Портфель",
+    "title": "Реализованные проекты",
+    "subtitle": "Подтверждённое исполнение в энергетике, металлоконструкциях и водной инфраструктуре.",
     "filters": {
-      "energy": "Energetika",
-      "steel": "Stal",
-      "water": "Voda"
+      "energy": "Энергетика",
+      "steel": "Сталь",
+      "water": "Вода"
     },
-    "coreExpertise": "Klyuchevaya ekspertiza",
+    "coreExpertise": "Ключевая экспертиза",
     "sectors": {
       "energy": {
-        "summary": "VOLTIX vypolnyaet integrirovannye EPC-proekty v elektrogeneratsii, neftepererabotke i neftekhimii — sochetaya moshchnoe sobstvennoe proizvodstvo s tekhnologicheskimi truboprovodami po ASME i podtverzhdennym opytom puska v srok v natsionalnom masshtabe.",
+        "summary": "VOLTIX выполняет интегрированные EPC-проекты в электрогенерации, нефтепереработке и нефтехимии — сочетая мощное собственное производство с технологическими трубопроводами по ASME и подтверждённым опытом пуска в срок в национальном масштабе.",
         "expertise": [
-          "Sistemy parovykh i tekhnologicheskikh truboprovodov vysokogo davleniya",
-          "Stalnye konstruktsii i estakady dlya elektrostantsiy",
-          "Mekhanicheskie raboty pri planovykh ostanovkakh NPZ",
-          "EPC-integratsiya neftekhimicheskikh obektov"
+          "Системы паровых и технологических трубопроводов высокого давления",
+          "Металлоконструкции и трубные эстакады для электростанций",
+          "Механические работы при плановых остановочных ремонтах НПЗ",
+          "EPC-интеграция нефтехимических объектов"
         ]
       },
       "steel": {
-        "summary": "Blagodarya bolshim obemam proizvodstva stalnykh konstruktsiy i liniyam, sertifitsirovannym po EN 1090, VOLTIX obespechivaet polnyy tsikl postavki tyazhelykh stalnykh paketov — ot valtsovki i rezki CNC do montazha na ploshchadke — ustranyaya riski na kriticheskikh uchastkakh.",
+        "summary": "Благодаря крупным объёмам производства металлоконструкций и линиям, сертифицированным по EN 1090, VOLTIX обеспечивает полный цикл тяжёлых стальных пакетов — от вальцовки и резки на станках с ЧПУ до монтажа на площадке — устраняя риски на критических участках.",
         "expertise": [
-          "Izgotovlenie stalnykh konstruktsiy v promyshlennom masshtabe",
-          "Sosudy pod davleniem i sborki iz tolstogo lista",
-          "Montazh stali dlya vysotnykh zdaniy i promyshlennykh obektov",
-          "Svarka i pokrytie po ISO 3834 / EN 1090"
+          "Изготовление металлоконструкций в промышленном масштабе",
+          "Сосуды под давлением и сборки из толстого листа",
+          "Монтаж стальных конструкций для высотных зданий и промышленных объектов",
+          "Сварка и нанесение покрытий по ISO 3834 / EN 1090"
         ]
       },
       "water": {
-        "summary": "Magistralnye vodovody, sistemy podachi dlya opresnitelnykh ustanovok i gorodskie truboprovodnye seti — klyuchevoe napravlenie VOLTIX: proektirovanie, zakupki i montazh po edinomu kontraktu s polnymi gidravlicheskimi ispytaniyami i puskonaladkoy.",
+        "summary": "Магистральные водоводы, системы подачи для опреснительных установок и городские трубопроводные сети — ключевое направление VOLTIX: проектирование, закупки и монтаж по единому контракту с полными гидравлическими испытаниями и пусконаладкой.",
         "expertise": [
-          "Magistralnye truboprovody natsionalnogo vodovoda",
-          "Truboprovody i nasosnye stantsii opresnitelnykh ustanovok (RO)",
-          "Montazh svarnykh setey bolshogo diametra",
-          "GNB (HDD), vrezki i gidravlicheskie ispytaniya"
+          "Магистральные трубопроводы национального водовода",
+          "Трубопроводы и насосные станции опреснительных установок (RO)",
+          "Монтаж сварных сетей большого диаметра",
+          "ГНБ (HDD), врезки и гидравлические испытания"
         ]
       }
     }
   },
   "credibility": {
-    "label": "06 — Nadezhnost",
-    "title": "Strategicheskoe partnerstvo i operatsionnoe sotrudnichestvo",
-    "subtitle": "Dva promyshlennykh lidera — Sami Najami i Sami Zatout — chi proverennye platformy ispolneniya i vzaimodopolnyayushchie kompetentsii sostavlyayut operatsionnuyu osnovu VOLTIX.",
-    "dunsProfile": "Profil DUNS 100",
-    "bdiProfile": "Profil BDI CODE",
+    "label": "06 — Партнёрство и надёжность",
+    "title": "Стратегическое партнёрство и операционное сотрудничество",
+    "subtitle": "Два промышленных лидера — Сами Наджами и Сами Затут — чьи проверенные платформы исполнения и взаимодополняющие компетенции составляют операционную основу VOLTIX.",
+    "dunsProfile": "Профиль DUNS 100",
+    "bdiProfile": "Профиль BDi CODE",
     "partners": {
       "najami": {
-        "name": "SAMI NAJAMI",
-        "focus": "Promyshlennoe ispolnenie i stroitelnoe proektirovanie",
-        "description": "Proverennaya platforma promyshlennogo ispolneniya, osnovannaya na inzhenernykh kompetentsiyakh, krupnomasshtabnom proizvodstve stalnykh konstruktsiy i distsiplinirovannom upravlenii proektami natsionalnoy infrastruktury.",
+        "name": "Сами Наджами",
+        "focus": "Промышленное исполнение и строительное проектирование",
+        "description": "Проверенная платформа промышленного исполнения, основанная на инженерных компетенциях, крупномасштабном производстве металлоконструкций и дисциплинированном управлении проектами национальной инфраструктуры.",
         "capabilities": [
-          "Krupnomasshtabnoe izgotovlenie i montazh stalnykh konstruktsiy",
-          "Integrirovannyy inzhiniring, zakupki i upravlenie proektami",
-          "Proizvodstvennaya ploshchadka 82 000 kv. m s godovoy moshchnostyu 60 000 tonn",
-          "Promyshlennoe liderstvo, priznannoe reytingami DUNS 100 i BDi CODE"
+          "Крупномасштабное изготовление и монтаж металлоконструкций",
+          "Интегрированный инжиниринг, закупки и управление проектами",
+          "Производственная площадка 82 000 м² с годовой мощностью 60 000 тонн",
+          "Промышленное лидерство, подтверждённое рейтингами DUNS 100 и BDi CODE"
         ]
       },
       "zatout": {
-        "name": "SAMI ZATOUT",
-        "focus": "Tyazhelyy podem i promyshlennaya logistika",
-        "description": "Spetsializirovannyy tyazhelyy podem, inzhenernaya logistika i sovremennaya transportnaya tekhnika dlya slozhnoy promyshlennoy infrastruktury — polevoe ispolnenie, dopolnyayushchee strukturu upravleniya VOLTIX.",
+        "name": "Сами Затут",
+        "focus": "Тяжёлые подъёмы и промышленная логистика",
+        "description": "Специализированные тяжёлые подъёмы, инженерная логистика и современная транспортная техника для сложной промышленной инфраструктуры — исполнение на площадке, дополняющее структуру управления VOLTIX.",
         "capabilities": [
-          "Tyazhelyy podem i inzhenernye perevozki",
-          "Spetsializirovannaya tekhnika dlya promyshlennykh i infrastrukturnykh obektov",
-          "Tekhnologicheskie truboprovody, mekhanicheskie raboty i integratsiya polevoy logistiki",
-          "Operatsionnoe prevoskhodstvo, priznannoe reytingami DUNS 100 i BDi CODE"
+          "Тяжёлые подъёмы и инженерные перевозки",
+          "Специализированная техника для промышленных и инфраструктурных объектов",
+          "Технологические трубопроводы, механические работы и интеграция логистики на площадке",
+          "Операционное превосходство, подтверждённое рейтингами DUNS 100 и BDi CODE"
         ]
       }
     },
-    "principalPartner": "Osnovnoy partner"
+    "principalPartner": "Основной партнёр"
   },
   "cta": {
     "label": "07 — Контакт",
-    "title": "Zakazat\npromyshlennoe ispolnenie",
-    "subtitle": "Stalnye konstruktsii, truboprovodnye seti ili polnye mandaty EPC — otpravte brif, i nasha komanda otvetit v techenie odnogo rabochego dnya.",
-    "primary": "Otpravit brif proekta",
-    "secondary": "Skachat dossie vozmozhnostey VOLTIX",
-    "wazeNavigate": "Navigate via Waze"
+    "title": "Заказать\nпромышленное исполнение",
+    "subtitle": "Металлоконструкции, сети технологических трубопроводов или полные EPC-контракты — отправьте описание проекта, и наша команда ответит в течение одного рабочего дня.",
+    "primary": "Отправить описание проекта",
+    "secondary": "Скачать презентацию возможностей VOLTIX",
+    "wazeNavigate": "Проложить маршрут в Waze"
   },
   "footer": {
-    "brandDescription": "Mega-scale engineering contractor delivering massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure.",
+    "brandDescription": "Крупномасштабный инженерный подрядчик: изготовление крупных металлоконструкций, промышленные технологические трубопроводы высокого давления, EPC-строительство электростанций и сложная инфраструктура тяжёлой промышленности.",
     "form": {
-      "title": "Svyaz s komandoy",
-      "name": "Polnoe imya",
-      "email": "Elektronnaya pochta",
-      "mobilePhone": "Mobilny telefon",
-      "company": "Organizatsiya",
-      "message": "Brif proekta / zapros",
-      "attachment": "Prikrepit brif proekta / spetsifikatsii (PDF, DWG, ZIP)",
-      "attachmentDrop": "Peretashchite fayly syuda ili nazhmite dlya vybora (maks. 4MB)",
-      "attachmentSelected": "Fayl prikreplen",
-      "preferredTime": "Predpochtitelnoe vremya zvonka / vstrechi",
-      "meetingPlaceholder": "Vyberite vremennoe okno",
+      "title": "Связаться с командой",
+      "name": "ФИО",
+      "email": "Электронная почта",
+      "mobilePhone": "Мобильный телефон",
+      "company": "Организация",
+      "message": "Описание проекта / запрос",
+      "attachment": "Прикрепить описание проекта / спецификации (PDF, DWG, ZIP)",
+      "attachmentDrop": "Перетащите файлы сюда или нажмите для выбора (не более 4 МБ)",
+      "attachmentSelected": "Файл прикреплён",
+      "preferredTime": "Удобное время для звонка / встречи",
+      "meetingPlaceholder": "Выберите временной интервал",
       "meetingSlots": [
         "08:00 — 10:00",
         "10:00 — 12:00",
@@ -678,83 +678,83 @@
         "14:00 — 16:00",
         "16:00 — 18:00"
       ],
-      "submit": "Otpravit"
+      "submit": "Отправить"
     },
     "toast": {
-      "title": "Otpravka podtverzhdena",
-      "message": "Vash zapros zaregistrirovan. Direktor proekta otvetit v techenie 24 chasov."
+      "title": "Отправка подтверждена",
+      "message": "Ваш запрос зарегистрирован. Руководитель проекта ответит в течение 24 часов."
     },
     "columns": {
-      "headquarters": "Shtab-kvartira VOLTIX",
-      "addressLine1": "Industrial Zone 4, Plot 17-A",
-      "addressLine2": "Haifa Bay, Israel 3109001",
-      "address": "Industrial Zone 4, Plot 17-A\nHaifa Bay, Israel 3109001",
-      "commercial": "Commercial Inquiries",
-      "telLabel": "Tel",
-      "emailLabel": "Email",
-      "phoneLabel": "Phone",
+      "headquarters": "Штаб-квартира VOLTIX",
+      "addressLine1": "Промышленная зона 4, участок 17-A",
+      "addressLine2": "Хайфский залив, Израиль 3109001",
+      "address": "Промышленная зона 4, участок 17-A\nХайфский залив, Израиль 3109001",
+      "commercial": "Коммерческие запросы",
+      "telLabel": "Тел.",
+      "emailLabel": "E-mail",
+      "phoneLabel": "Телефон",
       "email": "info@voltix-global.com",
-      "navigation": "Navigatsiya",
-      "legal": "Pravovaya informatsiya",
-      "privacy": "Politika konfidentsialnosti",
-      "terms": "Usloviya ispolneniya"
+      "navigation": "Навигация",
+      "legal": "Правовая информация",
+      "privacy": "Политика конфиденциальности",
+      "terms": "Условия сотрудничества"
     },
-    "copyright": "© 2026 Voltix Website. Vse prava zashchishcheny."
+    "copyright": "© 2026 Voltix Website. Все права защищены."
   },
   "partners": {
-    "label": "Nadezhnye partnery",
-    "title": "Promyshlennaya set ispolneniya",
-    "subtitle": "Podryadchiki, proizvoditeli oborudovaniya i vladeltsy aktivov, s kotorymi my realizuem samye slozhnye proekty energetiki i infrastruktury v Izraile."
+    "label": "Надёжные партнёры",
+    "title": "Промышленная сеть исполнения",
+    "subtitle": "Подрядчики, производители оборудования и владельцы активов, с которыми мы реализуем самые сложные проекты энергетики и инфраструктуры в Израиле."
   },
   "aboutPage": {
-    "documentTitle": "O VOLTIX",
-    "backToHome": "Na glavnuyu",
-    "eyebrow": "O VOLTIX",
+    "documentTitle": "О VOLTIX",
+    "backToHome": "На главную",
+    "eyebrow": "О VOLTIX",
     "headline": [
-      "Stal, truboprovody i tyazhelyy podem",
-      "Edinaya EPC-otvetstvennost"
+      "Сталь, трубопроводы и тяжёлые подъёмы",
+      "Единая EPC-ответственность"
     ],
-    "subtitle": "Promyshlennoe ispolnenie pod klyuch — pod rukovodstvom Hamudi Najami i Rami Zatout.",
+    "subtitle": "Промышленное исполнение «под ключ» — под руководством Хамуди Наджами и Рами Затута.",
     "testimonials": {
-      "title": "Otzyvy",
-      "previous": "Predydushchiy otzyv",
-      "next": "Sleduyushchiy otzyv",
-      "item": "Otzyv {n}",
+      "title": "Отзывы",
+      "previous": "Предыдущий отзыв",
+      "next": "Следующий отзыв",
+      "item": "Отзыв {n}",
       "items": [
         {
           "id": "t1",
-          "quote": "VOLTIX vypolnila modulnuyu sborku krovli s proslezhivaemostyu svarki i distsiplinoy na ploshchadke, prevzoshedshimi vse etapy strukturnoy proverki na deystvuyushchem mega-zavode.",
-          "author": "Starshiy tekhnicheskiy inspektor",
-          "role": "Glavnyy organ strukturnoy verifikatsii"
+          "quote": "VOLTIX выполнила модульную сборку кровли с полной прослеживаемостью сварки и дисциплиной на площадке, которые позволили успешно пройти все этапы проверки конструкций на действующем мегазаводе.",
+          "author": "Старший технический инспектор",
+          "role": "Головной орган проверки конструкций"
         },
         {
           "id": "t2",
-          "quote": "Edinaya tochka otvetstvennosti ustranila riski interfeysov v slozhnom obeme remonta NPZ. Otchetnost byla prozrachnoy, a pokazateli bezopasnosti — bezuprechnymi.",
-          "author": "Vedushchiy rukovoditel infrastrukturnykh proektov",
-          "role": "Direktsiya ekspluatatsii i remonta"
+          "quote": "Единая точка ответственности устранила риски на стыках в сложном объёме ремонта НПЗ. Отчётность была прозрачной, а показатели безопасности — безупречными.",
+          "author": "Ведущий руководитель инфраструктурных проектов",
+          "role": "Дирекция эксплуатации и ремонта"
         },
         {
           "id": "t3",
-          "quote": "Ot perenosa kotla do vrezok truboprovodov na deystvuyushchem obekte — rabota byla metodichnoy, tochnoy i polnostyu sootvetstvovala nashim trebovaniyam bezopasnosti.",
-          "author": "Glavnyy inzhener-mekhanik",
-          "role": "Departament energeticheskikh aktivov"
+          "quote": "От переноса котла до врезок трубопроводов на действующем объекте — работа была методичной, точной и полностью соответствовала нашим требованиям промышленной безопасности.",
+          "author": "Главный инженер-механик",
+          "role": "Департамент энергетических активов"
         },
         {
           "id": "t4",
-          "quote": "Modulnoe izgotovlenie rezko snizilo riski montazha na ploshchadke. Inzhenernye, logisticheskie i polevye komandy rabotali kak edinoe tseloe.",
-          "author": "Direktor kapitalnykh proektov",
-          "role": "Natsionalnaya transportnaya infrastruktura"
+          "quote": "Модульное изготовление резко снизило риски монтажа на площадке. Инженерные, логистические и полевые команды работали как единое целое.",
+          "author": "Директор капитальных проектов",
+          "role": "Национальная транспортная инфраструктура"
         }
       ]
     }
   },
   "forms": {
-    "sending": "Otpravka…",
+    "sending": "Отправка…",
     "errors": {
-      "invalid": "Proverte obyazatelnye polya i poprobuyte snova.",
-      "fileTooLarge": "Fayl bolshe 4MB. Prikrepite fayl menshego razmera.",
-      "fileType": "Etot tip fayla ne podderzhivaetsya.",
-      "unavailable": "Ne udalos otpravit zayavku. Poprobuyte snova ili napishite na info@voltix-global.com."
+      "invalid": "Проверьте обязательные поля и попробуйте снова.",
+      "fileTooLarge": "Файл превышает 4 МБ. Прикрепите файл меньшего размера.",
+      "fileType": "Этот тип файла не поддерживается.",
+      "unavailable": "Не удалось отправить заявку. Попробуйте снова или напишите на info@voltix-global.com."
     }
   }
 }
