@@ -299,6 +299,34 @@ html[dir='rtl'] .home-kinetic h3 {
   letter-spacing: -0.025em;
 }
 
+/* Editorial section surfaces (03 network, 04 innovation, 05 standard) */
+.home-kinetic .vx-eyebrow {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+html[dir='rtl'] .home-kinetic .vx-eyebrow {
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.vx-net-section {
+  background-color: #f4f6f8;
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+  border-top: 1px solid #d8dfe6;
+}
+
+.vx-steel-rule {
+  background: linear-gradient(90deg, #14b8a6 0%, #64748b 60%, rgba(100, 116, 139, 0) 100%);
+}
+
+html[dir='rtl'] .vx-steel-rule {
+  background: linear-gradient(270deg, #14b8a6 0%, #64748b 60%, rgba(100, 116, 139, 0) 100%);
+}
+
 .home-section-light {
   background: #ffffff;
   color: #0f172a;

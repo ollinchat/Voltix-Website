@@ -1,58 +1,78 @@
-import { motion } from 'framer-motion';
+import { type ReactNode } from 'react';
 import { useI18n } from '../../i18n';
 import { HomeReveal } from './HomeReveal';
+import { SectionEyebrow } from './SectionEyebrow';
+import { TechText } from './TechText';
+
+const ICONS: ReactNode[] = [
+  <path key="oem" d="M13 2 4 14h7l-1 8 9-12h-7l1-8z" />,
+  <path key="steel" d="M5 4h14M5 20h14M12 4v16" />,
+  <>
+    <path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z" />
+    <path d="M9 12l2 2 4-4" />
+  </>,
+  <>
+    <path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11z" />
+    <circle cx="12" cy="10" r="2.5" />
+  </>,
+];
 
 export function ExecutionNetwork() {
   const { t } = useI18n();
-  const cards = t.homeKinetic.network.cards;
+  const section = t.homeKinetic.network;
 
   return (
     <section
       id="network"
-      className="home-section-light relative overflow-hidden py-16 md:py-20"
-      aria-label={t.homeKinetic.network.label}
+      className="vx-net-section relative py-20 md:py-28"
+      aria-label={section.label}
     >
-      <div className="pointer-events-none absolute -left-16 top-10 h-64 w-64 rounded-full bg-[#00A8E8]/8 blur-3xl" />
-      <div className="absolute inset-0 blueprint-grid opacity-25" />
-
       <div className="relative mx-auto max-w-7xl px-6 md:px-12">
         <HomeReveal>
-          <header className="mb-10 max-w-3xl md:mb-12">
-            <span className="industrial-label mb-3 block text-[#002147]">
-              {t.homeKinetic.network.label}
-            </span>
-            <h2 className="text-2xl font-extrabold tracking-tight text-[#002147] md:text-3xl lg:text-4xl">
-              {t.homeKinetic.network.title}
+          <header className="mb-12 max-w-3xl md:mb-16">
+            <SectionEyebrow label={section.label} />
+            <h2 className="text-[1.75rem] font-extrabold leading-tight text-[#0B1B33] md:text-4xl lg:text-[2.6rem]">
+              <TechText text={section.title} />
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-slate-600 md:text-lg">
-              {t.homeKinetic.network.subtitle}
+            <p className="mt-5 text-base leading-relaxed text-slate-600 md:text-lg">
+              <TechText text={section.subtitle} />
             </p>
           </header>
         </HomeReveal>
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-          {cards.map((card, index) => (
-            <HomeReveal key={card.title} delay={index * 0.05}>
-              <motion.article
-                whileHover={{ y: -6 }}
-                transition={{ type: 'spring', stiffness: 340, damping: 24 }}
-                className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_18px_40px_-28px_rgba(0,33,71,0.35)] md:p-7"
-              >
+        <HomeReveal delay={0.05}>
+          <div className="grid grid-cols-1 gap-px border border-[#D8DFE6] bg-[#D8DFE6] sm:grid-cols-2 lg:grid-cols-4">
+            {section.cards.map((card, index) => (
+              <article key={card.title} className="group relative flex flex-col bg-white p-7 md:p-8">
                 <span
-                  className="absolute inset-x-0 top-0 h-1 bg-[#00A8E8] transition-[height] duration-300 group-hover:h-1.5"
                   aria-hidden
+                  className="absolute inset-x-0 top-0 h-[2px] bg-[#0B1B33] opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                 />
-                <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#00A8E8]">
+                <span className="font-mono text-[12px] font-medium tabular-nums text-slate-400">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <h3 className="mt-4 text-lg font-extrabold tracking-tight text-[#002147]">
-                  {card.title}
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="square"
+                  strokeLinejoin="miter"
+                  className="mt-8 h-6 w-6 text-[#0B1B33]"
+                  aria-hidden
+                >
+                  {ICONS[index]}
+                </svg>
+                <h3 className="mt-5 text-lg font-bold leading-snug text-[#0B1B33]">
+                  <TechText text={card.title} />
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-slate-600">{card.description}</p>
-              </motion.article>
-            </HomeReveal>
-          ))}
-        </div>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                  <TechText text={card.description} />
+                </p>
+              </article>
+            ))}
+          </div>
+        </HomeReveal>
       </div>
     </section>
   );
