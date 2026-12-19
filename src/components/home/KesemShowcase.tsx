@@ -122,7 +122,7 @@ export function KesemShowcase() {
             <ul className="mt-5 grid grid-cols-1 gap-px border border-[#E2E8F0] bg-[#E2E8F0] sm:grid-cols-2 lg:grid-cols-3">
               {section.systems.map((system, index) => (
                 <li key={system} className="flex items-baseline gap-4 bg-white px-6 py-4">
-                  <span className="font-mono text-[12px] tabular-nums text-[#0F766E]">
+                  <span className="font-mono text-[12px] tabular-nums text-[#0284C7]">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="text-[15px] leading-snug text-slate-700">
@@ -155,13 +155,13 @@ export function KesemShowcase() {
                       <TechText text={track.description} />
                     </p>
                     <div className="mt-6">
-                      <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0F766E]">
-                        <span className="inline-flex h-1.5 w-1.5 bg-[#0F766E]" aria-hidden />
+                      <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0369A1]">
+                        <span className="inline-flex h-1.5 w-1.5 bg-[#0284C7]" aria-hidden />
                         {section.statusLabel}
                       </div>
                       <div className="relative mt-3 h-px overflow-hidden bg-[#E2E8F0]" aria-hidden>
                         <motion.span
-                          className="absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-[#0EA5E9] to-[#0F766E]"
+                          className="absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-[#0284C7] to-[#0F172A]"
                           initial={{ left: '-33%' }}
                           animate={{ left: '100%' }}
                           transition={{

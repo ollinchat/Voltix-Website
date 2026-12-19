@@ -320,11 +320,11 @@ html[dir='rtl'] .home-kinetic .vx-eyebrow {
 }
 
 .vx-steel-rule {
-  background: linear-gradient(90deg, #14b8a6 0%, #64748b 60%, rgba(100, 116, 139, 0) 100%);
+  background: linear-gradient(90deg, #0284c7 0%, #64748b 60%, rgba(100, 116, 139, 0) 100%);
 }
 
 html[dir='rtl'] .vx-steel-rule {
-  background: linear-gradient(270deg, #14b8a6 0%, #64748b 60%, rgba(100, 116, 139, 0) 100%);
+  background: linear-gradient(270deg, #0284c7 0%, #64748b 60%, rgba(100, 116, 139, 0) 100%);
 }
 
 .home-section-light {

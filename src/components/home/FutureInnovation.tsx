@@ -55,7 +55,7 @@ export function FutureInnovation() {
                     strokeWidth="1.5"
                     strokeLinecap="square"
                     strokeLinejoin="miter"
-                    className="mt-8 h-6 w-6 text-[#0F766E]"
+                    className="mt-8 h-6 w-6 text-[#0B1B33]"
                     aria-hidden
                   >
                     {ICONS[index]}
