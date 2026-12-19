@@ -1,0 +1,188 @@
+import { motion, useReducedMotion } from 'framer-motion';
+import { useEffect, useRef, useState } from 'react';
+import { useI18n } from '../../i18n';
+import { HomeReveal } from './HomeReveal';
+import { SectionEyebrow } from './SectionEyebrow';
+import { TechText } from './TechText';
+
+const KESEM_VIDEO = '/videos/kesem.mp4';
+const KESEM_LOGO = '/images/kesem-logo.webp';
+
+function KesemVideo({ label }: { label: string }) {
+  const reduceMotion = useReducedMotion();
+  const frameRef = useRef<HTMLDivElement>(null);
+  const [inView, setInView] = useState(false);
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    const node = frameRef.current;
+    if (!node) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '200px 0px' },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      ref={frameRef}
+      className="relative aspect-video overflow-hidden border border-[#1F2937] bg-[#04152b]"
+    >
+      <div
+        className={`absolute inset-0 flex items-center justify-center transition-opacity duration-700 ${
+          ready ? 'opacity-0' : 'opacity-100'
+        }`}
+        aria-hidden
+      >
+        <div className="bg-white px-5 py-3">
+          <img src={KESEM_LOGO} alt="" className="h-10 w-auto md:h-12" />
+        </div>
+      </div>
+
+      {inView && (
+        <video
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${
+            ready ? 'opacity-100' : 'opacity-0'
+          }`}
+          src={KESEM_VIDEO}
+          muted
+          loop
+          playsInline
+          autoPlay={!reduceMotion}
+          controls={Boolean(reduceMotion)}
+          preload={reduceMotion ? 'metadata' : 'auto'}
+          aria-label={label}
+          onLoadedData={() => setReady(true)}
+        />
+      )}
+    </div>
+  );
+}
+
+export function KesemShowcase() {
+  const { t } = useI18n();
+  const section = t.kesem;
+
+  return (
+    <section
+      id="kesem"
+      className="relative bg-[#0B0F14] py-20 text-white md:py-28"
+      aria-label={section.title}
+    >
+      <div className="relative mx-auto max-w-7xl px-6 md:px-12">
+        <HomeReveal>
+          <header className="mb-12 flex flex-col gap-8 md:mb-16 md:flex-row md:items-end md:justify-between">
+            <div className="max-w-3xl">
+              <SectionEyebrow label={section.label} tone="dark" />
+              <h2 className="text-[1.75rem] font-extrabold leading-tight text-white md:text-4xl lg:text-[2.6rem]">
+                <TechText text={section.title} />
+              </h2>
+              <p className="mt-5 text-base leading-relaxed text-slate-300 md:text-lg">
+                <TechText text={section.subtitle} />
+              </p>
+            </div>
+            <div className="shrink-0 self-start bg-white px-5 py-3 md:self-end">
+              <img src={KESEM_LOGO} alt={section.logoAlt} className="h-10 w-auto md:h-12" />
+            </div>
+          </header>
+        </HomeReveal>
+
+        <HomeReveal delay={0.05}>
+          <div className="grid gap-px border border-[#1F2937] bg-[#1F2937] lg:grid-cols-[1.35fr_1fr]">
+            <div className="bg-[#0B0F14] p-4 md:p-6">
+              <KesemVideo label={section.videoLabel} />
+            </div>
+            <dl className="grid grid-cols-1 gap-px bg-[#1F2937] sm:grid-cols-2 lg:grid-cols-1">
+              {section.facts.map((fact) => (
+                <div key={fact.label} className="bg-[#0B0F14] px-6 py-5">
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+                    {fact.label}
+                  </dt>
+                  <dd className="mt-1.5 text-lg font-bold leading-snug text-white">
+                    <TechText text={fact.value} />
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </HomeReveal>
+
+        <HomeReveal delay={0.08}>
+          <div className="mt-14">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">
+              {section.systemsTitle}
+            </h3>
+            <ul className="mt-5 grid grid-cols-1 gap-px border border-[#1F2937] bg-[#1F2937] sm:grid-cols-2 lg:grid-cols-3">
+              {section.systems.map((system, index) => (
+                <li key={system} className="flex items-baseline gap-4 bg-[#0B0F14] px-6 py-4">
+                  <span className="font-mono text-[12px] tabular-nums text-slate-500">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="text-[15px] leading-snug text-slate-200">
+                    <TechText text={system} />
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </HomeReveal>
+
+        <HomeReveal delay={0.1}>
+          <div className="mt-14">
+            <h3 className="text-xl font-bold text-white md:text-2xl">{section.progressTitle}</h3>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-400 md:text-[15px]">
+              {section.progressSubtitle}
+            </p>
+            <div className="relative mt-8">
+              <span aria-hidden className="vx-steel-rule absolute inset-x-0 top-0 z-10 h-px" />
+              <ol className="grid grid-cols-1 gap-px border border-[#1F2937] bg-[#1F2937] sm:grid-cols-2 lg:grid-cols-4">
+                {section.tracks.map((track, index) => (
+                  <li key={track.title} className="flex flex-col bg-[#0B0F14] p-6 md:p-7">
+                    <span className="font-mono text-[12px] tabular-nums text-slate-500">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <h4 className="mt-5 text-lg font-bold leading-snug text-white">
+                      <TechText text={track.title} />
+                    </h4>
+                    <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-400">
+                      <TechText text={track.description} />
+                    </p>
+                    <div className="mt-6">
+                      <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#10B981]">
+                        <span className="relative flex h-2 w-2" aria-hidden>
+                          <span className="absolute inline-flex h-full w-full animate-ping bg-[#10B981] opacity-60 motion-reduce:animate-none" />
+                          <span className="relative inline-flex h-2 w-2 bg-[#10B981]" />
+                        </span>
+                        {section.statusLabel}
+                      </div>
+                      <div className="relative mt-3 h-px overflow-hidden bg-[#1F2937]" aria-hidden>
+                        <motion.span
+                          className="absolute inset-y-0 w-1/3 bg-[#10B981]"
+                          initial={{ left: '-33%' }}
+                          animate={{ left: '100%' }}
+                          transition={{
+                            duration: 2.8,
+                            ease: 'linear',
+                            repeat: Infinity,
+                            delay: index * 0.35,
+                          }}
+                        />
+                      </div>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </HomeReveal>
+      </div>
+    </section>
+  );
+}

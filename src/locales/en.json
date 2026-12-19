@@ -237,6 +237,54 @@
       ]
     }
   },
+  "kesem": {
+    "label": "Flagship Project · Live Progress",
+    "title": "Kesem Power Plant — 780 MW CCGT",
+    "subtitle": "A 780 MW combined-cycle power plant at Kesem Interchange, built on Siemens H-Class technology. Owner Kesem Energy and Tier-1 EPC contractor COBRA rely on the VOLTIX JV to lead integrated site execution across every workstream.",
+    "logoAlt": "Kesem Energy logo",
+    "videoLabel": "Kesem Power Plant construction progress video",
+    "facts": [
+      { "label": "Capacity", "value": "780 MW CCGT" },
+      { "label": "Technology", "value": "Siemens H-Class" },
+      { "label": "Location", "value": "Kesem Interchange, Israel" },
+      { "label": "Owner", "value": "Kesem Energy" },
+      { "label": "Tier-1 EPC", "value": "COBRA" },
+      { "label": "Integrated Site Execution", "value": "VOLTIX JV" }
+    ],
+    "systemsTitle": "Core Systems & Scope",
+    "systems": [
+      "Gas turbine (GT)",
+      "Heat recovery steam generator (HRSG)",
+      "Steam turbine (ST)",
+      "Air-cooled condenser (ACC) and BOP",
+      "Process piping and storage tanks",
+      "Civil works and structural steel",
+      "Plant buildings",
+      "Electrical systems and I&C",
+      "Supporting utilities"
+    ],
+    "progressTitle": "Execution Progress",
+    "progressSubtitle": "Four tracks run in parallel across all workstreams, so engineering, installation, testing and startup move forward together.",
+    "statusLabel": "In progress",
+    "tracks": [
+      {
+        "title": "Engineering Coordination",
+        "description": "Multi-discipline interface management with the EPC contractor and OEM, from design reviews to field-ready work packages."
+      },
+      {
+        "title": "Erection & Installations",
+        "description": "Structural steel, heavy equipment setting, piping and electrical installation across the power island and BOP."
+      },
+      {
+        "title": "Testing",
+        "description": "Hydrostatic and pressure testing, NDT, loop checks and system-by-system verification."
+      },
+      {
+        "title": "Commissioning & Startup Support",
+        "description": "Pre-commissioning, system turnover and field support through first fire and startup."
+      }
+    ]
+  },
   "synergy": {
     "label": "02 — JV Synergy",
     "title": "Unmatched EPC Force",

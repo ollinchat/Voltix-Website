@@ -4,6 +4,7 @@ import { Footer } from '../components/layout/Footer';
 import { ScrollProgress } from '../components/home/ScrollProgress';
 import { ExecutionNetwork } from '../components/home/ExecutionNetwork';
 import { FutureInnovation } from '../components/home/FutureInnovation';
+import { KesemShowcase } from '../components/home/KesemShowcase';
 import { HeroSlider } from '../components/sections/HeroSlider';
 import { About } from '../components/sections/About';
 import { FlagshipSpotlight } from '../components/sections/FlagshipSpotlight';
@@ -29,6 +30,7 @@ export function HomePage() {
         <HeroSlider />
         <About />
         <FlagshipSpotlight />
+        <KesemShowcase />
         <ExecutionNetwork />
         <FutureInnovation />
         <AcademyPreview />

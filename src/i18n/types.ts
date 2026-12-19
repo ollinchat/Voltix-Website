@@ -78,6 +78,20 @@ export interface Translation {
       cards: Array<{ title: string; description: string }>;
     };
   };
+  kesem: {
+    label: string;
+    title: string;
+    subtitle: string;
+    logoAlt: string;
+    videoLabel: string;
+    facts: Array<{ label: string; value: string }>;
+    systemsTitle: string;
+    systems: string[];
+    progressTitle: string;
+    progressSubtitle: string;
+    statusLabel: string;
+    tracks: Array<{ title: string; description: string }>;
+  };
   synergy: {
     label: string;
     title: string;
