@@ -240,8 +240,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .partners-marquee-track,
-  .animate-marquee {
+  .partners-marquee-track {
     animation: none;
   }
 }
@@ -257,7 +256,19 @@
 
 .animate-marquee {
   display: flex;
-  animation: marquee 25s linear infinite;
+  width: max-content;
+  will-change: transform;
+  animation: marquee 38s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation-direction: reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
 }
 
 /* Home kinetic experience — scoped to .home-kinetic only */

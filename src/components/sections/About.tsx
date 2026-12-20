@@ -6,8 +6,9 @@ import { MagneticButton } from '../home/MagneticButton';
 import { CountUp } from '../ui/CountUp';
 
 export function About() {
-  const { t } = useI18n();
-  const specializationTickerItems = [...t.about.specializations, ...t.about.specializations];
+  const { t, isRtl } = useI18n();
+  // Each group must be wider than the widest viewport so the -50% loop never exposes empty space.
+  const tickerGroup = [...t.about.specializations, ...t.about.specializations, ...t.about.specializations];
   const stats = t.about.stats;
 
   return (
@@ -96,14 +97,23 @@ export function About() {
           <div className="relative mt-12 w-full overflow-hidden py-3">
             <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-[#F4F7FB] to-transparent md:w-20" />
             <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[#F4F7FB] to-transparent md:w-20" />
-            <div className="w-max animate-marquee gap-12 whitespace-nowrap">
-              {specializationTickerItems.map((item, index) => (
-                <span key={`${item}-${index}`} className="inline-flex shrink-0 items-center">
-                  <span className="text-xs font-semibold uppercase tracking-[0.1em] text-slate-600 md:text-sm">
-                    {item}
-                  </span>
-                  <span className="mx-2 font-black text-[#00A8E8]">//</span>
-                </span>
+            <div dir="ltr" className={`animate-marquee whitespace-nowrap ${isRtl ? 'animate-marquee-reverse' : ''}`}>
+              {[0, 1].map((group) => (
+                <ul key={group} aria-hidden={group === 1} className="flex shrink-0 items-center">
+                  {tickerGroup.map((item, index) => (
+                    <li key={`${item}-${index}`} className="flex shrink-0 items-center">
+                      <span
+                        dir={isRtl ? 'rtl' : 'ltr'}
+                        className="text-xs font-semibold uppercase tracking-[0.1em] text-slate-600 md:text-sm"
+                      >
+                        {item}
+                      </span>
+                      <span aria-hidden className="mx-4 font-black text-[#00A8E8] md:mx-6">
+                        //
+                      </span>
+                    </li>
+                  ))}
+                </ul>
               ))}
             </div>
           </div>
