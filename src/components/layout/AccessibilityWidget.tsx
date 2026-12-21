@@ -8,8 +8,10 @@ import {
   type AccessibilitySettings,
   type FontScaleLevel,
 } from '../../lib/accessibility';
+import { useI18n } from '../../i18n';
 
-const FONT_SCALE_LABELS = ['Small', 'Default', 'Large', 'Extra Large'] as const;
+const stateTagClass =
+  'font-mono text-[10px] uppercase tracking-wide rtl:font-sans rtl:text-xs rtl:normal-case rtl:tracking-normal';
 
 function clampFontScale(value: number): FontScaleLevel {
   if (value <= 0) return 0;
@@ -18,6 +20,8 @@ function clampFontScale(value: number): FontScaleLevel {
 }
 
 export function AccessibilityWidget() {
+  const { t, isRtl } = useI18n();
+  const a11y = t.accessibility;
   const [panelOpen, setPanelOpen] = useState(false);
   const [settings, setSettings] = useState<AccessibilitySettings>(DEFAULT_ACCESSIBILITY_SETTINGS);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -134,13 +138,14 @@ export function AccessibilityWidget() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.2 }}
-            className="mb-3 w-64 border border-slate-200 bg-white p-4 shadow-2xl"
+            dir={isRtl ? 'rtl' : 'ltr'}
+            className="mb-3 w-64 border border-slate-200 bg-white p-4 text-start shadow-2xl"
             role="dialog"
             aria-modal="true"
-            aria-label="Accessibility options"
+            aria-label={a11y.title}
           >
-            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-widest text-[#0A2540]">
-              Accessibility Options
+            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-widest text-[#0A2540] rtl:font-sans rtl:text-sm rtl:normal-case rtl:tracking-normal">
+              {a11y.title}
             </p>
 
             <div className="space-y-2">
@@ -148,39 +153,37 @@ export function AccessibilityWidget() {
                 type="button"
                 onClick={toggleHighContrast}
                 aria-pressed={settings.highContrast}
-                className={`focus-ring flex w-full items-center justify-between border px-3 py-2.5 text-left text-sm font-medium transition-colors ${
+                className={`focus-ring flex w-full items-center justify-between border px-3 py-2.5 text-start text-sm font-medium transition-colors ${
                   settings.highContrast
                     ? 'border-amber-500 bg-black text-amber-300'
                     : 'border-slate-200 bg-slate-50 text-slate-800 hover:bg-slate-100'
                 }`}
               >
-                <span>High Contrast Mode</span>
-                <span className="font-mono text-[10px] uppercase tracking-wide">
-                  {settings.highContrast ? 'On' : 'Off'}
-                </span>
+                <span>{a11y.highContrast}</span>
+                <span className={stateTagClass}>{settings.highContrast ? a11y.on : a11y.off}</span>
               </button>
 
               <div className="border border-slate-200 bg-slate-50 px-3 py-2.5">
-                <p className="mb-2 text-sm font-medium text-slate-800">Font Size</p>
+                <p className="mb-2 text-sm font-medium text-slate-800">{a11y.fontSize}</p>
                 <div className="flex items-center justify-between gap-2">
                   <button
                     type="button"
                     onClick={decreaseFontSize}
                     disabled={settings.fontScale === 0}
                     className="focus-ring flex h-9 w-9 items-center justify-center border border-slate-300 bg-white text-lg font-bold text-[#0A2540] transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40"
-                    aria-label="Decrease font size"
+                    aria-label={a11y.decreaseFont}
                   >
                     -
                   </button>
-                  <span className="font-mono text-[10px] uppercase tracking-wide text-slate-600">
-                    {FONT_SCALE_LABELS[settings.fontScale]}
+                  <span className={`${stateTagClass} text-slate-600`} aria-live="polite">
+                    {a11y.fontScale[settings.fontScale]}
                   </span>
                   <button
                     type="button"
                     onClick={increaseFontSize}
                     disabled={settings.fontScale === 3}
                     className="focus-ring flex h-9 w-9 items-center justify-center border border-slate-300 bg-white text-lg font-bold text-[#0A2540] transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40"
-                    aria-label="Increase font size"
+                    aria-label={a11y.increaseFont}
                   >
                     +
                   </button>
@@ -191,16 +194,14 @@ export function AccessibilityWidget() {
                 type="button"
                 onClick={toggleHighlightLinks}
                 aria-pressed={settings.highlightLinks}
-                className={`focus-ring flex w-full items-center justify-between border px-3 py-2.5 text-left text-sm font-medium transition-colors ${
+                className={`focus-ring flex w-full items-center justify-between border px-3 py-2.5 text-start text-sm font-medium transition-colors ${
                   settings.highlightLinks
                     ? 'border-lime-500 bg-slate-900 text-lime-300'
                     : 'border-slate-200 bg-slate-50 text-slate-800 hover:bg-slate-100'
                 }`}
               >
-                <span>Highlight Links</span>
-                <span className="font-mono text-[10px] uppercase tracking-wide">
-                  {settings.highlightLinks ? 'On' : 'Off'}
-                </span>
+                <span>{a11y.highlightLinks}</span>
+                <span className={stateTagClass}>{settings.highlightLinks ? a11y.on : a11y.off}</span>
               </button>
 
               <button
@@ -208,7 +209,7 @@ export function AccessibilityWidget() {
                 onClick={handleReset}
                 className="focus-ring w-full border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-[#0A2540] transition hover:bg-slate-100"
               >
-                Reset Settings
+                {a11y.reset}
               </button>
             </div>
           </motion.div>
@@ -222,7 +223,7 @@ export function AccessibilityWidget() {
         className={`floating-action-button focus-ring flex h-14 w-14 cursor-pointer items-center justify-center rounded-full bg-[#0A2540] shadow-xl transition-all duration-200 hover:bg-[#1E293B] ${
           panelOpen || hasActiveSettings ? 'ring-2 ring-white ring-offset-2 ring-offset-[#0A2540]' : ''
         }`}
-        aria-label={panelOpen ? 'Close accessibility options' : 'Open accessibility options'}
+        aria-label={panelOpen ? a11y.close : a11y.open}
         aria-expanded={panelOpen}
         aria-haspopup="dialog"
       >

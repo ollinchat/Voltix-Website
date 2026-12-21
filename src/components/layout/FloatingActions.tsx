@@ -1,3 +1,4 @@
+import { useI18n } from '../../i18n';
 import { AccessibilityWidget } from './AccessibilityWidget';
 
 const PHONE_HREF = 'tel:+972522353172';
@@ -35,12 +36,14 @@ function WhatsAppIcon() {
 }
 
 export function FloatingActions() {
+  const { t } = useI18n();
+
   return (
     <aside
       className="pointer-events-none fixed bottom-6 end-6 z-50 flex flex-col gap-3"
-      aria-label="Quick actions"
+      aria-label={t.accessibility.quickActions}
     >
-      <a href={PHONE_HREF} className={brandButtonClass} aria-label="Call Voltix">
+      <a href={PHONE_HREF} className={brandButtonClass} aria-label={t.accessibility.call}>
         <span className="flex h-6 w-6 items-center justify-center">
           <PhoneIcon />
         </span>
@@ -51,7 +54,7 @@ export function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         className={brandButtonClass}
-        aria-label="Chat on WhatsApp"
+        aria-label={t.accessibility.whatsapp}
       >
         <span className="flex h-6 w-6 items-center justify-center">
           <WhatsAppIcon />

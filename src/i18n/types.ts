@@ -353,4 +353,21 @@ export interface Translation {
       unavailable: string;
     };
   };
+  accessibility: {
+    title: string;
+    open: string;
+    close: string;
+    highContrast: string;
+    fontSize: string;
+    fontScale: string[];
+    decreaseFont: string;
+    increaseFont: string;
+    highlightLinks: string;
+    reset: string;
+    on: string;
+    off: string;
+    quickActions: string;
+    call: string;
+    whatsapp: string;
+  };
 }
