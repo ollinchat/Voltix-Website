@@ -10,13 +10,56 @@ import {
 } from '../../lib/accessibility';
 import { useI18n } from '../../i18n';
 
+const ACCESSIBILITY_STATEMENT_HREF = '/legal#accessibility';
+
+const FOCUSABLE_SELECTOR = 'button:not([disabled]), a[href]';
+
+const panelFocus =
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] focus-visible:ring-offset-2 focus-visible:ring-offset-white';
+
 const stateTagClass =
   'font-mono text-[10px] uppercase tracking-wide rtl:font-sans rtl:text-xs rtl:normal-case rtl:tracking-normal';
+
+const stepButtonClass = `${panelFocus} flex h-9 w-9 items-center justify-center border border-slate-300 bg-white text-lg font-bold text-[#0A2540] transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40`;
+
+type ToggleKey = 'highContrast' | 'highlightLinks' | 'reduceMotion' | 'readableSpacing';
 
 function clampFontScale(value: number): FontScaleLevel {
   if (value <= 0) return 0;
   if (value >= 3) return 3;
   return value as FontScaleLevel;
+}
+
+function ToggleRow({
+  label,
+  active,
+  onLabel,
+  offLabel,
+  onToggle,
+}: {
+  label: string;
+  active: boolean;
+  onLabel: string;
+  offLabel: string;
+  onToggle: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-pressed={active}
+      className={`${panelFocus} flex w-full items-center justify-between gap-3 border px-3 py-2.5 text-start text-sm font-medium transition-colors ${
+        active
+          ? 'border-[#0B1B33] bg-[#0B1B33] text-white'
+          : 'border-slate-200 bg-slate-50 text-slate-800 hover:bg-slate-100'
+      }`}
+    >
+      <span>{label}</span>
+      <span className={`${stateTagClass} shrink-0 ${active ? 'text-sky-300' : 'text-slate-500'}`}>
+        {active ? onLabel : offLabel}
+      </span>
+    </button>
+  );
 }
 
 export function AccessibilityWidget() {
@@ -42,8 +85,7 @@ export function AccessibilityWidget() {
     if (!panelOpen) return;
 
     const focusFirstControl = () => {
-      const firstButton = panelRef.current?.querySelector<HTMLButtonElement>('button');
-      firstButton?.focus();
+      panelRef.current?.querySelector<HTMLElement>(FOCUSABLE_SELECTOR)?.focus();
     };
 
     const focusFrame = window.requestAnimationFrame(focusFirstControl);
@@ -63,13 +105,11 @@ export function AccessibilityWidget() {
 
       if (event.key !== 'Tab' || !panelRef.current) return;
 
-      const focusableButtons = Array.from(
-        panelRef.current.querySelectorAll<HTMLButtonElement>('button:not([disabled])'),
-      );
-      if (focusableButtons.length === 0) return;
+      const focusable = Array.from(panelRef.current.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR));
+      if (focusable.length === 0) return;
 
-      const first = focusableButtons[0];
-      const last = focusableButtons[focusableButtons.length - 1];
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
       const active = document.activeElement;
 
       if (event.shiftKey && active === first) {
@@ -90,30 +130,12 @@ export function AccessibilityWidget() {
     };
   }, [panelOpen]);
 
-  const togglePanel = () => {
-    setPanelOpen((open) => !open);
+  const toggle = (key: ToggleKey) => {
+    commitSettings({ ...settings, [key]: !settings[key] });
   };
 
-  const toggleHighContrast = () => {
-    commitSettings({ ...settings, highContrast: !settings.highContrast });
-  };
-
-  const increaseFontSize = () => {
-    commitSettings({
-      ...settings,
-      fontScale: clampFontScale(settings.fontScale + 1),
-    });
-  };
-
-  const decreaseFontSize = () => {
-    commitSettings({
-      ...settings,
-      fontScale: clampFontScale(settings.fontScale - 1),
-    });
-  };
-
-  const toggleHighlightLinks = () => {
-    commitSettings({ ...settings, highlightLinks: !settings.highlightLinks });
+  const stepFontSize = (delta: number) => {
+    commitSettings({ ...settings, fontScale: clampFontScale(settings.fontScale + delta) });
   };
 
   const handleReset = () => {
@@ -126,7 +148,16 @@ export function AccessibilityWidget() {
   const hasActiveSettings =
     settings.highContrast ||
     settings.highlightLinks ||
+    settings.reduceMotion ||
+    settings.readableSpacing ||
     settings.fontScale !== DEFAULT_ACCESSIBILITY_SETTINGS.fontScale;
+
+  const toggles: Array<{ key: ToggleKey; label: string }> = [
+    { key: 'highContrast', label: a11y.highContrast },
+    { key: 'highlightLinks', label: a11y.highlightLinks },
+    { key: 'reduceMotion', label: a11y.reduceMotion },
+    { key: 'readableSpacing', label: a11y.readableSpacing },
+  ];
 
   return (
     <div className="pointer-events-auto relative flex flex-col items-end">
@@ -139,7 +170,7 @@ export function AccessibilityWidget() {
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.2 }}
             dir={isRtl ? 'rtl' : 'ltr'}
-            className="mb-3 w-64 border border-slate-200 bg-white p-4 text-start shadow-2xl"
+            className="mb-3 w-72 border border-slate-200 bg-white p-4 text-start shadow-2xl"
             role="dialog"
             aria-modal="true"
             aria-label={a11y.title}
@@ -149,40 +180,26 @@ export function AccessibilityWidget() {
             </p>
 
             <div className="space-y-2">
-              <button
-                type="button"
-                onClick={toggleHighContrast}
-                aria-pressed={settings.highContrast}
-                className={`focus-ring flex w-full items-center justify-between border px-3 py-2.5 text-start text-sm font-medium transition-colors ${
-                  settings.highContrast
-                    ? 'border-amber-500 bg-black text-amber-300'
-                    : 'border-slate-200 bg-slate-50 text-slate-800 hover:bg-slate-100'
-                }`}
-              >
-                <span>{a11y.highContrast}</span>
-                <span className={stateTagClass}>{settings.highContrast ? a11y.on : a11y.off}</span>
-              </button>
-
               <div className="border border-slate-200 bg-slate-50 px-3 py-2.5">
                 <p className="mb-2 text-sm font-medium text-slate-800">{a11y.fontSize}</p>
                 <div className="flex items-center justify-between gap-2">
                   <button
                     type="button"
-                    onClick={decreaseFontSize}
+                    onClick={() => stepFontSize(-1)}
                     disabled={settings.fontScale === 0}
-                    className="focus-ring flex h-9 w-9 items-center justify-center border border-slate-300 bg-white text-lg font-bold text-[#0A2540] transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40"
+                    className={stepButtonClass}
                     aria-label={a11y.decreaseFont}
                   >
-                    -
+                    −
                   </button>
                   <span className={`${stateTagClass} text-slate-600`} aria-live="polite">
                     {a11y.fontScale[settings.fontScale]}
                   </span>
                   <button
                     type="button"
-                    onClick={increaseFontSize}
+                    onClick={() => stepFontSize(1)}
                     disabled={settings.fontScale === 3}
-                    className="focus-ring flex h-9 w-9 items-center justify-center border border-slate-300 bg-white text-lg font-bold text-[#0A2540] transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40"
+                    className={stepButtonClass}
                     aria-label={a11y.increaseFont}
                   >
                     +
@@ -190,27 +207,35 @@ export function AccessibilityWidget() {
                 </div>
               </div>
 
-              <button
-                type="button"
-                onClick={toggleHighlightLinks}
-                aria-pressed={settings.highlightLinks}
-                className={`focus-ring flex w-full items-center justify-between border px-3 py-2.5 text-start text-sm font-medium transition-colors ${
-                  settings.highlightLinks
-                    ? 'border-lime-500 bg-slate-900 text-lime-300'
-                    : 'border-slate-200 bg-slate-50 text-slate-800 hover:bg-slate-100'
-                }`}
-              >
-                <span>{a11y.highlightLinks}</span>
-                <span className={stateTagClass}>{settings.highlightLinks ? a11y.on : a11y.off}</span>
-              </button>
+              {toggles.map(({ key, label }) => (
+                <ToggleRow
+                  key={key}
+                  label={label}
+                  active={settings[key]}
+                  onLabel={a11y.on}
+                  offLabel={a11y.off}
+                  onToggle={() => toggle(key)}
+                />
+              ))}
 
               <button
                 type="button"
                 onClick={handleReset}
-                className="focus-ring w-full border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-[#0A2540] transition hover:bg-slate-100"
+                className={`${panelFocus} w-full border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-[#0A2540] transition hover:bg-slate-100`}
               >
                 {a11y.reset}
               </button>
+            </div>
+
+            <div className="mt-3 border-t border-slate-200 pt-3">
+              <a
+                href={ACCESSIBILITY_STATEMENT_HREF}
+                onClick={() => setPanelOpen(false)}
+                className={`${panelFocus} inline-flex items-center gap-1.5 text-xs font-medium text-[#0369A1] underline-offset-4 hover:underline`}
+              >
+                {a11y.statement}
+                <span aria-hidden="true">{isRtl ? '←' : '→'}</span>
+              </a>
             </div>
           </motion.div>
         )}
@@ -219,7 +244,7 @@ export function AccessibilityWidget() {
       <button
         ref={triggerRef}
         type="button"
-        onClick={togglePanel}
+        onClick={() => setPanelOpen((open) => !open)}
         className={`floating-action-button focus-ring flex h-14 w-14 cursor-pointer items-center justify-center rounded-full bg-[#0A2540] shadow-xl transition-all duration-200 hover:bg-[#1E293B] ${
           panelOpen || hasActiveSettings ? 'ring-2 ring-white ring-offset-2 ring-offset-[#0A2540]' : ''
         }`}

@@ -1,6 +1,7 @@
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { heroPosters, heroVideos } from '../../data/videos';
+import { useMotionPaused } from '../../hooks/useMotionPaused';
 import { useI18n } from '../../i18n';
 import { MagneticButton } from '../home/MagneticButton';
 import { TechText } from '../home/TechText';
@@ -48,6 +49,7 @@ export function HeroSlider() {
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState(1);
   const [videoProgress, setVideoProgress] = useState(0);
+  const motionPaused = useMotionPaused();
   const sectionRef = useRef<HTMLElement | null>(null);
 
   const slides = useMemo(
@@ -89,14 +91,15 @@ export function HeroSlider() {
   }, []);
 
   const handleVideoEnded = useCallback(() => {
-    next();
-  }, [next]);
+    if (!motionPaused) next();
+  }, [motionPaused, next]);
 
   useEffect(() => {
+    if (motionPaused) return;
     // Advance on a timer as a reliable fallback; video `ended` also advances when loop is off.
     const timer = setInterval(next, SLIDE_DURATION);
     return () => clearInterval(timer);
-  }, [current, next]);
+  }, [current, next, motionPaused]);
 
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });

@@ -703,19 +703,22 @@
   },
   "accessibility": {
     "title": "Accessibility Options",
-    "open": "Open accessibility options",
-    "close": "Close accessibility options",
+    "open": "Open accessibility menu",
+    "close": "Close accessibility menu",
     "highContrast": "High Contrast",
     "fontSize": "Font Size",
-    "fontScale": ["Small", "Default", "Large", "Extra Large"],
-    "decreaseFont": "Decrease font size",
-    "increaseFont": "Increase font size",
+    "fontScale": ["Small", "Normal", "Large", "Extra Large"],
+    "decreaseFont": "Decrease text size",
+    "increaseFont": "Increase text size",
     "highlightLinks": "Highlight Links",
+    "reduceMotion": "Reduce Motion",
+    "readableSpacing": "Readable Spacing",
+    "statement": "Accessibility Statement",
     "reset": "Reset Settings",
     "on": "On",
     "off": "Off",
-    "quickActions": "Quick actions",
+    "quickActions": "Quick contact actions",
     "call": "Call VOLTIX",
-    "whatsapp": "Chat on WhatsApp"
+    "whatsapp": "Message VOLTIX on WhatsApp"
   }
 }

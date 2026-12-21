@@ -363,6 +363,9 @@ export interface Translation {
     decreaseFont: string;
     increaseFont: string;
     highlightLinks: string;
+    reduceMotion: string;
+    readableSpacing: string;
+    statement: string;
     reset: string;
     on: string;
     off: string;

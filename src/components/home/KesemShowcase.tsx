@@ -1,5 +1,6 @@
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
+import { useMotionPaused } from '../../hooks/useMotionPaused';
 import { useI18n } from '../../i18n';
 import { HomeReveal } from './HomeReveal';
 import { SectionEyebrow } from './SectionEyebrow';
@@ -9,10 +10,21 @@ const KESEM_VIDEO = '/videos/kesem.mp4';
 const KESEM_LOGO = '/images/kesem-logo.webp';
 
 function KesemVideo({ label }: { label: string }) {
-  const reduceMotion = useReducedMotion();
+  const reduceMotion = useMotionPaused();
   const frameRef = useRef<HTMLDivElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
   const [inView, setInView] = useState(false);
   const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (reduceMotion) {
+      video.pause();
+    } else {
+      video.play().catch(() => {});
+    }
+  }, [reduceMotion, inView]);
 
   useEffect(() => {
     const node = frameRef.current;
@@ -48,6 +60,7 @@ function KesemVideo({ label }: { label: string }) {
 
       {inView && (
         <video
+          ref={videoRef}
           className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${
             ready ? 'opacity-100' : 'opacity-0'
           }`}

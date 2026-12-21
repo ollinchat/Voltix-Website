@@ -176,5 +176,28 @@ export const legalEn: LegalDocument = {
         },
       ],
     },
+    {
+      id: 'accessibility',
+      number: '06',
+      title: 'Accessibility Statement',
+      paragraphs: [
+        'VOLTIX is committed to making this website usable by everyone, including people with disabilities. We work toward the guidance of Israeli Standard IS 5568 and the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA.',
+        'This statement was last updated in December 2026.',
+      ],
+      clauses: [
+        {
+          label: '6.1 Accessibility Features',
+          text: 'The accessibility menu, available in the corner of every page, offers high contrast, adjustable text size, link highlighting, reduced motion (pausing carousels, scrolling tickers, and decorative animation), and readable line spacing. Your choices are saved in this browser until you reset them. The site also supports keyboard navigation with visible focus indicators, right-to-left layouts for Hebrew and Arabic, and your operating system\'s reduced-motion preference.',
+        },
+        {
+          label: '6.2 Known Limitations',
+          text: 'Some third-party content, such as the embedded map and video players, is provided by external services and may not fully meet these guidelines. We continue to review and improve the site.',
+        },
+        {
+          label: '6.3 Contact Us',
+          text: 'If you encounter an accessibility barrier or need information in an alternative format, contact us at info@voltix-global.com or +972 52-235-3172. Please describe the page and the issue, and we will respond as soon as possible.',
+        },
+      ],
+    },
   ],
 };

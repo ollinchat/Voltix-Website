@@ -19,6 +19,19 @@ export function LegalPage() {
   const activeId = useLegalScrollSpy(sectionIds);
 
   useEffect(() => {
+    const timer = window.setTimeout(() => {
+      const hash = window.location.hash.replace('#', '');
+      const target = hash ? document.getElementById(hash) : null;
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        window.scrollTo(0, 0);
+      }
+    }, 150);
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
     window.document.title = `${legalDoc.meta.pageTitle} — VOLTIX`;
     return () => {
       window.document.title = 'VOLTIX — Industrial EPC Joint Venture';

@@ -1,4 +1,5 @@
 export const A11Y_STORAGE_KEY = 'voltix-a11y-settings';
+export const A11Y_CHANGE_EVENT = 'voltix:a11y-change';
 
 export type FontScaleLevel = 0 | 1 | 2 | 3;
 
@@ -6,12 +7,16 @@ export interface AccessibilitySettings {
   highContrast: boolean;
   fontScale: FontScaleLevel;
   highlightLinks: boolean;
+  reduceMotion: boolean;
+  readableSpacing: boolean;
 }
 
 export const DEFAULT_ACCESSIBILITY_SETTINGS: AccessibilitySettings = {
   highContrast: false,
   fontScale: 1,
   highlightLinks: false,
+  reduceMotion: false,
+  readableSpacing: false,
 };
 
 const FONT_SCALE_CLASSES = [
@@ -35,6 +40,8 @@ export function readAccessibilitySettings(): AccessibilitySettings {
       highContrast: Boolean(parsed.highContrast),
       fontScale,
       highlightLinks: Boolean(parsed.highlightLinks),
+      reduceMotion: Boolean(parsed.reduceMotion),
+      readableSpacing: Boolean(parsed.readableSpacing),
     };
   } catch {
     return DEFAULT_ACCESSIBILITY_SETTINGS;
@@ -46,12 +53,20 @@ export function applyAccessibilitySettings(settings: AccessibilitySettings) {
 
   root.classList.toggle('high-contrast', settings.highContrast);
   root.classList.toggle('highlight-links', settings.highlightLinks);
+  root.classList.toggle('a11y-reduce-motion', settings.reduceMotion);
+  root.classList.toggle('a11y-readable', settings.readableSpacing);
 
   FONT_SCALE_CLASSES.forEach((className, index) => {
     root.classList.toggle(className, index === settings.fontScale);
   });
 
-  localStorage.setItem(A11Y_STORAGE_KEY, JSON.stringify(settings));
+  try {
+    localStorage.setItem(A11Y_STORAGE_KEY, JSON.stringify(settings));
+  } catch {
+    // Storage can be unavailable (private mode); settings still apply for this session.
+  }
+
+  window.dispatchEvent(new Event(A11Y_CHANGE_EVENT));
 }
 
 export function resetAccessibilitySettings() {

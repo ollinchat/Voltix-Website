@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
+import { useMotionPaused } from '../../hooks/useMotionPaused';
 import { useI18n } from '../../i18n';
 import { navigate } from '../../lib/navigation';
 import { HomeReveal } from '../home/HomeReveal';
@@ -18,13 +19,15 @@ export function FlagshipSpotlight() {
   const { t } = useI18n();
   const [activeImage, setActiveImage] = useState(0);
   const specs = t.flagship.specs;
+  const motionPaused = useMotionPaused();
 
   useEffect(() => {
+    if (motionPaused) return;
     const timer = setInterval(() => {
       setActiveImage((prev) => (prev + 1) % GALLERY.length);
     }, SLIDE_MS);
     return () => clearInterval(timer);
-  }, [activeImage]);
+  }, [activeImage, motionPaused]);
 
   return (
     <section id="flagship" className="home-section-obsidian relative overflow-hidden py-20 text-white md:py-28">

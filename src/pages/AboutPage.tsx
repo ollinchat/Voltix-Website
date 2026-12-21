@@ -8,6 +8,7 @@ import { Projects } from '../components/sections/Projects';
 import { Synergy } from '../components/sections/Synergy';
 import { TrustedPartnersMarquee } from '../components/sections/TrustedPartnersMarquee';
 import { heroPosters, heroVideos } from '../data/videos';
+import { useMotionPaused } from '../hooks/useMotionPaused';
 import { useI18n } from '../i18n';
 import type { Locale } from '../i18n/types';
 import { navigate, subscribeToPath } from '../lib/navigation';
@@ -36,6 +37,7 @@ export function AboutPage() {
   const testimonials = copy.testimonials.items;
   const [openQuote, closeQuote] = QUOTE_MARKS[locale];
   const [slide, setSlide] = useState(0);
+  const motionPaused = useMotionPaused();
 
   useEffect(() => {
     window.document.title = copy.documentTitle;
@@ -60,11 +62,12 @@ export function AboutPage() {
   }, []);
 
   useEffect(() => {
+    if (motionPaused) return;
     const timer = window.setInterval(() => {
       setSlide((prev) => (prev + 1) % testimonials.length);
     }, 7000);
     return () => window.clearInterval(timer);
-  }, [testimonials.length]);
+  }, [testimonials.length, motionPaused]);
 
   const activeTestimonial = testimonials[slide % testimonials.length];
 

@@ -799,19 +799,22 @@
   },
   "accessibility": {
     "title": "אפשרויות נגישות",
-    "open": "פתיחת אפשרויות נגישות",
-    "close": "סגירת אפשרויות נגישות",
+    "open": "פתיחת תפריט נגישות",
+    "close": "סגירת תפריט נגישות",
     "highContrast": "ניגודיות גבוהה",
     "fontSize": "גודל גופן",
-    "fontScale": ["קטן", "ברירת מחדל", "גדול", "גדול מאוד"],
-    "decreaseFont": "הקטנת גודל הגופן",
-    "increaseFont": "הגדלת גודל הגופן",
+    "fontScale": ["קטן", "רגיל", "גדול", "גדול מאוד"],
+    "decreaseFont": "הקטנת גודל הטקסט",
+    "increaseFont": "הגדלת גודל הטקסט",
     "highlightLinks": "הדגשת קישורים",
+    "reduceMotion": "הפחתת תנועה",
+    "readableSpacing": "ריווח קריא",
+    "statement": "הצהרת נגישות",
     "reset": "איפוס הגדרות",
     "on": "פעיל",
     "off": "כבוי",
-    "quickActions": "פעולות מהירות",
+    "quickActions": "פעולות יצירת קשר מהירות",
     "call": "התקשרו ל-VOLTIX",
-    "whatsapp": "שיחה בוואטסאפ"
+    "whatsapp": "שלחו הודעת וואטסאפ ל-VOLTIX"
   }
 }

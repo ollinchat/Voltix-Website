@@ -1,4 +1,6 @@
+import { MotionConfig } from 'framer-motion';
 import { useEffect } from 'react';
+import { useMotionPaused } from './hooks/useMotionPaused';
 import { usePathname } from './hooks/usePathname';
 import { SiteMetadata } from './components/layout/SiteMetadata';
 import { getProjectIdFromPath, navigate, normalizePath } from './lib/navigation';
@@ -48,6 +50,7 @@ function AppRoutes({ pathname }: { pathname: string }) {
 
 export default function App() {
   const pathname = usePathname();
+  const motionPaused = useMotionPaused();
 
   useEffect(() => {
     const onDocumentClick = (event: MouseEvent) => {
@@ -73,10 +76,10 @@ export default function App() {
   }, []);
 
   return (
-    <>
+    <MotionConfig reducedMotion={motionPaused ? 'always' : 'user'}>
       <SiteMetadata />
       <AppRoutes pathname={normalizePath(pathname)} />
       <FloatingActions />
-    </>
+    </MotionConfig>
   );
 }
