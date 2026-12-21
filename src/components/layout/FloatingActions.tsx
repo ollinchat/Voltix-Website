@@ -1,7 +1,7 @@
 import { AccessibilityWidget } from './AccessibilityWidget';
 
-const PHONE_HREF = 'tel:04-XXXXXXX';
-const WHATSAPP_HREF = 'https://wa.me/XXXXXXXXX';
+const PHONE_HREF = 'tel:+972522353172';
+const WHATSAPP_HREF = 'https://wa.me/972522353172';
 
 const brandButtonClass =
   'floating-action-button focus-ring pointer-events-auto flex h-14 w-14 items-center justify-center bg-[#1E293B] text-white shadow-lg transition-all duration-300 hover:scale-110 hover:bg-[#152238] hover:shadow-xl';

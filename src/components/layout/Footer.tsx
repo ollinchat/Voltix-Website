@@ -58,6 +58,18 @@ export function Footer() {
                   {t.footer.columns.email}
                 </a>
               </li>
+              <li>
+                <span className="text-xs font-medium uppercase tracking-wide text-slate-500">
+                  {t.footer.columns.phoneLabel}:{' '}
+                </span>
+                <a
+                  href="tel:+972522353172"
+                  dir="ltr"
+                  className="inline-block transition-colors hover:text-[#1a2d4a]"
+                >
+                  +972 52-235-3172
+                </a>
+              </li>
             </ul>
           </div>
 
