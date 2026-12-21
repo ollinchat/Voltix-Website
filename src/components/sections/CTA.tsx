@@ -53,6 +53,7 @@ export function CTA() {
   const [form, setForm] = useState<ContactFormState>(emptyForm);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState<SubmitError | null>(null);
+  const [sent, setSent] = useState(false);
 
   const setFile = (file: File | null) => {
     const fileError = validateAttachment(file, ACCEPTED_EXTENSIONS);
@@ -98,6 +99,7 @@ export function CTA() {
 
     setSending(true);
     setError(null);
+    setSent(false);
     const submitError = await submitForm('contact', data);
     setSending(false);
     if (submitError) {
@@ -107,6 +109,7 @@ export function CTA() {
 
     setForm(emptyForm());
     if (fileInputRef.current) fileInputRef.current.value = '';
+    setSent(true);
     setToastVisible(true);
   };
 
@@ -280,10 +283,19 @@ export function CTA() {
                     </div>
 
                     {error ? (
-                      <p role="alert" className="text-sm text-red-700">
+                      <p role="alert" className="border-s-2 border-red-600 bg-red-50 px-4 py-3 text-sm text-red-700">
                         {t.forms.errors[error]}
                       </p>
                     ) : null}
+
+                    <div role="status" aria-live="polite">
+                      {sent ? (
+                        <div className="border-s-2 border-[#0284C7] bg-sky-50 px-4 py-3 text-sm text-[#0B1B33]">
+                          <p className="font-semibold">{t.footer.toast.title}</p>
+                          <p className="mt-1 text-slate-600">{t.footer.toast.message}</p>
+                        </div>
+                      ) : null}
+                    </div>
 
                     <MagneticButton
                       type="submit"
@@ -292,7 +304,15 @@ export function CTA() {
                       className="group relative w-full overflow-hidden rounded-xl bg-[#1a2d4a] px-6 py-4 text-xs font-semibold uppercase tracking-[0.14em] text-white disabled:cursor-wait disabled:opacity-70"
                     >
                       <span className="absolute inset-0 origin-left scale-x-0 bg-[#00A8E8] transition-transform duration-500 group-hover:scale-x-100" />
-                      <span className="relative z-10">{sending ? t.forms.sending : t.footer.form.submit}</span>
+                      <span className="relative z-10 inline-flex items-center justify-center gap-2">
+                        {sending ? (
+                          <svg className="h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden>
+                            <circle cx="12" cy="12" r="9" stroke="currentColor" strokeOpacity="0.3" strokeWidth="3" />
+                            <path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
+                          </svg>
+                        ) : null}
+                        {sending ? t.forms.sending : t.footer.form.submit}
+                      </span>
                     </MagneticButton>
                   </form>
                 </div>
