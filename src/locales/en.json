@@ -630,9 +630,9 @@
     },
     "columns": {
       "headquarters": "Headquarters",
-      "addressLine1": "Industrial Zone 4, Plot 17-A",
-      "addressLine2": "Haifa Bay, Israel 3109001",
-      "address": "Industrial Zone 4, Plot 17-A\nHaifa Bay, Israel 3109001",
+      "addressLine1": "Kesem Site, Israel",
+      "addressLine2": "32.116661, 34.945854",
+      "address": "Kesem Site, Israel\n32.116661, 34.945854",
       "commercial": "Commercial Inquiries",
       "telLabel": "Tel",
       "emailLabel": "Email",

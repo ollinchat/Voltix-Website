@@ -73,7 +73,11 @@ export function AboutPage() {
       <Header />
 
       <main className="bg-white">
-        <section className="relative flex min-h-[75vh] flex-col justify-center overflow-hidden bg-slate-950 md:min-h-screen">
+        <section
+          className="relative flex min-h-[75vh] flex-col overflow-hidden bg-slate-950 md:min-h-screen"
+          dir={isRtl ? 'rtl' : 'ltr'}
+          lang={locale}
+        >
           <div className="absolute inset-0">
             <HeroVideoBackground
               src={heroVideos[0]}
@@ -84,15 +88,21 @@ export function AboutPage() {
             <div className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/85 via-slate-900/65 to-transparent rtl:bg-gradient-to-l" />
           </div>
 
-          <div className="relative z-20 section-padding pb-16 pt-32" dir={isRtl ? 'rtl' : 'ltr'} lang={locale}>
-            <div className="mx-auto max-w-5xl">
+          <div className="relative z-20 px-6 pt-28 md:px-12 md:pt-32 lg:px-20">
+            <div className="mx-auto flex max-w-5xl justify-start">
               <button
                 type="button"
                 onClick={() => navigate('/')}
-                className="mb-10 font-mono text-[10px] uppercase tracking-widest text-white/60 transition-colors hover:text-white rtl:font-sans rtl:text-xs rtl:tracking-normal"
+                className="focus-ring inline-flex items-center gap-2 rounded-full border border-white/20 bg-slate-950/50 px-4 py-2 font-mono text-[11px] font-medium uppercase tracking-widest text-white/90 backdrop-blur-sm transition-colors hover:border-white/40 hover:bg-slate-950/70 hover:text-white rtl:font-sans rtl:text-xs rtl:normal-case rtl:tracking-normal"
               >
-                {copy.backToHome}
+                <span aria-hidden="true">{isRtl ? '→' : '←'}</span>
+                <span>{copy.backToHome}</span>
               </button>
+            </div>
+          </div>
+
+          <div className="relative z-20 my-auto section-padding pb-20 pt-12 md:pb-24 md:pt-16">
+            <div className="mx-auto max-w-5xl">
               <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-white/60 rtl:font-sans rtl:text-xs rtl:tracking-normal">
                 <TechText text={copy.eyebrow} />
               </p>

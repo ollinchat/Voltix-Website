@@ -39,7 +39,9 @@ export function Footer() {
             <h4 className={columnHeading}>{t.footer.columns.headquarters}</h4>
             <address className="space-y-1 text-sm not-italic leading-relaxed text-slate-600">
               <p>{t.footer.columns.addressLine1}</p>
-              <p>{t.footer.columns.addressLine2}</p>
+              <p dir="ltr" className="inline-block">
+                {t.footer.columns.addressLine2}
+              </p>
             </address>
           </div>
 

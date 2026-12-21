@@ -5,11 +5,9 @@ import { HomeReveal } from '../home/HomeReveal';
 import { MagneticButton } from '../home/MagneticButton';
 import { Toast } from '../ui/Toast';
 
-const HAIFA_BAY_MAP_EMBED =
-  'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53558.2!2d34.965!3d32.819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151dba3e825f6917%3A0x90042566917c75!2sHaifa%20Bay%2C%20Israel!5e0!3m2!1sen!2sil!4v1710000000000!5m2!1sen!2sil';
-
-const WAZE_DESTINATION = 'Industrial Zone 4, Haifa Bay, Israel';
-const WAZE_NAVIGATION_URL = `https://waze.com/ul?q=${encodeURIComponent(WAZE_DESTINATION)}&navigate=yes`;
+const KESEM_COORDS = '32.116661071777344,34.94585418701172';
+const KESEM_MAP_EMBED = `https://maps.google.com/maps?q=${KESEM_COORDS}&z=17&hl=en&output=embed`;
+const WAZE_NAVIGATION_URL = `https://waze.com/ul?ll=${KESEM_COORDS}&navigate=yes`;
 
 const ACCEPTED_FILE_TYPES = '.pdf,.dwg,.zip,application/pdf,application/zip';
 const ACCEPTED_EXTENSIONS = ['pdf', 'dwg', 'zip'];
@@ -144,8 +142,8 @@ export function CTA() {
                 <div className="flex flex-col gap-4">
                   <div className="flex min-h-[350px] flex-1 flex-col overflow-hidden rounded-xl border border-slate-200 shadow-sm lg:min-h-0">
                     <iframe
-                      title="Haifa Bay Industrial Zone map"
-                      src={HAIFA_BAY_MAP_EMBED}
+                      title="Kesem Site Location map"
+                      src={KESEM_MAP_EMBED}
                       className="h-full min-h-[350px] w-full flex-1 border-0 grayscale contrast-125 invert-[5%] lg:min-h-[400px]"
                       loading="lazy"
                       referrerPolicy="no-referrer-when-downgrade"
