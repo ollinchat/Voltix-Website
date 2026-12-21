@@ -7,7 +7,7 @@ import { LanguageToggle } from '../ui/LanguageToggle';
 import { isHomePath, navigate, navigateHome, normalizePath } from '../../lib/navigation';
 import { Logo } from '../ui/Logo';
 
-const HOME_SECTION_IDS = ['about', 'flagship', 'academy', 'team', 'contact'];
+const HOME_SECTION_IDS = ['about', 'flagship', 'academy', 'contact'];
 
 type NavItem =
   | { key: string; label: string; kind: 'home' }
@@ -42,7 +42,6 @@ export function Header() {
     { key: 'home', label: t.nav.home, kind: 'home' },
     { key: 'about', label: t.nav.about, kind: 'route', path: '/about' },
     { key: 'academy', label: t.nav.academy, kind: 'route', path: '/academy' },
-    { key: 'team', label: t.nav.team, kind: 'section', id: 'team' },
     { key: 'contact', label: t.nav.contact, kind: 'contact' },
   ];
 

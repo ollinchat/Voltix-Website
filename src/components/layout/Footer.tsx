@@ -78,15 +78,6 @@ export function Footer() {
               <li>
                 <button
                   type="button"
-                  onClick={() => goToHash('team')}
-                  className="focus-ring text-sm text-slate-600 transition-colors hover:text-[#1a2d4a]"
-                >
-                  {t.nav.team}
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
                   onClick={() => goToHash('contact')}
                   className="focus-ring text-sm text-slate-600 transition-colors hover:text-[#1a2d4a]"
                 >

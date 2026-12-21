@@ -9,7 +9,6 @@ import { HeroSlider } from '../components/sections/HeroSlider';
 import { About } from '../components/sections/About';
 import { FlagshipSpotlight } from '../components/sections/FlagshipSpotlight';
 import { AcademyPreview } from '../components/sections/AcademyPreview';
-import { Team } from '../components/sections/Team';
 import { CTA } from '../components/sections/CTA';
 
 export function HomePage() {
@@ -34,7 +33,6 @@ export function HomePage() {
         <ExecutionNetwork />
         <FutureInnovation />
         <AcademyPreview />
-        <Team />
         <CTA />
       </main>
       <Footer />
