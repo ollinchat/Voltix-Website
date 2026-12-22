@@ -79,7 +79,15 @@ export function About() {
                         featured ? 'text-white/60' : 'text-slate-500'
                       }`}
                     >
-                      {stat.label}
+                      {stat.label.split(/(\([\d\s,.\-–]+\))/).map((part, index) =>
+                        index % 2 === 1 ? (
+                          <span key={index} dir="ltr" className="inline-block">
+                            {part}
+                          </span>
+                        ) : (
+                          part
+                        ),
+                      )}
                     </p>
                     {featured && (
                       <p className="mt-4 border-t border-white/15 pt-3 text-sm font-semibold tracking-tight text-[#7DD3FC]">

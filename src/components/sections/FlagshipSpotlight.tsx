@@ -66,7 +66,11 @@ export function FlagshipSpotlight() {
                     <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/45">
                       {item.label}
                     </p>
-                    <p className="mt-1.5 text-lg font-bold tracking-tight text-white">
+                    <p
+                      className={`mt-1.5 tracking-tight text-white ${
+                        item.value.length > 32 ? 'text-sm font-semibold leading-snug' : 'text-lg font-bold'
+                      }`}
+                    >
                       <TechText text={item.value} />
                     </p>
                   </motion.div>

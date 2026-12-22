@@ -20,7 +20,7 @@ export const LIFECYCLE_SPECS: Record<
     { metric: 'Modules', value: 'OSM', detail: 'PPMOF & skid throughput' },
   ],
   lift: [
-    { metric: 'Cranes', value: '100t', detail: 'RT 100t / 90t owned fleet' },
+    { metric: 'Fleet', value: 'Crawler', detail: 'Crawler & hydraulic cranes, heavy-transport fleet' },
     { metric: 'PWHT', value: '14', detail: 'Thermal treatment units' },
     { metric: 'Erection', value: '40kt', detail: 'Structural steel / year' },
   ],

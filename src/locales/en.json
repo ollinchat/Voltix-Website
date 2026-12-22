@@ -41,11 +41,8 @@
     "description": "VOLTIX is a unified mega-scale engineering contractor built for projects that demand structural certainty at industrial scale. We deliver massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure under one accountable command.",
     "stats": [
       {
-        "value": "₪600M",
-        "target": 600,
-        "prefix": "₪",
-        "suffix": "M",
-        "label": "Annual Revenue Capacity"
+        "value": "Kesem",
+        "label": "Flagship Site Execution · Combined-Cycle Power Plant"
       },
       {
         "value": "630+",
@@ -69,7 +66,7 @@
         "value": "Tier 5",
         "target": 5,
         "prefix": "Tier ",
-        "label": "Unlimited Contractor Classification (100-5)"
+        "label": "Unlimited Contractor Classification (100-5, 150-5)"
       },
       {
         "value": "LOD 400",
@@ -176,8 +173,8 @@
         "value": "17 Integrated Packages"
       },
       {
-        "label": "Heavy Lift Fleet",
-        "value": "RT 100t / 90t Cranes"
+        "label": "Heavy Lift & Transport",
+        "value": "Logistics division with crawler cranes, hydraulic cranes, and a massive heavy-transport fleet"
       }
     ],
     "cta": "Explore Full Project Record"
@@ -185,7 +182,7 @@
   "homeKinetic": {
     "lifecycleTab": "Lifecycle Phases",
     "domainsTab": "Core Domains",
-    "featuredMetric": "Flagship: Kesem power plant site execution",
+    "featuredMetric": "Integrated delivery alongside the Tier-1 EPC contractor",
     "network": {
       "label": "03 — EXECUTION NETWORK",
       "title": "A Unified Industrial Ecosystem",
