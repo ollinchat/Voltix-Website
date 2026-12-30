@@ -87,7 +87,6 @@ export interface Translation {
     renderingLabel: string;
     renderingAlt: string;
     renderingCaption: string;
-    shots: string[];
     facts: Array<{ label: string; value: string }>;
     systemsTitle: string;
     systems: string[];

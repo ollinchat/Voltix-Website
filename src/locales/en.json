@@ -291,13 +291,7 @@
     ],
     "renderingLabel": "Project Rendering",
     "renderingAlt": "Architectural rendering of the Kesem combined-cycle power plant",
-    "renderingCaption": "Architectural rendering of the Kesem plant, shown in four framed views.",
-    "shots": [
-      "Site overview",
-      "Turbine hall",
-      "Process block and stack",
-      "Interchange frontage"
-    ]
+    "renderingCaption": "Architectural rendering of the Kesem power plant"
   },
   "synergy": {
     "label": "02 — JV Synergy",
