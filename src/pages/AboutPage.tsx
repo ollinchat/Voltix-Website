@@ -57,7 +57,7 @@ export function AboutPage() {
     return () => {
       window.clearTimeout(timer);
       unsubscribe();
-      window.document.title = 'VOLTIX — Industrial EPC Joint Venture';
+      window.document.title = 'VOLTIX — Heavy Industrial Engineering';
     };
   }, []);
 

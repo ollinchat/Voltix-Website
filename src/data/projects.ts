@@ -93,7 +93,7 @@ export const PROJECTS: Project[] = [
     ],
     clientLogo: '/images/projects/clients/bazan-group-ongoing-maintenance.png',
     fullDetails:
-      'VOLTIX operates as the largest on-site contractor at the Bazan facility with approximately 100 personnel across Fuel Area, Tank Farm, Carmel Olefins (CAOL), and Gadiv divisions. Scope includes pipeline rehabilitation, storage tank construction, and diverse infrastructure works supporting Bazan ongoing maintenance and development operations.',
+      'VOLTIX leads integrated site execution at the Bazan facility with approximately 100 personnel across Fuel Area, Tank Farm, Carmel Olefins (CAOL), and Gadiv divisions. Scope includes pipeline rehabilitation, storage tank construction, and diverse infrastructure works supporting Bazan ongoing maintenance and development operations.',
     keyPartners: ['Bazan Group'],
   },
   {
