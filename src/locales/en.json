@@ -290,8 +290,15 @@
       }
     ],
     "renderingLabel": "Project Rendering",
-    "renderingAlt": "Architectural rendering of the Kesem combined-cycle power plant",
-    "renderingCaption": "Architectural rendering of the Kesem power plant"
+    "renderingCaption": "Architectural renderings of the Kesem power plant",
+    "renderingPills": [
+      "Rendering 01",
+      "Rendering 02"
+    ],
+    "renderingAlts": [
+      "Architectural rendering of the Kesem combined-cycle power plant",
+      "Aerial rendering of the Kesem power plant process area"
+    ]
   },
   "synergy": {
     "label": "02 — JV Synergy",

@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 import { useMotionPaused } from '../../hooks/useMotionPaused';
 import { useI18n } from '../../i18n';
@@ -8,7 +8,8 @@ import { TechText } from './TechText';
 
 const KESEM_VIDEO = '/videos/kesem.mp4';
 const KESEM_LOGO = '/images/kesem-logo.webp';
-const KESEM_RENDERING = '/images/kesem-project.jpg';
+const KESEM_RENDERINGS = ['/images/kesem-project.jpg', '/images/kesem-project-2.jpg'] as const;
+const RENDER_MS = 8000;
 
 function KesemVideo({ label }: { label: string }) {
   const reduceMotion = useMotionPaused();
@@ -80,14 +81,57 @@ function KesemVideo({ label }: { label: string }) {
   );
 }
 
-function KesemRendering({ label, alt, caption }: { label: string; alt: string; caption: string }) {
+function KesemRendering({
+  label,
+  caption,
+  alts,
+  pills,
+}: {
+  label: string;
+  caption: string;
+  alts: string[];
+  pills: string[];
+}) {
   const motionPaused = useMotionPaused();
+  const [index, setIndex] = useState(0);
+  const src = KESEM_RENDERINGS[index] ?? KESEM_RENDERINGS[0];
+
+  useEffect(() => {
+    if (motionPaused) return;
+    const timer = window.setInterval(() => {
+      setIndex((current) => (current + 1) % KESEM_RENDERINGS.length);
+    }, RENDER_MS);
+    return () => window.clearInterval(timer);
+  }, [motionPaused, index]);
 
   return (
     <figure className="mt-8 border border-[#E2E8F0] bg-[#F8FAFC]">
-      <div className="border-b border-[#E2E8F0] bg-white px-5 py-4 md:px-6">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0369A1]">{label}</p>
-        <figcaption className="mt-1 text-sm leading-relaxed text-slate-600">{caption}</figcaption>
+      <div className="flex flex-col gap-3 border-b border-[#E2E8F0] bg-white px-5 py-4 sm:flex-row sm:items-end sm:justify-between md:px-6">
+        <div>
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0369A1]">{label}</p>
+          <figcaption className="mt-1 text-sm leading-relaxed text-slate-600">{caption}</figcaption>
+        </div>
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label={label}>
+          {pills.map((pill, pillIndex) => {
+            const active = pillIndex === index;
+            return (
+              <button
+                key={pill}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setIndex(pillIndex)}
+                className={`focus-ring border px-3 py-1.5 text-xs font-medium transition-colors ${
+                  active
+                    ? 'border-[#0B1B33] bg-[#0B1B33] text-white'
+                    : 'border-[#E2E8F0] bg-white text-slate-600 hover:border-[#0B1B33]'
+                }`}
+              >
+                {pill}
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1B33]">
@@ -112,22 +156,31 @@ function KesemRendering({ label, alt, caption }: { label: string; alt: string; c
           />
         )}
 
-        <motion.img
-          src={KESEM_RENDERING}
-          alt={alt}
-          className="absolute inset-0 h-full w-full object-cover"
-          initial={false}
-          animate={
-            motionPaused
-              ? { scale: 1, x: '0%', y: '0%' }
-              : { scale: [1.04, 1.12, 1.06, 1.04], x: ['0%', '-2.5%', '2%', '0%'], y: ['0%', '1.5%', '-1%', '0%'] }
-          }
-          transition={
-            motionPaused
-              ? { duration: 0 }
-              : { duration: 22, ease: 'easeInOut', repeat: Infinity }
-          }
-        />
+        <AnimatePresence mode="sync">
+          <motion.img
+            key={src}
+            src={src}
+            alt={alts[index] ?? alts[0]}
+            className="absolute inset-0 h-full w-full object-cover"
+            initial={motionPaused ? false : { opacity: 0, scale: 1.04 }}
+            animate={
+              motionPaused
+                ? { opacity: 1, scale: 1, x: '0%', y: '0%' }
+                : { opacity: 1, scale: 1.1, x: index === 0 ? '-1.5%' : '1.5%', y: index === 0 ? '1%' : '-1%' }
+            }
+            exit={motionPaused ? undefined : { opacity: 0 }}
+            transition={
+              motionPaused
+                ? { duration: 0 }
+                : {
+                    opacity: { duration: 0.7 },
+                    scale: { duration: RENDER_MS / 1000, ease: 'linear' },
+                    x: { duration: RENDER_MS / 1000, ease: 'linear' },
+                    y: { duration: RENDER_MS / 1000, ease: 'linear' },
+                  }
+            }
+          />
+        </AnimatePresence>
       </div>
     </figure>
   );
@@ -184,8 +237,9 @@ export function KesemShowcase() {
         <HomeReveal delay={0.06}>
           <KesemRendering
             label={section.renderingLabel}
-            alt={section.renderingAlt}
             caption={section.renderingCaption}
+            alts={section.renderingAlts}
+            pills={section.renderingPills}
           />
         </HomeReveal>
 
