@@ -10,7 +10,7 @@ import {
   HeroVideoSlide,
 } from '../ui/HeroVideoBackground';
 
-const SLIDE_DURATION = 8000;
+const SLIDE_DURATION = 11000;
 
 const slideVariants = {
   enter: (direction: number) => ({

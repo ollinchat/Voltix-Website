@@ -70,6 +70,10 @@ export function About() {
                     >
                       {typeof stat.target === 'number' ? (
                         <CountUp target={stat.target} prefix={stat.prefix} suffix={stat.suffix} />
+                      ) : /\d/.test(stat.value) ? (
+                        <span dir="ltr" className="inline-block">
+                          {stat.value}
+                        </span>
                       ) : (
                         stat.value
                       )}

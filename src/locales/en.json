@@ -29,7 +29,7 @@
       {
         "tag": "KESEM POWER PLANT",
         "title": "780 MW\nCOMBINED CYCLE\nAT KESEM",
-        "subtitle": "The VOLTIX JV leads integrated site execution at Kesem, Israel's flagship combined-cycle build.",
+        "subtitle": "VOLTIX leads integrated site execution at Kesem, Israel's flagship combined-cycle build.",
         "cta": "See Flagship Plant"
       }
     ],
@@ -38,7 +38,7 @@
   "about": {
     "label": "01 — About & Scale",
     "title": "Built in Steel.\nDriven by Precision.",
-    "description": "VOLTIX is a unified mega-scale engineering contractor built for projects that demand structural certainty at industrial scale. We deliver massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure under one accountable command.",
+    "description": "VOLTIX is a unified mega-scale engineering company built for projects that demand structural certainty at industrial scale. We deliver massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure under one accountable command.",
     "stats": [
       {
         "value": "Kesem",
@@ -63,10 +63,8 @@
         "label": "Structural Steel Erection Capacity (18,000 t/yr In-House Fabrication)"
       },
       {
-        "value": "Tier 5",
-        "target": 5,
-        "prefix": "Tier ",
-        "label": "Unlimited Contractor Classification (100-5, 150-5)"
+        "value": "G-5 · A-5",
+        "label": "Unlimited Classification — G-5 and A-5 (100-5, 150-5)"
       },
       {
         "value": "LOD 400",
@@ -165,7 +163,7 @@
     "label": "02 — Flagship Execution",
     "eyebrow": "Integrated Site Execution",
     "title": "Kesem Combined-Cycle Power Plant",
-    "subtitle": "At Kesem, the VOLTIX JV leads integrated site execution alongside the plant's Tier-1 EPC contractor — one field organization coordinating structural steel, heavy lifts, mechanical installation, and piping across every discipline.",
+    "subtitle": "At Kesem, VOLTIX leads integrated site execution as part of the EPC contractor — one field organization coordinating structural steel, heavy lifts, mechanical installation, and piping across every discipline.",
     "packages": "One site organization · Every discipline in parallel",
     "specs": [
       {
@@ -173,8 +171,8 @@
         "value": "17 Integrated Packages"
       },
       {
-        "label": "Heavy Lift & Transport",
-        "value": "Logistics division with crawler cranes, hydraulic cranes, and a massive heavy-transport fleet"
+        "label": "Mechanical Works and Associated Scope",
+        "value": "A unit specializing in gas turbines, steam turbines, and rotating equipment"
       }
     ],
     "cta": "Explore Full Project Record"
@@ -182,7 +180,7 @@
   "homeKinetic": {
     "lifecycleTab": "Lifecycle Phases",
     "domainsTab": "Core Domains",
-    "featuredMetric": "Integrated delivery alongside the Tier-1 EPC contractor",
+    "featuredMetric": "Integrated delivery as part of the EPC contractor",
     "network": {
       "label": "03 — EXECUTION NETWORK",
       "title": "A Unified Industrial Ecosystem",
@@ -229,7 +227,7 @@
   "kesem": {
     "label": "Live Project · Kesem Power Plant",
     "title": "Kesem — Site Execution Progress",
-    "subtitle": "A 780 MW combined-cycle power plant at Kesem Interchange, built on Siemens H-Class technology. Kesem Energy is the owner, COBRA is the Tier-1 EPC contractor, and the VOLTIX JV leads integrated site execution.",
+    "subtitle": "A 780 MW combined-cycle power plant at Kesem Interchange, built on Siemens H-Class technology. Kesem Energy is the owner. The EPC contractor is a consortium partnership between Spanish COBRA and VOLTIX, and VOLTIX leads integrated site execution.",
     "logoAlt": "Kesem Energy logo",
     "videoLabel": "Kesem Power Plant construction progress video",
     "facts": [
@@ -237,8 +235,8 @@
       { "label": "Technology", "value": "Siemens H-Class" },
       { "label": "Location", "value": "Kesem Interchange, Israel" },
       { "label": "Owner", "value": "Kesem Energy" },
-      { "label": "Tier-1 EPC", "value": "COBRA" },
-      { "label": "Integrated Site Execution", "value": "VOLTIX JV" }
+      { "label": "EPC Contractor", "value": "COBRA (Spain) and VOLTIX consortium" },
+      { "label": "Integrated Site Execution", "value": "VOLTIX" }
     ],
     "systemsTitle": "Core Systems & Scope",
     "systems": [
@@ -258,7 +256,7 @@
     "tracks": [
       {
         "title": "Engineering Coordination",
-        "description": "Multi-discipline interface management with the EPC contractor and OEM, from design reviews to field-ready work packages."
+        "description": "Multi-discipline interface management with the partners and equipment manufacturers, from design reviews to field-ready work packages."
       },
       {
         "title": "Erection & Installations",
@@ -599,7 +597,7 @@
     "wazeNavigate": "Navigate via Waze"
   },
   "footer": {
-    "brandDescription": "Mega-scale engineering contractor delivering massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure.",
+    "brandDescription": "Mega-scale engineering company delivering massive structural steel fabrication, industrial high-pressure process piping, power plant EPC construction, and complex heavy industrial factory infrastructure.",
     "form": {
       "title": "Contact Command",
       "name": "Full Name",

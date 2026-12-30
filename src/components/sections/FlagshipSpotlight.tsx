@@ -7,13 +7,15 @@ import { HomeReveal } from '../home/HomeReveal';
 import { MagneticButton } from '../home/MagneticButton';
 import { TechText } from '../home/TechText';
 
+// No newly supplied Kesem/flagship gallery files were found under public/.
+// Keep the existing verified site photos until the client provides replacement images.
 const GALLERY = [
   '/images/portfolio-energy.jpg',
   '/images/projects/alon-tavor-power-plant-bop-electrical.jpg',
   '/images/projects/alon-tavor-power-plant-bop-electrical-02.jpg',
 ] as const;
 
-const SLIDE_MS = 5500;
+const SLIDE_MS = 8000;
 
 export function FlagshipSpotlight() {
   const { t } = useI18n();
